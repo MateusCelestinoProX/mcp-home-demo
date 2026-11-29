@@ -1,5 +1,5 @@
-const CACHE_NAME = 'mcp-os-v18';
-const MEDIA_CACHE_NAME = 'mcp-offline-media-v1';
+const CACHE_NAME = 'mcp-os-demo-v2';
+const MEDIA_CACHE_NAME = 'mcp-offline-media-v2';
 
 const ASSETS_TO_CACHE = [
   './',

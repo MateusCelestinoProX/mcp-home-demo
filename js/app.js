@@ -4,24 +4,31 @@
    Permite execução 100% estática na Vercel/Web com simulação ao vivo de SO.
    ============================================================================== */
 
+const USE_LIVE_BACKEND_API = new URLSearchParams(window.location.search).get('api') === 'live';
+
 const DemoSimulationEngine = {
   tickCount: 0,
   baseCpu: 18.4,
   baseRam: 4.28,
-  
+  cumulativeRxMb: 184240,
+  cumulativeTxMb: 98610,
+
   getDynamicMetrics() {
     this.tickCount++;
     // Variação fisiológica sutil e realista em onda senoidal + ruído pseudo-aleatório
     const sinFactor = Math.sin(this.tickCount * 0.4) * 3.2;
     const noise = (Math.random() - 0.5) * 1.8;
     const cpuTotal = Math.max(12.5, Math.min(32.0, +(this.baseCpu + sinFactor + noise).toFixed(1)));
-    
-    const ramNoise = (Math.sin(this.tickCount * 0.2) * 0.12);
+
+    const ramNoise = Math.sin(this.tickCount * 0.2) * 0.14;
     const ramUsed = +(this.baseRam + ramNoise).toFixed(2);
     const ramPct = +((ramUsed / 16.0) * 100).toFixed(1);
 
     const rxKbs = Math.max(800, Math.floor(1850 + Math.sin(this.tickCount * 0.5) * 650 + (Math.random() * 200)));
     const txKbs = Math.max(400, Math.floor(920 + Math.cos(this.tickCount * 0.5) * 420 + (Math.random() * 150)));
+
+    this.cumulativeRxMb = +(this.cumulativeRxMb + (rxKbs * 2) / 1024).toFixed(1);
+    this.cumulativeTxMb = +(this.cumulativeTxMb + (txKbs * 2) / 1024).toFixed(1);
 
     return {
       cpuTotal,
@@ -32,114 +39,154 @@ const DemoSimulationEngine = {
     };
   },
 
+  getHeroViewportStats() {
+    const t = this.tickCount;
+    return {
+      webQps: (2420 + Math.floor(Math.sin(t * 0.45) * 180 + Math.random() * 65)).toLocaleString('en-US'),
+      webLat: +(11.4 + Math.cos(t * 0.35) * 1.4 + Math.random() * 0.6).toFixed(1),
+      webBadgeLat: Math.max(9, Math.round(13 + Math.sin(t * 0.4) * 2)),
+      dockerWorkers: `${8 - (t % 7 === 0 ? 1 : 0)} / 8 THREADS`,
+      dockerQueue: `${(t % 5 === 0 ? Math.floor(Math.random() * 3) + 1 : 0)} PENDENTES`,
+      dockerBadgeLat: Math.max(6, Math.round(9 + Math.cos(t * 0.5) * 2)),
+      dbQps: (5040 + Math.floor(Math.cos(t * 0.4) * 260 + Math.random() * 90)).toLocaleString('en-US'),
+      dbBadgeLat: Math.max(1, Math.round(2 + Math.abs(Math.sin(t * 0.3)))),
+      autoExec: (14890 + t * 3 + Math.floor(Math.random() * 3)).toLocaleString('en-US'),
+      autoBadgeLat: Math.max(12, Math.round(17 + Math.sin(t * 0.35) * 3)),
+      secThreats: 142 + Math.floor(t / 4),
+      secBadgeLat: Math.max(3, Math.round(4 + Math.abs(Math.cos(t * 0.4))))
+    };
+  },
+
   getContainers() {
-    const m = this.getDynamicMetrics();
-    return [
-      {
-        id: "c1a9e2f4b8d7",
-        name: "seu-servico-web",
-        image: "portfolio/web-app:latest",
-        status: "Up 14 days (healthy)",
-        state: "running",
-        ports: "0.0.0.0:3000->3000/tcp",
-        cpu_percent: +(1.4 + Math.sin(this.tickCount * 0.3) * 0.5).toFixed(1),
-        memory_usage: "210.4 MB / 16.0 GB",
-        memory_percent: 1.3
-      },
-      {
-        id: "d2b8f3a5c9e1",
-        name: "seu-conteiner-docker",
-        image: "portfolio/api-worker:latest",
-        status: "Up 14 days (healthy)",
-        state: "running",
-        ports: "0.0.0.0:8080->8080/tcp",
-        cpu_percent: +(0.8 + Math.cos(this.tickCount * 0.4) * 0.3).toFixed(1),
-        memory_usage: "145.2 MB / 16.0 GB",
-        memory_percent: 0.9
-      },
-      {
-        id: "e3c7a4b6d1f2",
-        name: "seu-banco-dados",
-        image: "postgres:16-alpine",
-        status: "Up 14 days (healthy)",
-        state: "running",
-        ports: "0.0.0.0:5432->5432/tcp",
-        cpu_percent: +(2.1 + Math.sin(this.tickCount * 0.2) * 0.7).toFixed(1),
-        memory_usage: "482.0 MB / 16.0 GB",
-        memory_percent: 3.0
-      },
-      {
-        id: "f4d6b5c7e2a3",
-        name: "seu-cache-redis",
-        image: "redis:7-alpine",
-        status: "Up 14 days (healthy)",
-        state: "running",
-        ports: "0.0.0.0:6379->6379/tcp",
-        cpu_percent: 0.4,
-        memory_usage: "64.8 MB / 16.0 GB",
-        memory_percent: 0.4
-      },
-      {
-        id: "a5e5c6d8f3b4",
-        name: "sua-automacao-engine",
-        image: "n8n/orchestrator:latest",
-        status: "Up 14 days (healthy)",
-        state: "running",
-        ports: "0.0.0.0:5678->5678/tcp",
-        cpu_percent: +(1.1 + Math.cos(this.tickCount * 0.3) * 0.4).toFixed(1),
-        memory_usage: "320.1 MB / 16.0 GB",
-        memory_percent: 2.0
-      },
-      {
-        id: "b6f4d7e9a4c5",
-        name: "seu-sentinel-security",
-        image: "security/sentinel-waf:latest",
-        status: "Up 14 days (healthy)",
-        state: "running",
-        ports: "0.0.0.0:5050->5050/tcp",
-        cpu_percent: 0.6,
-        memory_usage: "98.5 MB / 16.0 GB",
-        memory_percent: 0.6
-      }
+    const t = this.tickCount;
+    const defs = [
+      { id: "c1a9e2f4b8d7", name: "seu-servico-web", image: "portfolio/web-app:latest", ports: "0.0.0.0:3000->3000/tcp", baseCpu: 1.4, phase: 0.3, memMb: 210.4, size: "148 MB" },
+      { id: "d2b8f3a5c9e1", name: "seu-conteiner-docker", image: "portfolio/api-worker:latest", ports: "0.0.0.0:8080->8080/tcp", baseCpu: 0.9, phase: 0.7, memMb: 145.2, size: "96 MB" },
+      { id: "e3c7a4b6d1f2", name: "seu-banco-dados", image: "postgres:16-alpine", ports: "127.0.0.1:5432->5432/tcp", baseCpu: 2.2, phase: 1.1, memMb: 482.0, size: "412 MB" },
+      { id: "f4d6b5c7e2a3", name: "seu-cache-redis", image: "redis:7-alpine", ports: "127.0.0.1:6379->6379/tcp", baseCpu: 0.5, phase: 1.5, memMb: 64.8, size: "42 MB" },
+      { id: "a5e5c6d8f3b4", name: "sua-automacao-engine", image: "workflow/orchestrator:latest", ports: "127.0.0.1:5678->5678/tcp", baseCpu: 1.1, phase: 1.9, memMb: 320.1, size: "285 MB" },
+      { id: "b6f4d7e9a4c5", name: "seu-sentinel-security", image: "security/sentinel-waf:latest", ports: "127.0.0.1:5050->5050/tcp", baseCpu: 0.6, phase: 2.3, memMb: 98.5, size: "74 MB" }
     ];
+
+    return defs.map((c) => {
+      const cpuVal = Math.max(0.1, +(c.baseCpu + Math.sin(t * 0.35 + c.phase) * 0.45).toFixed(1));
+      const memDyn = +(c.memMb + Math.cos(t * 0.2 + c.phase) * 1.4).toFixed(1);
+      const memStr = `${memDyn} MB / 16.0 GB`;
+      return {
+        id: c.id,
+        name: c.name,
+        image: c.image,
+        status: "Up 14 days (healthy)",
+        state: "running",
+        health: "healthy",
+        ports: c.ports,
+        cpu: `${cpuVal}%`,
+        cpu_percent: cpuVal,
+        mem: memStr,
+        mem_str: memStr,
+        mem_usage_mb: memDyn,
+        memory_usage: memStr,
+        memory_percent: +((memDyn / 16384) * 100).toFixed(1),
+        size: c.size
+      };
+    });
   },
 
   getGlancesTelemetry() {
     const m = this.getDynamicMetrics();
     const containers = this.getContainers();
 
-    const core0 = +(m.cpuTotal * 0.95 + (Math.random() * 2 - 1)).toFixed(1);
-    const core1 = +(m.cpuTotal * 1.05 + (Math.random() * 2 - 1)).toFixed(1);
-    const core2 = +(m.cpuTotal * 0.98 + (Math.random() * 2 - 1)).toFixed(1);
-    const core3 = +(m.cpuTotal * 1.02 + (Math.random() * 2 - 1)).toFixed(1);
+    const makeCore = (idx, mult) => {
+      const total = Math.max(2.0, +(m.cpuTotal * mult + (Math.random() * 2.4 - 1.2)).toFixed(1));
+      const user = +(total * 0.69).toFixed(1);
+      const system = +(total * 0.25).toFixed(1);
+      const iowait = +(Math.max(0.1, total * 0.04)).toFixed(1);
+      return { core: idx, total, user, system, iowait };
+    };
+
+    const cores = [
+      makeCore(0, 0.96),
+      makeCore(1, 1.06),
+      makeCore(2, 0.94),
+      makeCore(3, 1.03)
+    ];
+
+    const mounts = [
+      {
+        mount: "/",
+        device: "/dev/nvme0n1p1",
+        fstype: "ext4",
+        total_gb: 500.0,
+        used_gb: 42.6,
+        free_gb: 457.4,
+        percent: 8.5,
+        inodes_total: 32768000,
+        inodes_used: 1240000,
+        inodes_percent: 3.8
+      },
+      {
+        mount: "/var/lib/docker",
+        device: "/dev/nvme0n1p2",
+        fstype: "ext4",
+        total_gb: 120.0,
+        used_gb: 18.4,
+        free_gb: 101.6,
+        percent: 15.3,
+        inodes_total: 7864320,
+        inodes_used: 284120,
+        inodes_percent: 3.6
+      },
+      {
+        mount: "/boot/efi",
+        device: "/dev/nvme0n1p15",
+        fstype: "vfat",
+        total_gb: 0.5,
+        used_gb: 0.08,
+        free_gb: 0.42,
+        percent: 16.0,
+        inodes_total: 0,
+        inodes_used: 0,
+        inodes_percent: 0.0
+      }
+    ];
+
+    const cpuModel = "AMD EPYC 7763 64-Core Processor (4 vCPUs Dedicated)";
+    const services = [
+      { unit: "nginx.service", name: "Nginx Edge Proxy", desc: "Balanceador TLS 1.3 & Reverse Proxy HTTP/2", port: "80/443", status: "active", active: true },
+      { unit: "docker.service", name: "Docker Engine", desc: "Docker Container Runtime Engine v27.3", port: "", status: "active", active: true },
+      { unit: "web-portal.service", name: "Seu Serviço Web", desc: "Aplicação Full-Stack & Micro-Frontends", port: "3000", status: "active", active: true },
+      { unit: "docker-worker.service", name: "Seu Contêiner Docker", desc: "Worker API Assíncrono em Go/FastAPI", port: "8080", status: "active", active: true },
+      { unit: "postgresql.service", name: "Seu Banco de Dados", desc: "PostgreSQL 16 + Redis 7 Cache Cluster", port: "5432", status: "active", active: true },
+      { unit: "workflow-engine.service", name: "Sua Automação", desc: "Orquestrador de Pipelines, Filas & Agentes", port: "5678", status: "active", active: true },
+      { unit: "sentinel-waf.service", name: "Seu Sentinel WAF", desc: "Firewall eBPF & Defesa Perimetral Zero-Trust", port: "5050", status: "active", active: true },
+      { unit: "glances-agent.service", name: "Telemetry Collector", desc: "Streaming Kernel & Sparkline Exporter", port: "61209", status: "active", active: true }
+    ];
 
     return {
       system: {
         os_name: "Linux",
         hostname: "srv-edge-alpha01.demo-cloud.internal",
-        platform: "Ubuntu 24.04 LTS (x86_64)",
+        platform: "Ubuntu 24.04 LTS · x86_64",
         linux_distro: "Ubuntu 24.04 LTS",
         uptime: "142 days, 8 hours, 34 mins",
-        hr_name: "Ubuntu Linux 24.04 LTS"
+        hr_name: "Ubuntu Linux 24.04 LTS",
+        cpu_model: cpuModel
       },
       cpu: {
         total: m.cpuTotal,
         user: +(m.cpuTotal * 0.68).toFixed(1),
         system: +(m.cpuTotal * 0.24).toFixed(1),
         iowait: 0.4,
+        irq: 0.1,
+        steal: 0.0,
         idle: +(100 - m.cpuTotal).toFixed(1),
         load1: +(m.cpuTotal / 40).toFixed(2),
         load5: 0.45,
         load15: 0.41,
         cpucore: 4,
-        cpu_model: "AMD EPYC 7763 64-Core Processor (4 vCPUs Dedicated)",
-        cores: [
-          { core: 0, total: Math.max(1, core0), user: +(core0 * 0.7).toFixed(1), system: +(core0 * 0.25).toFixed(1) },
-          { core: 1, total: Math.max(1, core1), user: +(core1 * 0.7).toFixed(1), system: +(core1 * 0.25).toFixed(1) },
-          { core: 2, total: Math.max(1, core2), user: +(core2 * 0.7).toFixed(1), system: +(core2 * 0.25).toFixed(1) },
-          { core: 3, total: Math.max(1, core3), user: +(core3 * 0.7).toFixed(1), system: +(core3 * 0.25).toFixed(1) }
-        ],
-        context_switches: 148920,
+        cpu_model: cpuModel,
+        cores,
+        context_switches: 148920 + this.tickCount * 1140,
         procs_running: 2,
         procs_blocked: 0
       },
@@ -149,7 +196,10 @@ const DemoSimulationEngine = {
         free_gb: +(16.0 - m.ramUsed).toFixed(2),
         percent: m.ramPct,
         cached_gb: 3.42,
-        buffers_gb: 0.68
+        buffers_gb: 0.68,
+        swap_used_gb: 0.18,
+        swap_total_gb: 4.0,
+        swap_percent: 4.5
       },
       swap: {
         total_gb: 4.0,
@@ -165,98 +215,68 @@ const DemoSimulationEngine = {
         read_kbs: Math.floor(180 + Math.random() * 80),
         write_kbs: Math.floor(320 + Math.random() * 120),
         mount: "/",
-        fs_type: "ext4 (NVMe SSD)"
+        fs_type: "ext4 (NVMe SSD)",
+        mounts
       },
-      mounts: [
-        {
-          mount: "/",
-          device: "/dev/nvme0n1p1",
-          fstype: "ext4",
-          total_gb: 500.0,
-          used_gb: 42.6,
-          free_gb: 457.4,
-          percent: 8.5,
-          inodes_total: 32768000,
-          inodes_used: 1240000,
-          inodes_percent: 3.8
-        },
-        {
-          mount: "/boot/efi",
-          device: "/dev/nvme0n1p15",
-          fstype: "vfat",
-          total_gb: 0.5,
-          used_gb: 0.08,
-          free_gb: 0.42,
-          percent: 16.0,
-          inodes_total: 0,
-          inodes_used: 0,
-          inodes_percent: 0.0
-        }
-      ],
+      mounts,
       network: {
         interface: "eth0",
         rx_kbs: m.rxKbs,
         tx_kbs: m.txKbs,
-        rx_total_gb: 184.2,
-        tx_total_gb: 98.6
+        cumulative_rx_mb: this.cumulativeRxMb,
+        cumulative_tx_mb: this.cumulativeTxMb,
+        rx_total_gb: +(this.cumulativeRxMb / 1024).toFixed(1),
+        tx_total_gb: +(this.cumulativeTxMb / 1024).toFixed(1)
       },
-      containers: containers,
+      containers,
       docker_summary: {
-        total: 6,
-        running: 6,
+        total: containers.length,
+        running: containers.length,
         paused: 0,
         stopped: 0
       },
       ports: [
-        { port: 80, proto: "tcp", process: "nginx", bind: "0.0.0.0" },
-        { port: 443, proto: "tcp", process: "nginx (tls)", bind: "0.0.0.0" },
-        { port: 3000, proto: "tcp", process: "seu-servico-web", bind: "0.0.0.0" },
-        { port: 5050, proto: "tcp", process: "seu-sentinel", bind: "127.0.0.1" },
-        { port: 5432, proto: "tcp", process: "seu-banco-dados", bind: "127.0.0.1" },
-        { port: 5678, proto: "tcp", process: "sua-automacao", bind: "127.0.0.1" },
-        { port: 6379, proto: "tcp", process: "seu-cache-redis", bind: "127.0.0.1" },
-        { port: 8080, proto: "tcp", process: "seu-conteiner-docker", bind: "0.0.0.0" },
-        { port: 22, proto: "tcp", process: "sshd", bind: "0.0.0.0" }
+        { port: 443, proto: "TCP", service: "Nginx TLS 1.3 Ingress", stack: "Reverse Proxy · Edge", bind: "0.0.0.0:443", state: "LISTEN", scope: "PUBLICO PROTEGIDO (WAF)", is_local: false },
+        { port: 3000, proto: "TCP", service: "Seu Serviço Web", stack: "Next.js 15 · SSR", bind: "127.0.0.1:3000", state: "LISTEN", scope: "ISOLADO (LOOPBACK)", is_local: true },
+        { port: 8080, proto: "TCP", service: "Seu Contêiner Docker", stack: "FastAPI / Go Worker", bind: "127.0.0.1:8080", state: "LISTEN", scope: "REDE DOCKER BRIDGE", is_local: true },
+        { port: 5432, proto: "TCP", service: "Seu Banco de Dados", stack: "PostgreSQL 16 Primary", bind: "127.0.0.1:5432", state: "LISTEN", scope: "ISOLADO (LOOPBACK)", is_local: true },
+        { port: 6379, proto: "TCP", service: "Cache Distribuído", stack: "Redis 7 In-Memory", bind: "127.0.0.1:6379", state: "LISTEN", scope: "ISOLADO (LOOPBACK)", is_local: true },
+        { port: 5678, proto: "TCP", service: "Sua Automação", stack: "Workflow Orchestrator", bind: "127.0.0.1:5678", state: "LISTEN", scope: "ZERO-TRUST TUNNEL", is_local: true },
+        { port: 5050, proto: "TCP", service: "Seu Sentinel Security", stack: "eBPF Shield Daemon", bind: "127.0.0.1:5050", state: "LISTEN", scope: "ISOLADO (LOOPBACK)", is_local: true },
+        { port: 22, proto: "TCP", service: "OpenSSH Daemon", stack: "Ed25519 Key-Only", bind: "0.0.0.0:22", state: "LISTEN", scope: "FIREWALL RESTRICTED", is_local: false }
       ],
-      systemd_services: [
-        { name: "docker.service", desc: "Docker Application Container Engine", status: "active", active: true, port: "-" },
-        { name: "nginx.service", desc: "Nginx High-Performance Edge Reverse Proxy", status: "active", active: true, port: "80, 443" },
-        { name: "sentinel-guard.service", desc: "Zero-Trust Kernel eBPF Threat Shield", status: "active", active: true, port: "5050" },
-        { name: "telemetry-agent.service", desc: "Streaming Metrics & Sparkline Daemon", status: "active", active: true, port: "61209" },
-        { name: "postgresql.service", desc: "PostgreSQL Database Engine", status: "active", active: true, port: "5432" },
-        { name: "cron.service", desc: "Linux Regular Task Scheduler", status: "active", active: true, port: "-" }
-      ],
+      services,
+      systemd_services: services,
       processes: [
-        { pid: 1420, name: "dockerd", user: "root", cpu_percent: 2.1, memory_percent: 1.8, memory_mb: 288, status: "R", time: "18:42", cmd: "/usr/bin/dockerd -H fd://" },
-        { pid: 2184, name: "node (web-app)", user: "node", cpu_percent: 1.6, memory_percent: 1.3, memory_mb: 210, status: "S", time: "14:10", cmd: "next-server (v15.0.0) [cluster-worker]" },
-        { pid: 2840, name: "postgres", user: "postgres", cpu_percent: 2.4, memory_percent: 3.0, memory_mb: 482, status: "S", time: "32:18", cmd: "postgres: writer process & wal receiver" },
-        { pid: 3110, name: "python3 (worker)", user: "app", cpu_percent: 0.9, memory_percent: 0.9, memory_mb: 145, status: "S", time: "09:55", cmd: "uvicorn main:app --workers 4 --port 8080" },
-        { pid: 3422, name: "redis-server", user: "redis", cpu_percent: 0.4, memory_percent: 0.4, memory_mb: 64, status: "S", time: "05:12", cmd: "/usr/bin/redis-server *:6379" },
-        { pid: 3890, name: "node (automation)", user: "node", cpu_percent: 1.2, memory_percent: 2.0, memory_mb: 320, status: "S", time: "11:04", cmd: "n8n-worker-orchestrator --sub-workflows" },
-        { pid: 4012, name: "sentinel-guard", user: "root", cpu_percent: 0.6, memory_percent: 0.6, memory_mb: 98, status: "S", time: "08:22", cmd: "sentinel-waf-daemon --ebpf-trace" },
-        { pid: 940, name: "nginx: worker", user: "www-data", cpu_percent: 0.8, memory_percent: 0.5, memory_mb: 80, status: "S", time: "16:02", cmd: "nginx: worker process (event-driven)" },
-        { pid: 812, name: "systemd-journald", user: "root", cpu_percent: 0.3, memory_percent: 0.4, memory_mb: 62, status: "S", time: "04:19", cmd: "/lib/systemd/systemd-journald" },
-        { pid: 654, name: "sshd", user: "root", cpu_percent: 0.1, memory_percent: 0.2, memory_mb: 32, status: "S", time: "01:05", cmd: "sshd: /usr/sbin/sshd -D [listener]" },
-        { pid: 512, name: "telemetry-agent", user: "glances", cpu_percent: 0.5, memory_percent: 0.4, memory_mb: 65, status: "S", time: "06:40", cmd: "python3 -m glances.agent --xmlrpc" },
-        { pid: 1, name: "systemd", user: "root", cpu_percent: 0.1, memory_percent: 0.2, memory_mb: 28, status: "S", time: "02:11", cmd: "/sbin/init splash" }
+        { pid: 1420, name: "dockerd", username: "root", cpu_percent: +(2.1 + (Math.sin(this.tickCount * 0.3) * 0.4)).toFixed(1), memory_percent: 1.8, num_threads: 18, status: "R", time: "18:42", cmd: "/usr/bin/dockerd -H fd://" },
+        { pid: 2184, name: "node (seu-servico-web)", username: "node", cpu_percent: +(1.6 + (Math.cos(this.tickCount * 0.4) * 0.5)).toFixed(1), memory_percent: 1.3, num_threads: 11, status: "S", time: "14:10", cmd: "next-server (v15.0.0) [cluster-worker]" },
+        { pid: 2840, name: "postgres (seu-banco)", username: "postgres", cpu_percent: +(2.4 + (Math.sin(this.tickCount * 0.25) * 0.6)).toFixed(1), memory_percent: 3.0, num_threads: 12, status: "S", time: "32:18", cmd: "postgres: writer process & wal receiver" },
+        { pid: 3110, name: "worker (seu-conteiner)", username: "app", cpu_percent: +(0.9 + (Math.cos(this.tickCount * 0.35) * 0.3)).toFixed(1), memory_percent: 0.9, num_threads: 8, status: "S", time: "09:55", cmd: "uvicorn main:app --workers 4 --port 8080" },
+        { pid: 3422, name: "redis-server", username: "redis", cpu_percent: 0.4, memory_percent: 0.4, num_threads: 5, status: "S", time: "05:12", cmd: "/usr/bin/redis-server 127.0.0.1:6379" },
+        { pid: 3890, name: "workflow-orchestrator", username: "node", cpu_percent: +(1.2 + (Math.sin(this.tickCount * 0.45) * 0.4)).toFixed(1), memory_percent: 2.0, num_threads: 14, status: "S", time: "11:04", cmd: "workflow-engine --workers 4 --subworkflows" },
+        { pid: 4012, name: "sentinel-shield", username: "root", cpu_percent: 0.6, memory_percent: 0.6, num_threads: 6, status: "S", time: "08:22", cmd: "sentinel-waf-daemon --ebpf-trace" },
+        { pid: 940, name: "nginx: worker", username: "www-data", cpu_percent: 0.8, memory_percent: 0.5, num_threads: 4, status: "S", time: "16:02", cmd: "nginx: worker process (event-driven)" },
+        { pid: 812, name: "systemd-journald", username: "root", cpu_percent: 0.3, memory_percent: 0.4, num_threads: 2, status: "S", time: "04:19", cmd: "/lib/systemd/systemd-journald" },
+        { pid: 654, name: "sshd", username: "root", cpu_percent: 0.1, memory_percent: 0.2, num_threads: 1, status: "S", time: "01:05", cmd: "sshd: /usr/sbin/sshd -D [listener]" },
+        { pid: 512, name: "telemetry-agent", username: "glances", cpu_percent: 0.5, memory_percent: 0.4, num_threads: 3, status: "S", time: "06:40", cmd: "python3 -m telemetry.agent --stream" },
+        { pid: 1, name: "systemd", username: "root", cpu_percent: 0.1, memory_percent: 0.2, num_threads: 1, status: "S", time: "02:11", cmd: "/sbin/init" }
       ]
     };
   },
 
   getContainerLogs(containerName) {
+    const t = this.tickCount;
     const now = new Date();
-    const timeStr = now.toISOString().replace('T', ' ').substring(0, 19);
+    const fmt = (offsetSec) => new Date(now.getTime() - offsetSec * 1000).toISOString().replace('T', ' ').substring(0, 19);
     const logs = [
-      `[${timeStr}] [INFO]  :: Container "${containerName}" status: HEALTHY (cgroups active)`,
-      `[${timeStr}] [INIT]  :: Isolated kernel namespace initialized successfully`,
-      `[${timeStr}] [NET]   :: Bridge interface eth0 established · MTU 1500`,
-      `[${timeStr}] [HTTP]  :: GET /healthz 200 OK · latency=0.42ms · client=internal-prober`,
-      `[${timeStr}] [WORK]  :: Dispatched background event worker queue · 0 pending backlog`,
-      `[${timeStr}] [METRIC]:: Memory allocation: stable · GC cycle completed in 1.2ms`,
-      `[${timeStr}] [SEC]   :: TLS handshake completed with cipher TLS_AES_256_GCM_SHA384`,
-      `[${timeStr}] [STATE] :: Process heartbeat verified · Zero-error state maintained`,
-      `[${timeStr}] [TRACE] :: Distributed trace propagation active · SpanID: 4f8a91b3e`,
-      `[${timeStr}] [READY] :: Listening for incoming cluster payloads with sub-millisecond response`
+      `[${fmt(18)}] [INIT]   :: Container "${containerName}" namespace & cgroups v2 verified`,
+      `[${fmt(15)}] [NET]    :: Virtual bridge eth0 active · MTU 1500 · Zero-Trust isolation ON`,
+      `[${fmt(12)}] [POOL]   :: Worker threads synchronized (8/8 ready · 0 queued jobs)`,
+      `[${fmt(9)}] [HTTP]   :: GET /healthz 200 OK · latency=0.${38 + (t % 9)}ms · probe=internal-edge`,
+      `[${fmt(6)}] [METRIC] :: Heap allocation stable · GC pause=1.${1 + (t % 4)}ms · swap=0B`,
+      `[${fmt(4)}] [SEC]    :: TLS 1.3 handshake verified (TLS_AES_256_GCM_SHA384)`,
+      `[${fmt(2)}] [TRACE]  :: Span propagated cleanly · TraceID=4f8a91b3e${(10 + t).toString(16)}`,
+      `[${fmt(0)}] [READY]  :: Heartbeat tick #${t} OK · Streaming simulated telemetry active`
     ];
     return logs.join('\n');
   }
@@ -286,6 +306,8 @@ const state = {
   pollTimer: null,
   glancesData: null,
   processFilterQuery: '',
+  sortColumn: 'cpu_percent',
+  sortDirection: 'desc',
   procSortField: 'cpu_percent',
   procSortAsc: false,
   sparklines: {
@@ -905,318 +927,131 @@ function setupIframeControls() {
 }
 
 /* =========================================================
-   3.5 LANÇADORES DIRETOS DE SISTEMAS NO NAVEGADOR ANDROID
+   3.5 MAPEAMENTO DE SISTEMAS & LAUNCHERS DA DEMO INTERATIVA
    ========================================================= */
-const TAILSCALE_HOST = 'srv-edge-alpha01.demo-cloud.internal';
-const TAILSCALE_IP = '100.99.207.96';
+const DEMO_HOST = 'srv-edge-alpha01.demo-cloud.internal';
+const DEMO_IP = '198.51.100.42';
+
+const HERO_TO_ARCH = {
+  deskcomm: 'web',
+  clienthunter: 'docker',
+  omniroute: 'database',
+  n8n: 'automation',
+  vpsmanager: 'security'
+};
 
 const SYSTEM_URLS = {
-  deskcomm: `https://${TAILSCALE_HOST}:3000`,
-  waha: `https://${TAILSCALE_HOST}:3030`,
-  clienthunter: `https://${TAILSCALE_HOST}:3333`,
-  omniroute: `https://${TAILSCALE_HOST}:20128`,
-  omniroute_api: `https://${TAILSCALE_HOST}:20128/v1`,
-  n8n: `https://${TAILSCALE_HOST}:5678`,
-  n8n_funnel: `https://${TAILSCALE_HOST}:8443`,
-  glances: `https://${TAILSCALE_HOST}:5050`,
-  vpsmanager: `https://${TAILSCALE_HOST}:5050/vps-manager/`,
-  vps_sentinel: `https://${TAILSCALE_HOST}:5059`,
-  vps_osint: `https://${TAILSCALE_HOST}:5060`
+  deskcomm: 'https://seu-servico-web.internal:3000',
+  clienthunter: 'https://seu-conteiner-docker.internal:8080',
+  omniroute: 'https://seu-banco-dados.internal:5432',
+  n8n: 'https://sua-automacao.internal:5678',
+  vpsmanager: 'https://seu-sentinel.internal:5050'
 };
 
 function openSystemInBrowser(target) {
   if (!target) return;
-
-  // Interceptador Oficial Android App para VPS Manager (Abre app nativo com.mateuscelestino.vpsmanager diretamente)
-  if (target === 'vpsmanager' || target === 'vps_manager') {
-    if (window.AndroidApp) {
-      if (typeof window.AndroidApp.openVpsManager === 'function') {
-        console.log('[SystemLauncher] Disparando openVpsManager nativo no Android');
-        window.AndroidApp.openVpsManager();
-        return;
-      }
-      if (typeof window.AndroidApp.openApp === 'function') {
-        console.log('[SystemLauncher] Disparando openApp(com.mateuscelestino.vpsmanager) nativo');
-        window.AndroidApp.openApp('com.mateuscelestino.vpsmanager');
-        return;
-      }
-    }
-  }
-
-  let finalUrl = SYSTEM_URLS[target] || target;
-
-  // Fallbacks de segurança estritos na rede Tailscale
-  if (finalUrl === 'deskcomm') finalUrl = `https://${TAILSCALE_HOST}:3000`;
-  if (finalUrl === 'clienthunter') finalUrl = `https://${TAILSCALE_HOST}:3333`;
-  if (finalUrl === 'omniroute') finalUrl = `https://${TAILSCALE_HOST}:20128`;
-  if (finalUrl === 'omniroute_api') finalUrl = `https://${TAILSCALE_HOST}:20128/v1`;
-  if (finalUrl === 'n8n') finalUrl = `https://${TAILSCALE_HOST}:5678`;
-  if (finalUrl === 'waha') finalUrl = `https://${TAILSCALE_HOST}:3030`;
-  if (finalUrl === 'n8n_funnel') finalUrl = `https://${TAILSCALE_HOST}:8443`;
-  if (finalUrl === 'vpsmanager' || finalUrl === 'vps_manager') finalUrl = `https://${TAILSCALE_HOST}:5050/vps-manager/`;
-  if (finalUrl === 'vps_sentinel') finalUrl = `https://${TAILSCALE_HOST}:5059`;
-  if (finalUrl === 'vps_osint') finalUrl = `https://${TAILSCALE_HOST}:5060`;
-
-  // Mapeamentos de links de proxy ou URLs antigas
-  if (typeof finalUrl === 'string') {
-    if (finalUrl.includes('proxy/deskcomm') || finalUrl.includes(':3000')) {
-      finalUrl = `https://${TAILSCALE_HOST}:3000`;
-    } else if (finalUrl.includes('proxy/clienthunter') || finalUrl.includes(':3333')) {
-      finalUrl = `https://${TAILSCALE_HOST}:3333`;
-    } else if (finalUrl.includes('proxy/omniroute') || finalUrl.includes(':20128')) {
-      finalUrl = finalUrl.includes('/v1') ? `https://${TAILSCALE_HOST}:20128/v1` : `https://${TAILSCALE_HOST}:20128`;
-    } else if (finalUrl.includes('proxy/n8n') || finalUrl.includes(':5678')) {
-      finalUrl = `https://${TAILSCALE_HOST}:5678`;
-    } else if (finalUrl.includes('proxy/waha') || finalUrl.includes(':3030')) {
-      finalUrl = `https://${TAILSCALE_HOST}:3030`;
-    } else if (finalUrl.includes(':8443')) {
-      finalUrl = `https://${TAILSCALE_HOST}:8443`;
-    } else if (finalUrl.startsWith('http://' + TAILSCALE_HOST)) {
-      finalUrl = finalUrl.replace('http://', 'https://');
-    }
-  }
-
-  console.log('[SystemLauncher] Abrindo no Navegador Principal do Android:', finalUrl);
-
-  // 1. Prioridade máxima: JavascriptInterface nativa AndroidApp (Intent ACTION_VIEW na UI Thread)
-  if (window.AndroidApp && typeof window.AndroidApp.openInBrowser === 'function') {
-    try {
-      window.AndroidApp.openInBrowser(finalUrl);
-      return;
-    } catch (e) {
-      console.warn('Erro na interface AndroidApp.openInBrowser:', e);
-    }
-  }
-
-  // 2. Fallback padrão: janela/aba do navegador
-  try {
-    const w = window.open(finalUrl, '_blank');
-    if (!w) {
-      window.location.href = finalUrl;
-    }
-  } catch (err) {
-    window.location.href = finalUrl;
+  const archKey = HERO_TO_ARCH[target] || target;
+  if (typeof window.openDemoArchitectureModal === 'function') {
+    window.openDemoArchitectureModal(archKey);
   }
 }
 
 window.openSystemInBrowser = openSystemInBrowser;
 
 function setupHeroLaunchers() {
-  // Ícones Hero e Títulos clicáveis
+  // Ícones Hero e Títulos clicáveis abrem o modal arquitetural da demo
   document.querySelectorAll('.clickable-hero-icon, .clickable-hero-title').forEach(el => {
-    el.addEventListener('click', (e) => {
+    const triggerModal = (e) => {
       e.preventDefault();
       e.stopPropagation();
       const heroId = el.getAttribute('data-hero');
-      if (heroId) {
-        openSystemInBrowser(heroId);
+      const archKey = HERO_TO_ARCH[heroId] || 'web';
+      if (typeof window.openDemoArchitectureModal === 'function') {
+        window.openDemoArchitectureModal(archKey);
       }
-    });
-  });
-
-  // Botões de Ação diretos nos Hero Cards
-  document.querySelectorAll('.hero-btn-primary, .hero-btn-secondary, a.win-btn').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      e.preventDefault();
-      e.stopPropagation();
-      const href = btn.getAttribute('href') || '';
-      const heroArticle = btn.closest('.hero-card');
-      const heroId = heroArticle ? heroArticle.getAttribute('data-hero') : null;
-
-      let target = href;
-      if (btn.id === 'link-waha') target = 'waha';
-      else if (btn.id === 'link-n8n-funnel') target = 'n8n_funnel';
-      else if (btn.id === 'link-omniroute-api') target = 'omniroute_api';
-      else if (heroId) target = heroId;
-
-      openSystemInBrowser(target);
+    };
+    el.addEventListener('click', triggerModal);
+    el.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        triggerModal(e);
+      }
     });
   });
 }
 
 /* =========================================================
-   4. TELEMETRIA DOS SERVIÇOS & STATUS
+   4. TELEMETRIA DOS SERVIÇOS & VIEWPORTS SIMULADOS
    ========================================================= */
+function updateHeroViewportMetrics() {
+  const stats = DemoSimulationEngine.getHeroViewportStats();
+
+  const webQps = document.getElementById('sim-web-qps');
+  const webLat = document.getElementById('sim-web-lat');
+  const webBadge = document.getElementById('deskcomm-status-badge');
+  if (webQps) webQps.textContent = `${stats.webQps} req/s`;
+  if (webLat) webLat.textContent = `${stats.webLat} ms`;
+  if (webBadge) webBadge.textContent = `ONLINE · ${stats.webBadgeLat}ms`;
+
+  const dockerWorkers = document.getElementById('sim-docker-workers');
+  const dockerQueue = document.getElementById('sim-docker-queue');
+  const dockerBadge = document.getElementById('clienthunter-status-badge');
+  if (dockerWorkers) dockerWorkers.textContent = stats.dockerWorkers;
+  if (dockerQueue) dockerQueue.textContent = stats.dockerQueue;
+  if (dockerBadge) dockerBadge.textContent = `ONLINE · ${stats.dockerBadgeLat}ms`;
+
+  const dbQps = document.getElementById('sim-db-qps');
+  const dbBadge = document.getElementById('omniroute-status-badge');
+  if (dbQps) dbQps.textContent = `${stats.dbQps} QPS`;
+  if (dbBadge) dbBadge.textContent = `ONLINE · ${stats.dbBadgeLat}ms`;
+
+  const autoExec = document.getElementById('sim-auto-exec');
+  const autoBadge = document.getElementById('n8n-status-badge');
+  if (autoExec) autoExec.textContent = stats.autoExec;
+  if (autoBadge) autoBadge.textContent = `ONLINE · ${stats.autoBadgeLat}ms`;
+
+  const secThreats = document.getElementById('sim-sec-threats');
+  const secBadge = document.getElementById('vpsmanager-status-badge');
+  if (secThreats) secThreats.textContent = `${stats.secThreats} HOJE`;
+  if (secBadge) secBadge.textContent = `ONLINE · ${stats.secBadgeLat}ms`;
+}
+
 async function fetchServiceStatus() {
   try {
-    let data;
-    try {
-      const res = await fetch(API_BASE + '/api/status');
-      if (res.ok) data = await res.json();
-    } catch (e) {}
+    let data = null;
+    if (USE_LIVE_BACKEND_API) {
+      try {
+        const res = await fetch(API_BASE + '/api/status');
+        const ct = res.headers.get('content-type') || '';
+        if (res.ok && ct.includes('application/json')) {
+          data = await res.json();
+        }
+      } catch (e) {}
+    }
 
     if (!data || !data.services) {
-      data = {
-        services: {
-          deskcomm: { online: true, latency_ms: 14, url: "https://seu-servico-web.internal:3000" },
-          clienthunter: { online: true, latency_ms: 9, url: "https://seu-conteiner-docker.internal:8080" },
-          omniroute: { online: true, latency_ms: 2, url: "https://seu-banco-dados.internal:5432" },
-          n8n: { online: true, latency_ms: 18, url: "https://sua-automacao.internal:5678" },
-          vpsmanager: { online: true, latency_ms: 4, url: "https://seu-sentinel.internal:5050" }
-        }
-      };
+      updateHeroViewportMetrics();
+      return;
     }
+
     const s = data.services || {};
-
-    // Deskcomm
-    if (s.deskcomm) {
-      const badge = document.getElementById('deskcomm-status-badge');
-      const btn = document.getElementById('link-deskcomm');
-      const urlDisp = document.getElementById('deskcomm-url-display');
-      const winOpen = document.getElementById('btn-open-deskcomm-win');
-      const iframe = document.getElementById('iframe-deskcomm');
-      
-      let url = s.deskcomm.url || `https://${TAILSCALE_HOST}:3000`;
-      if (url.includes('trycloudflare') || url.includes('localhost') || url.includes('127.0.0.1') || url.includes('198.51.100.42')) {
-        url = `https://${TAILSCALE_HOST}:3000`;
+    const syncBadge = (elId, item) => {
+      const el = document.getElementById(elId);
+      if (el && item) {
+        el.textContent = item.online ? `ONLINE · ${item.latency_ms}ms` : 'OFFLINE';
       }
-      if (url.startsWith('http://' + TAILSCALE_HOST)) {
-        url = url.replace('http://', 'https://');
-      }
-
-      SYSTEM_URLS.deskcomm = url;
-      if (badge) badge.textContent = s.deskcomm.online ? `ONLINE · ${s.deskcomm.latency_ms}ms` : 'OFFLINE';
-      if (btn) btn.href = url;
-      if (winOpen) winOpen.href = url;
-      if (urlDisp) urlDisp.textContent = url;
-      if (iframe && !iframe.getAttribute('data-loaded')) {
-        iframe.src = API_BASE + '/proxy/deskcomm';
-        iframe.setAttribute('data-loaded', 'true');
-      }
-    }
-
-    // WAHA Motor
-    if (s.waha) {
-      const btnWaha = document.getElementById('link-waha');
-      let url = s.waha.url || `https://${TAILSCALE_HOST}:3030`;
-      if (url.includes('trycloudflare') || url.includes('localhost') || url.includes('127.0.0.1') || url.includes('198.51.100.42')) {
-        url = `https://${TAILSCALE_HOST}:3030`;
-      }
-      if (url.startsWith('http://' + TAILSCALE_HOST)) {
-        url = url.replace('http://', 'https://');
-      }
-      SYSTEM_URLS.waha = url;
-      if (btnWaha) btnWaha.href = url;
-    }
-
-    // Client Hunter Suite
-    if (s.clienthunter) {
-      const badge = document.getElementById('clienthunter-status-badge');
-      const btn = document.getElementById('link-clienthunter');
-      const urlDisp = document.getElementById('clienthunter-url-display');
-      const winOpen = document.getElementById('btn-open-clienthunter-win');
-      const iframe = document.getElementById('iframe-clienthunter');
-      let url = s.clienthunter.url || `https://${TAILSCALE_HOST}:3333`;
-      if (url.includes('trycloudflare') || url.includes('localhost') || url.includes('127.0.0.1') || url.includes('198.51.100.42')) {
-        url = `https://${TAILSCALE_HOST}:3333`;
-      }
-      if (url.startsWith('http://' + TAILSCALE_HOST)) {
-        url = url.replace('http://', 'https://');
-      }
-
-      SYSTEM_URLS.clienthunter = url;
-      if (badge) badge.textContent = s.clienthunter.online ? `ONLINE · ${s.clienthunter.latency_ms}ms` : 'OFFLINE';
-      if (btn) btn.href = url;
-      if (winOpen) winOpen.href = url;
-      if (urlDisp) urlDisp.textContent = url;
-      if (iframe && !iframe.getAttribute('data-loaded')) {
-        iframe.src = API_BASE + '/proxy/clienthunter';
-        iframe.setAttribute('data-loaded', 'true');
-      }
-    }
-
-    // OmniRoute AI Gateway Supreme
-    if (s.omniroute) {
-      const badge = document.getElementById('omniroute-status-badge');
-      const btn = document.getElementById('link-omniroute');
-      const btnApi = document.getElementById('link-omniroute-api');
-      const urlDisp = document.getElementById('omniroute-url-display');
-      const winOpen = document.getElementById('btn-open-omniroute-win');
-      const iframe = document.getElementById('iframe-omniroute');
-      let url = s.omniroute.url || `https://${TAILSCALE_HOST}:20128`;
-      if (url.includes('trycloudflare') || url.includes('localhost') || url.includes('127.0.0.1') || url.includes('198.51.100.42')) {
-        url = `https://${TAILSCALE_HOST}:20128`;
-      }
-      if (url.startsWith('http://' + TAILSCALE_HOST)) {
-        url = url.replace('http://', 'https://');
-      }
-
-      SYSTEM_URLS.omniroute = url;
-      SYSTEM_URLS.omniroute_api = `${url}/v1`;
-      if (badge) badge.textContent = s.omniroute.online ? `ONLINE · ${s.omniroute.latency_ms}ms` : 'OFFLINE';
-      if (btn) btn.href = url;
-      if (btnApi) btnApi.href = `${url}/v1`;
-      if (winOpen) winOpen.href = url;
-      if (urlDisp) urlDisp.textContent = url;
-      if (iframe && !iframe.getAttribute('data-loaded')) {
-        iframe.src = API_BASE + '/proxy/omniroute';
-        iframe.setAttribute('data-loaded', 'true');
-      }
-    }
-
-    // n8n Workflow Automation
-    if (s.n8n || s.openclaw) {
-      const d = s.n8n || s.openclaw;
-      const badge = document.getElementById('n8n-status-badge') || document.getElementById('openclaw-status-badge');
-      const btn = document.getElementById('link-n8n') || document.getElementById('link-openclaw');
-      const urlDisp = document.getElementById('n8n-url-display') || document.getElementById('openclaw-url-display');
-      const winOpen = document.getElementById('btn-open-n8n-win') || document.getElementById('btn-open-openclaw-win');
-      const iframe = document.getElementById('iframe-n8n') || document.getElementById('iframe-openclaw');
-      let url = d.url || `https://${TAILSCALE_HOST}:5678`;
-      if (url.includes('trycloudflare') || url.includes('localhost') || url.includes('127.0.0.1') || url.includes('198.51.100.42')) {
-        url = `https://${TAILSCALE_HOST}:5678`;
-      }
-      if (url.startsWith('http://' + TAILSCALE_HOST)) {
-        url = url.replace('http://', 'https://');
-      }
-
-      SYSTEM_URLS.n8n = url;
-      if (badge) badge.textContent = d.online ? `ONLINE · ${d.latency_ms}ms` : 'OFFLINE';
-      if (btn) btn.href = url;
-      if (winOpen) winOpen.href = url;
-      if (urlDisp) urlDisp.textContent = url;
-      if (iframe && !iframe.getAttribute('data-loaded')) {
-        iframe.src = API_BASE + '/proxy/n8n';
-        iframe.setAttribute('data-loaded', 'true');
-      }
-    }
-
-    // VPS Manager & Sentinel Guardian Suite
-    const vpsData = s.vpsmanager || s.sentinel;
-    if (vpsData || s.sentinel || s.osint) {
-      const badge = document.getElementById('vpsmanager-status-badge');
-      const btn = document.getElementById('link-vpsmanager');
-      const btnSent = document.getElementById('link-vps-sentinel');
-      const urlDisp = document.getElementById('vpsmanager-url-display');
-      const winOpen = document.getElementById('btn-open-vpsmanager-win');
-      const iframe = document.getElementById('iframe-vpsmanager');
-
-      let url = (vpsData && vpsData.url) || `https://${TAILSCALE_HOST}:5050/vps-manager/`;
-      let sentinelUrl = (s.sentinel && s.sentinel.url) || `https://${TAILSCALE_HOST}:5059`;
-
-      SYSTEM_URLS.vpsmanager = url;
-      SYSTEM_URLS.vps_sentinel = sentinelUrl;
-
-      const isOnline = (vpsData && vpsData.online) || (s.sentinel && s.sentinel.online) || (s.osint && s.osint.online);
-      const lat = (vpsData && vpsData.latency_ms) || (s.sentinel && s.sentinel.latency_ms) || 12;
-
-      if (badge) badge.textContent = isOnline ? `ONLINE · ${lat}ms` : 'OFFLINE';
-      if (btn) btn.href = url;
-      if (btnSent) btnSent.href = sentinelUrl;
-      if (winOpen) winOpen.href = url;
-      if (urlDisp) urlDisp.textContent = url;
-      if (iframe && !iframe.getAttribute('data-loaded')) {
-        iframe.src = '/vps-manager/';
-        iframe.setAttribute('data-loaded', 'true');
-      }
-    }
+    };
+    syncBadge('deskcomm-status-badge', s.deskcomm);
+    syncBadge('clienthunter-status-badge', s.clienthunter);
+    syncBadge('omniroute-status-badge', s.omniroute);
+    syncBadge('n8n-status-badge', s.n8n);
+    syncBadge('vpsmanager-status-badge', s.vpsmanager || s.sentinel);
   } catch (err) {
-    console.warn('Aviso: /api/status em atraso:', err);
+    updateHeroViewportMetrics();
   }
 }
 
 /* =========================================================
-   5. TELEMETRIA DOCKER NO HUD (INTEGRADO AO GLANCES BACKEND)
+   5. TELEMETRIA DOCKER NO HUD
    ========================================================= */
 function renderDockerHudList(containers) {
   const listEl = document.getElementById('docker-containers-list');
@@ -1274,13 +1109,16 @@ function renderDockerHudList(containers) {
 
 async function fetchDockerTelemetry() {
   try {
-    let containers;
-    try {
-      const res = await fetch(API_BASE + '/api/docker');
-      if (res.ok) {
-        containers = await res.json();
-      }
-    } catch (e) {}
+    let containers = null;
+    if (USE_LIVE_BACKEND_API) {
+      try {
+        const res = await fetch(API_BASE + '/api/docker');
+        const ct = res.headers.get('content-type') || '';
+        if (res.ok && ct.includes('application/json')) {
+          containers = await res.json();
+        }
+      } catch (e) {}
+    }
 
     if (!containers || !Array.isArray(containers)) {
       containers = DemoSimulationEngine.getContainers();
@@ -1486,35 +1324,51 @@ async function fetchContainerLogs() {
   const consoleEl = document.getElementById('modal-logs-console');
   const tsEl = document.getElementById('modal-logs-timestamp');
 
-  try {
-    const res = await fetch(`${API_BASE}/api/docker/logs?name=${encodeURIComponent(state.activeLogsContainer)}&tail=80`);
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const data = await res.json();
+  let logsText = null;
+  let linesCount = 8;
 
-    if (consoleEl) {
-      consoleEl.textContent = data.logs || 'Nenhum log disponível.';
-      consoleEl.scrollTop = consoleEl.scrollHeight;
-    }
-    if (tsEl) {
-      const d = new Date();
-      tsEl.textContent = `Atualizado às ${d.toLocaleTimeString()} (${data.tail || 80} linhas)`;
-    }
-  } catch (err) {
-    if (consoleEl) consoleEl.textContent = `Falha ao sincronizar logs: ${err.message}`;
+  if (USE_LIVE_BACKEND_API) {
+    try {
+      const res = await fetch(`${API_BASE}/api/docker/logs?name=${encodeURIComponent(state.activeLogsContainer)}&tail=80`);
+      const ct = res.headers.get('content-type') || '';
+      if (res.ok && ct.includes('application/json')) {
+        const data = await res.json();
+        logsText = data.logs;
+        linesCount = data.tail || 80;
+      }
+    } catch (e) {}
+  }
+
+  if (!logsText) {
+    DemoSimulationEngine.tickCount++;
+    logsText = DemoSimulationEngine.getContainerLogs(state.activeLogsContainer);
+    linesCount = logsText.split('\n').length;
+  }
+
+  if (consoleEl) {
+    consoleEl.textContent = logsText || 'Nenhum log disponível.';
+    consoleEl.scrollTop = consoleEl.scrollHeight;
+  }
+  if (tsEl) {
+    const d = new Date();
+    tsEl.textContent = `Atualizado às ${d.toLocaleTimeString()} (${linesCount} linhas · DEMO STREAM)`;
   }
 }
 
 /* Coleta e Renderização Central de Telemetria */
 async function fetchGlancesTelemetry() {
   try {
-    let data;
-    try {
-      const res = await fetch(API_BASE + '/api/glances');
-      if (res.ok) {
-        data = await res.json();
+    let data = null;
+    if (USE_LIVE_BACKEND_API) {
+      try {
+        const res = await fetch(API_BASE + '/api/glances');
+        const ct = res.headers.get('content-type') || '';
+        if (res.ok && ct.includes('application/json')) {
+          data = await res.json();
+        }
+      } catch (e) {
+        // Fallback para simulação autônoma em ambiente web/Vercel
       }
-    } catch (e) {
-      // Fallback para simulação autônoma em ambiente web/Vercel
     }
 
     if (!data) {
@@ -1620,6 +1474,7 @@ async function fetchGlancesTelemetry() {
       const memUsedEl = document.getElementById('mon-mem-used');
       const memCachedEl = document.getElementById('mon-mem-cached');
       const memFreeEl = document.getElementById('mon-mem-free');
+      const memTotEl = document.getElementById('mon-mem-total-val');
       const memBarUsed = document.getElementById('mon-mem-bar-used');
       const memBarCached = document.getElementById('mon-mem-bar-cached');
 
@@ -1627,6 +1482,7 @@ async function fetchGlancesTelemetry() {
       if (memUsedEl) memUsedEl.textContent = `${data.mem.used_gb} GB`;
       if (memCachedEl) memCachedEl.textContent = `${data.mem.cached_gb || '0.0'} GB`;
       if (memFreeEl) memFreeEl.textContent = `${data.mem.free_gb} GB`;
+      if (memTotEl) memTotEl.textContent = `${data.mem.total_gb.toFixed(1)} GB`;
 
       if (memBarUsed) {
         const usedPct = Math.round((data.mem.used_gb / data.mem.total_gb) * 100);
@@ -1675,7 +1531,7 @@ async function fetchGlancesTelemetry() {
     const uptimeChip = document.getElementById('mon-vps-uptime-chip');
     const cpuModelName = document.getElementById('mon-cpu-model-name');
     if (uptimeChip && data.system) uptimeChip.textContent = `UPTIME: ${data.system.uptime || 'Ativo'}`;
-    if (cpuModelName && data.system) cpuModelName.textContent = data.system.cpu_model || 'ARM Neoverse-N1 (Ampere Altra)';
+    if (cpuModelName && data.system) cpuModelName.textContent = data.system.cpu_model || 'AMD EPYC 7763 (4 vCPUs Dedicated)';
 
     renderServicesGrid(data.services || []);
     renderMiniHighlights(data);
@@ -1789,13 +1645,18 @@ function renderMiniHighlights(data) {
 function renderCpuDetailed(cpu) {
   if (!cpu) return;
 
+  const coreCountEl = document.getElementById('mon-cpu-core-count');
+  if (coreCountEl && Array.isArray(cpu.cores)) {
+    coreCountEl.textContent = `${cpu.cores.length} NÚCLEOS DISPONÍVEIS`;
+  }
+
   const coresCont = document.getElementById('mon-cpu-cores-container');
   if (coresCont && cpu.cores) {
     coresCont.innerHTML = cpu.cores.map((c, i) => {
       return `
         <div class="core-detail-box mono">
           <div class="core-det-top">
-            <span class="core-det-name">NÚCLEO ARM CORE ${c.core !== undefined ? c.core : i}</span>
+            <span class="core-det-name">vCPU CORE ${c.core !== undefined ? c.core : i}</span>
             <span class="core-det-val">${c.total}%</span>
           </div>
           <div class="meter-track">
@@ -1804,7 +1665,7 @@ function renderCpuDetailed(cpu) {
           <div class="cycle-row" style="font-size:0.65rem; border:none; padding:0;">
             <span class="c-label">User: ${c.user}%</span>
             <span class="c-label">System: ${c.system}%</span>
-            <span class="c-label">IOWait: ${c.iowait}%</span>
+            <span class="c-label">IOWait: ${c.iowait !== undefined ? c.iowait : 0.4}%</span>
           </div>
         </div>
       `;
@@ -2178,61 +2039,115 @@ function setupDemoIntro() {
   const btnEnter = document.getElementById('btn-enter-demo');
   const btnReplay = document.getElementById('btn-replay-intro');
 
-  let finished = false;
+  let bootTimers = [];
+  let hideDisplayTimer = null;
+  let revealed = false;
+
+  function clearAllTimers() {
+    bootTimers.forEach((id) => clearTimeout(id));
+    bootTimers = [];
+    if (hideDisplayTimer) {
+      clearTimeout(hideDisplayTimer);
+      hideDisplayTimer = null;
+    }
+  }
 
   function revealApp() {
-    if (finished) return;
-    finished = true;
-    if (splash) splash.classList.add('hidden');
-    if (appShell) appShell.classList.add('app-revealed');
+    clearAllTimers();
+
+    if (progressBar) progressBar.style.width = '100%';
+    if (progressPct) progressPct.textContent = '100%';
+    if (progressStatus) progressStatus.textContent = 'INTERFACE PRONTA';
+
+    if (splash) {
+      splash.style.removeProperty('opacity');
+      splash.style.removeProperty('visibility');
+      splash.style.pointerEvents = 'none';
+      splash.classList.add('hidden');
+      hideDisplayTimer = setTimeout(() => {
+        if (splash.classList.contains('hidden')) {
+          splash.style.display = 'none';
+        }
+      }, 900);
+    }
+
+    if (appShell && !revealed) {
+      void appShell.offsetWidth;
+      appShell.classList.add('app-revealed');
+    } else if (appShell) {
+      appShell.classList.add('app-revealed');
+    }
+
+    revealed = true;
   }
 
   function startSequence() {
-    finished = false;
+    clearAllTimers();
+    revealed = false;
+
     if (splash) {
+      splash.style.removeProperty('opacity');
+      splash.style.removeProperty('visibility');
+      splash.style.removeProperty('pointer-events');
+      splash.style.display = 'flex';
+      void splash.offsetWidth;
       splash.classList.remove('hidden');
-      splash.style.opacity = '1';
-      splash.style.visibility = 'visible';
     }
-    if (appShell) appShell.classList.remove('app-revealed');
+
+    if (appShell) {
+      appShell.classList.remove('app-revealed');
+    }
+
+    if (progressBar) progressBar.style.width = '0%';
+    if (progressPct) progressPct.textContent = '0%';
+    if (progressStatus) progressStatus.textContent = 'INICIALIZANDO...';
 
     const steps = [
-      { pct: 25, delay: 200, status: "INICIALIZANDO SUBSISTEMAS VIRTUAIS...", line: "boot-line-1" },
-      { pct: 55, delay: 600, status: "CARREGANDO 34 SHADERS WEBGL EM GPU...", line: "boot-line-2" },
-      { pct: 85, delay: 1000, status: "SINCRONIZANDO TELEMETRIA DO CLUSTER...", line: "boot-line-3" },
-      { pct: 100, delay: 1400, status: "INTERFACE PRONTA · AMBIENTE BLINDADO", line: "boot-line-4" }
+      { pct: 30, delay: 180, status: 'INICIALIZANDO...' },
+      { pct: 65, delay: 520, status: 'CARREGANDO AMBIENTE...' },
+      { pct: 90, delay: 880, status: 'SINCRONIZANDO...' },
+      { pct: 100, delay: 1240, status: 'SISTEMA PRONTO' }
     ];
 
     steps.forEach((s) => {
-      setTimeout(() => {
-        if (finished) return;
+      bootTimers.push(setTimeout(() => {
+        if (revealed) return;
         if (progressBar) progressBar.style.width = `${s.pct}%`;
         if (progressPct) progressPct.textContent = `${s.pct}%`;
         if (progressStatus) progressStatus.textContent = s.status;
-
-        const lineEl = document.getElementById(s.line);
-        if (lineEl) {
-          lineEl.classList.add('active');
-          lineEl.classList.add('completed');
-        }
-      }, s.delay);
+      }, s.delay));
     });
 
-    // Reveal final suave
-    setTimeout(() => {
-      if (!finished) revealApp();
-    }, 1800);
+    // Reveal cinematográfico automático após conclusão suave do boot
+    bootTimers.push(setTimeout(() => {
+      revealApp();
+    }, 1850));
   }
 
   if (btnEnter) {
-    btnEnter.addEventListener('click', revealApp);
+    btnEnter.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      revealApp();
+    });
   }
 
   if (btnReplay) {
-    btnReplay.addEventListener('click', () => {
+    btnReplay.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
       startSequence();
     });
   }
+
+  document.addEventListener('keydown', (e) => {
+    if (!revealed && splash && !splash.classList.contains('hidden')) {
+      if (e.key === 'Enter' || e.key === 'Escape' || e.key === ' ') {
+        e.preventDefault();
+        revealApp();
+      }
+    }
+  });
 
   // Dispara automaticamente na montagem da demo
   startSequence();
@@ -2246,53 +2161,87 @@ function setupDemoModalHandlers() {
 
   const ARCH_DATA = {
     web: {
-      title: "Arquitetura: Aplicação Web Full-Stack",
-      desc: "Instância de produção desenvolvida com Next.js 15, TypeScript e Tailwind CSS. Projetada para altíssima densidade de tráfego, renderização híbrida server-side/client-side, otimização de Core Web Vitals e tolerância a falhas na borda com CDN global."
+      title: "Arquitetura: Seu Serviço Web Aqui",
+      stack: "Next.js 15 · TypeScript · Tailwind CSS · Port 3000",
+      desc: "Instância de demonstração para sua plataforma web, portal ou SaaS full-stack. Projetada para alta densidade de tráfego, renderização híbrida server-side/client-side, otimização de Core Web Vitals e tolerância a falhas na borda via TLS 1.3.",
+      specs: "• <strong>Isolamento de Recursos:</strong> Limites estritos de CPU e Memória em container Alpine.<br>• <strong>Observabilidade Integrada:</strong> Telemetria HTTP/2 e latência P95 monitoradas em tempo real.<br>• <strong>Zero-Trust Networking:</strong> Tráfego de entrada validado por Reverse Proxy antes do endpoint."
     },
     docker: {
-      title: "Arquitetura: Microsserviço & Worker Container",
-      desc: "Contêiner conteinerizado em cluster Linux isolado por cgroups e namespaces. Processamento assíncrono de eventos através de filas Redis, endpoints de alta velocidade em Go/FastAPI e balanceamento dinâmico de carga com escalabilidade horizontal."
+      title: "Arquitetura: Seu Contêiner Docker Aqui",
+      stack: "Docker Engine v27 · FastAPI / Go · Redis Workers · Port 8080",
+      desc: "Microserviço conteinerizado em cluster Linux isolado por cgroups v2 e namespaces de kernel. Processa eventos assíncronos em alta vazão através de filas em memória com escalabilidade horizontal e healthchecks contínuos.",
+      specs: "• <strong>Cgroups & Namespaces:</strong> Limitação determinística de memória e compartilhamento de CPU.<br>• <strong>Auto-Healing Nativo:</strong> Healthcheck contínuo em <code>/healthz</code> com política <code>restart: always</code>.<br>• <strong>Logs em Streaming:</strong> Use o botão <strong>LOGS AO VIVO</strong> para inspecionar eventos simulados."
     },
     database: {
-      title: "Arquitetura: Cluster de Dados & In-Memory Cache",
-      desc: "Camada de armazenamento com PostgreSQL 16 para persistência transacional estrita (ACID) e Redis 7 para cache em memória com sub-millisecond latency. Inclui réplicas de leitura síncrona, balanceamento de conexões via PgBouncer e snapshots contínuos."
+      title: "Arquitetura: Seu Banco de Dados Aqui",
+      stack: "PostgreSQL 16 · Redis 7 · WAL Replicas · Ports 5432 / 6379",
+      desc: "Camada de persistência transacional estrita (ACID) combinada a cache distribuído in-memory com latência sub-milissegundo. Inclui pool otimizado de conexões e snapshots point-in-time.",
+      specs: "• <strong>Conformidade ACID & WAL:</strong> Replicação síncrona de logs e recuperação imediata.<br>• <strong>Cache Hit Ratio 99.8%:</strong> Aceleração de leituras críticas no Redis 7 in-memory.<br>• <strong>Segmento Isolado:</strong> Porta exposta apenas em loopback interno sem acesso público direto."
     },
     automation: {
-      title: "Arquitetura: Central de Automação & Agentes Cognitivos",
-      desc: "Orquestrador de fluxos com nós distribuídos e integração de webhooks. Executa rotinas assíncronas, pipelines orientados a eventos e integração com modelos de inteligência artificial de múltiplos provedores de forma 100% autônoma."
+      title: "Arquitetura: Sua Automação de Workflows Aqui",
+      stack: "Workflow Engine · Multi-Agent IA · Webhook Gateway · Port 5678",
+      desc: "Orquestrador de pipelines orientado a eventos e agentes inteligentes com execução assíncrona, filas de reprocessamento e integração padronizada de webhooks externos.",
+      specs: "• <strong>Arquitetura Event-Driven:</strong> Webhooks autenticados com fila de backpressure.<br>• <strong>Agentes Autônomos:</strong> Roteamento modular entre múltiplos pipelines e modelos IA.<br>• <strong>Auditoria de Execuções:</strong> Registro granular de taxa de sucesso e duração por etapa."
     },
     security: {
-      title: "Arquitetura: Sentinel Shield & Defesa Perimetral",
-      desc: "Camada de proteção e monitoramento contínuo em tempo real. Implementa filtragem perimetral, firewall inteligente com regras adaptativas, auditoria eBPF no kernel Linux e certificados TLS 1.3 com criptografia de ponta a ponta."
+      title: "Arquitetura: Seu Módulo de Segurança Aqui",
+      stack: "Sentinel Shield · WAF Adaptativo · eBPF Kernel · Port 5050",
+      desc: "Camada perimetral de defesa e monitoramento contínuo do servidor. Implementa mitigação de anomalias, filtragem de requisições, auditoria eBPF em nível de kernel Linux e criptografia TLS 1.3.",
+      specs: "• <strong>Defesa Perimetral WAF:</strong> Bloqueio preventivo de varreduras e tráfego malicioso.<br>• <strong>Integridade de Kernel:</strong> Monitoramento contínuo de syscalls, portas abertas e sockets.<br>• <strong>Zero-Trust Access:</strong> Serviços críticos isolados em interface interna <code>127.0.0.1</code>."
     }
   };
 
+  function openDemoArchitectureModal(target) {
+    const info = ARCH_DATA[target] || ARCH_DATA.web;
+    if (headline) headline.textContent = info.title;
+    if (bodyContent) {
+      bodyContent.innerHTML = `
+        <div class="demo-info-item">
+          <h4>Stack & Topologia Demonstrada</h4>
+          <p class="mono" style="color:#93c5fd; margin-bottom:8px;">${info.stack}</p>
+          <p>${info.desc}</p>
+        </div>
+        <div class="demo-info-item">
+          <h4>Padrões de Engenharia Aplicados</h4>
+          <p>${info.specs}</p>
+        </div>
+      `;
+    }
+    if (modal) modal.style.display = 'flex';
+  }
+
+  window.openDemoArchitectureModal = openDemoArchitectureModal;
+
   document.querySelectorAll('.win-demo-action, .win-demo-info').forEach(btn => {
     btn.addEventListener('click', (e) => {
+      e.preventDefault();
       e.stopPropagation();
       const target = btn.getAttribute('data-target') || 'web';
-      const info = ARCH_DATA[target] || ARCH_DATA.web;
-      if (headline) headline.textContent = info.title;
-      if (bodyContent) {
-        bodyContent.innerHTML = `
-          <div class="demo-info-item">
-            <h4>Visão Técnica da Instância</h4>
-            <p>${info.desc}</p>
-          </div>
-          <div class="demo-info-item">
-            <h4>Padrões de Engenharia Aplicados</h4>
-            <p>• <strong>Isolamento de Recursos:</strong> Limites estritos de CPU e Memória para garantir previsibilidade de execução.<br>
-• <strong>Observabilidade Integrada:</strong> Métricas expostas via endpoints de telemetria compatíveis com Prometheus e Glances.<br>
-• <strong>Zero-Trust Networking:</strong> Acesso restrito a serviços internos via interfaces virtuais protegidas.</p>
-          </div>
-        `;
+      openDemoArchitectureModal(target);
+    });
+  });
+
+  document.querySelectorAll('.win-demo-refresh').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      DemoSimulationEngine.tickCount++;
+      updateHeroViewportMetrics();
+      fetchGlancesTelemetry();
+      const card = btn.closest('.hero-card');
+      const vp = card ? card.querySelector('.simulated-viewport') : null;
+      if (vp) {
+        vp.style.transition = 'opacity 0.18s ease';
+        vp.style.opacity = '0.45';
+        setTimeout(() => { vp.style.opacity = '1'; }, 160);
       }
-      if (modal) modal.style.display = 'flex';
     });
   });
 
   document.querySelectorAll('.win-demo-logs').forEach(btn => {
     btn.addEventListener('click', (e) => {
+      e.preventDefault();
       e.stopPropagation();
       const containerName = btn.getAttribute('data-container') || 'seu-conteiner-docker';
       openDockerLogsModal(containerName);
@@ -2305,6 +2254,11 @@ function setupDemoModalHandlers() {
     });
     modal.addEventListener('click', (e) => {
       if (e.target === modal) modal.style.display = 'none';
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.style.display !== 'none') {
+        modal.style.display = 'none';
+      }
     });
   }
 }

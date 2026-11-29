@@ -17,6 +17,19 @@
       "source_location": "L7"
     },
     {
+      "id": "js_ogl_ji",
+      "label": "ji()",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "V",
+      "file_type": "code",
+      "norm_label": "ji()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
       "id": "js_ogl_v",
       "label": "V",
       "_callable": true,
@@ -26,6 +39,19 @@
       "community_name": "V",
       "file_type": "code",
       "norm_label": "v",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_cr",
+      "label": "cr",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": ".intersectMeshes",
+      "file_type": "code",
+      "norm_label": "cr",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -43,6 +69,32 @@
       "source_location": "L13"
     },
     {
+      "id": "js_ogl_or",
+      "label": "or",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "zt",
+      "file_type": "code",
+      "norm_label": "or",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_zr",
+      "label": "zr",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "zt",
+      "file_type": "code",
+      "norm_label": "zr",
+      "source_file": "js/ogl.js",
+      "source_location": "L59"
+    },
+    {
       "id": "js_ogl_zt",
       "label": "zt",
       "_callable": true,
@@ -56,17 +108,17 @@
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_pn",
-      "label": "pn",
+      "id": "js_ogl_en",
+      "label": "en",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 13,
       "community_name": "pt",
       "file_type": "code",
-      "norm_label": "pn",
+      "norm_label": "en",
       "source_file": "js/ogl.js",
-      "source_location": "L247"
+      "source_location": "L198"
     },
     {
       "id": "js_ogl_pt",
@@ -82,17 +134,17 @@
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_zi",
-      "label": "zi()",
+      "id": "js_ogl_sn",
+      "label": "sn",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 13,
       "community_name": "pt",
       "file_type": "code",
-      "norm_label": "zi()",
+      "norm_label": "sn",
       "source_file": "js/ogl.js",
-      "source_location": "L13"
+      "source_location": "L198"
     },
     {
       "id": "js_ogl_er",
@@ -121,15 +173,15 @@
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_cr",
-      "label": "cr",
+      "id": "js_ogl_ot",
+      "label": "Ot",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 15,
-      "community_name": ".sub",
+      "community_name": ".copy",
       "file_type": "code",
-      "norm_label": "cr",
+      "norm_label": "ot",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -147,19 +199,6 @@
       "source_location": "L7"
     },
     {
-      "id": "js_ogl_xn",
-      "label": "xn",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 18,
-      "community_name": "sr",
-      "file_type": "code",
-      "norm_label": "xn",
-      "source_file": "js/ogl.js",
-      "source_location": "L269"
-    },
-    {
       "id": "js_ogl_ks",
       "label": "ks",
       "_callable": true,
@@ -171,19 +210,6 @@
       "norm_label": "ks",
       "source_file": "js/ogl.js",
       "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_x",
-      "label": ".x()",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "ks",
-      "file_type": "code",
-      "norm_label": ".x()",
-      "source_file": "js/ogl.js",
-      "source_location": "L7"
     },
     {
       "id": "js_ogl_r",
@@ -199,15 +225,28 @@
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_or",
-      "label": "or",
+      "id": "js_ogl_q",
+      "label": "q",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 21,
-      "community_name": ".constructor",
+      "community_name": "q",
       "file_type": "code",
-      "norm_label": "or",
+      "norm_label": "q",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_zi",
+      "label": "zi()",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "q",
+      "file_type": "code",
+      "norm_label": "zi()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -218,9 +257,35 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 22,
-      "community_name": ".copy",
+      "community_name": ".sub",
       "file_type": "code",
       "norm_label": "lt",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_as",
+      "label": "As()",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "gr",
+      "file_type": "code",
+      "norm_label": "as()",
+      "source_file": "js/ogl.js",
+      "source_location": "L7"
+    },
+    {
+      "id": "js_ogl_gr",
+      "label": "gr",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "gr",
+      "file_type": "code",
+      "norm_label": "gr",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -231,24 +296,24 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 28,
-      "community_name": "j",
+      "community_name": ".constructor",
       "file_type": "code",
       "norm_label": "tr",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_ji",
-      "label": "ji()",
+      "id": "js_ogl_x",
+      "label": ".x()",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 29,
-      "community_name": "ji",
+      "community_name": ".x",
       "file_type": "code",
-      "norm_label": "ji()",
+      "norm_label": ".x()",
       "source_file": "js/ogl.js",
-      "source_location": "L13"
+      "source_location": "L7"
     },
     {
       "id": "js_ogl_u",
@@ -290,19 +355,6 @@
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_ot",
-      "label": "Ot",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "ar",
-      "file_type": "code",
-      "norm_label": "ot",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
       "id": "js_ogl_yr",
       "label": "yr",
       "_callable": true,
@@ -316,54 +368,15 @@
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_as",
-      "label": "As()",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": "as()",
-      "source_file": "js/ogl.js",
-      "source_location": "L7"
-    },
-    {
       "id": "js_ogl_br",
       "label": "br",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "q",
+      "community_name": "K",
       "file_type": "code",
       "norm_label": "br",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_en",
-      "label": "en",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": "en",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_gr",
-      "label": "gr",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": "gr",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -374,7 +387,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "q",
+      "community_name": "K",
       "file_type": "code",
       "norm_label": "k",
       "source_file": "js/ogl.js",
@@ -387,7 +400,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "q",
+      "community_name": "K",
       "file_type": "code",
       "norm_label": "kr",
       "source_file": "js/ogl.js",
@@ -400,63 +413,11 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "q",
+      "community_name": "K",
       "file_type": "code",
       "norm_label": "nr",
       "source_file": "js/ogl.js",
       "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_q",
-      "label": "q",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": "q",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_sn",
-      "label": "sn",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": "sn",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_zr",
-      "label": "zr",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": "zr",
-      "source_file": "js/ogl.js",
-      "source_location": "L59"
-    },
-    {
-      "id": "js_ogl_cs",
-      "label": "cs",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "W",
-      "file_type": "code",
-      "norm_label": "cs",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
     },
     {
       "id": "js_ogl_ds",
@@ -524,6 +485,19 @@
       "source_location": "L213"
     },
     {
+      "id": "js_ogl_pn",
+      "label": "pn",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "W",
+      "file_type": "code",
+      "norm_label": "pn",
+      "source_file": "js/ogl.js",
+      "source_location": "L247"
+    },
+    {
       "id": "js_ogl_rn",
       "label": "rn",
       "_callable": true,
@@ -589,6 +563,19 @@
       "source_location": "L13"
     },
     {
+      "id": "js_ogl_xn",
+      "label": "xn",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "W",
+      "file_type": "code",
+      "norm_label": "xn",
+      "source_file": "js/ogl.js",
+      "source_location": "L269"
+    },
+    {
       "id": "js_ogl_tn",
       "label": "tn",
       "_callable": true,
@@ -598,6 +585,19 @@
       "community_name": "tn",
       "file_type": "code",
       "norm_label": "tn",
+      "source_file": "js/ogl.js",
+      "source_location": "L198"
+    },
+    {
+      "id": "js_ogl_cs",
+      "label": "cs",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": ".z",
+      "file_type": "code",
+      "norm_label": "cs",
       "source_file": "js/ogl.js",
       "source_location": "L198"
     },
@@ -1935,40 +1935,28 @@
       "source_location": "L7"
     },
     {
-      "id": "js_ogl_computeboundingbox",
-      "label": ".computeBoundingBox()",
+      "id": "js_ogl_de",
+      "label": "De()",
       "_callable": true,
       "_origin": "ast",
       "community": 10,
       "community_name": "V",
       "file_type": "code",
-      "norm_label": ".computeboundingbox()",
+      "norm_label": "de()",
       "source_file": "js/ogl.js",
-      "source_location": "L7"
+      "source_location": "L13"
     },
     {
-      "id": "js_ogl_computeboundingsphere",
-      "label": ".computeBoundingSphere()",
+      "id": "js_ogl_ji_constructor",
+      "label": ".constructor()",
       "_callable": true,
       "_origin": "ast",
       "community": 10,
       "community_name": "V",
       "file_type": "code",
-      "norm_label": ".computeboundingsphere()",
+      "norm_label": ".constructor()",
       "source_file": "js/ogl.js",
-      "source_location": "L7"
-    },
-    {
-      "id": "js_ogl_getposition",
-      "label": ".getPosition()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 10,
-      "community_name": "V",
-      "file_type": "code",
-      "norm_label": ".getposition()",
-      "source_file": "js/ogl.js",
-      "source_location": "L7"
+      "source_location": "L13"
     },
     {
       "id": "js_ogl_qi",
@@ -1979,6 +1967,18 @@
       "community_name": "V",
       "file_type": "code",
       "norm_label": "qi()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_v_add",
+      "label": ".add()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "V",
+      "file_type": "code",
+      "norm_label": ".add()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -2039,18 +2039,6 @@
       "community_name": "V",
       "file_type": "code",
       "norm_label": ".cross()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_v_divide",
-      "label": ".divide()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 10,
-      "community_name": "V",
-      "file_type": "code",
-      "norm_label": ".divide()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -2139,6 +2127,18 @@
       "source_location": "L13"
     },
     {
+      "id": "js_ogl_v_smoothlerp",
+      "label": ".smoothLerp()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "V",
+      "file_type": "code",
+      "norm_label": ".smoothlerp()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
       "id": "js_ogl_v_squareddistance",
       "label": ".squaredDistance()",
       "_callable": true,
@@ -2199,6 +2199,42 @@
       "source_location": "L13"
     },
     {
+      "id": "js_ogl_cr_castmouse",
+      "label": ".castMouse()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": ".intersectMeshes",
+      "file_type": "code",
+      "norm_label": ".castmouse()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_cr_constructor",
+      "label": ".constructor()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": ".intersectMeshes",
+      "file_type": "code",
+      "norm_label": ".constructor()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_cr_getbarycoord",
+      "label": ".getBarycoord()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": ".intersectMeshes",
+      "file_type": "code",
+      "norm_label": ".getbarycoord()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
       "id": "js_ogl_cr_intersectbounds",
       "label": ".intersectBounds()",
       "_callable": true,
@@ -2211,6 +2247,18 @@
       "source_location": "L13"
     },
     {
+      "id": "js_ogl_cr_intersectbox",
+      "label": ".intersectBox()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": ".intersectMeshes",
+      "file_type": "code",
+      "norm_label": ".intersectbox()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
       "id": "js_ogl_cr_intersectmeshes",
       "label": ".intersectMeshes()",
       "_callable": true,
@@ -2219,6 +2267,54 @@
       "community_name": ".intersectMeshes",
       "file_type": "code",
       "norm_label": ".intersectmeshes()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_cr_intersectsphere",
+      "label": ".intersectSphere()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": ".intersectMeshes",
+      "file_type": "code",
+      "norm_label": ".intersectsphere()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_cr_intersecttriangle",
+      "label": ".intersectTriangle()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": ".intersectMeshes",
+      "file_type": "code",
+      "norm_label": ".intersecttriangle()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_ee",
+      "label": "Ee()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": ".intersectMeshes",
+      "file_type": "code",
+      "norm_label": "ee()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_ke_dot",
+      "label": ".dot()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": ".intersectMeshes",
+      "file_type": "code",
+      "norm_label": ".dot()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -2257,6 +2353,18 @@
       "norm_label": ".scalerotatematrix4()",
       "source_file": "js/ogl.js",
       "source_location": "L7"
+    },
+    {
+      "id": "js_ogl_st_unproject",
+      "label": ".unproject()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 11,
+      "community_name": ".intersectMeshes",
+      "file_type": "code",
+      "norm_label": ".unproject()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
     },
     {
       "id": "js_ogl_st_updatefrustum",
@@ -2379,6 +2487,54 @@
       "source_location": "L13"
     },
     {
+      "id": "js_ogl_nn",
+      "label": "nn()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "zt",
+      "file_type": "code",
+      "norm_label": "nn()",
+      "source_file": "js/ogl.js",
+      "source_location": "L198"
+    },
+    {
+      "id": "js_ogl_or_constructor",
+      "label": ".constructor()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "zt",
+      "file_type": "code",
+      "norm_label": ".constructor()",
+      "source_file": "js/ogl.js",
+      "source_location": "L116"
+    },
+    {
+      "id": "js_ogl_or_resize",
+      "label": ".resize()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "zt",
+      "file_type": "code",
+      "norm_label": ".resize()",
+      "source_file": "js/ogl.js",
+      "source_location": "L116"
+    },
+    {
+      "id": "js_ogl_or_updategeometry",
+      "label": ".updateGeometry()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "zt",
+      "file_type": "code",
+      "norm_label": ".updategeometry()",
+      "source_file": "js/ogl.js",
+      "source_location": "L116"
+    },
+    {
       "id": "js_ogl_rn_constructor_l",
       "label": "l()",
       "_callable": true,
@@ -2435,6 +2591,18 @@
       "community_name": "zt",
       "file_type": "code",
       "norm_label": "l()",
+      "source_file": "js/ogl.js",
+      "source_location": "L59"
+    },
+    {
+      "id": "js_ogl_zr_update",
+      "label": ".update()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "zt",
+      "file_type": "code",
+      "norm_label": ".update()",
       "source_file": "js/ogl.js",
       "source_location": "L59"
     },
@@ -2511,6 +2679,54 @@
       "source_location": "L13"
     },
     {
+      "id": "js_ogl_en_constructor",
+      "label": ".constructor()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "pt",
+      "file_type": "code",
+      "norm_label": ".constructor()",
+      "source_file": "js/ogl.js",
+      "source_location": "L198"
+    },
+    {
+      "id": "js_ogl_en_decodegeometry",
+      "label": ".decodeGeometry()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "pt",
+      "file_type": "code",
+      "norm_label": ".decodegeometry()",
+      "source_file": "js/ogl.js",
+      "source_location": "L198"
+    },
+    {
+      "id": "js_ogl_en_initworker",
+      "label": ".initWorker()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "pt",
+      "file_type": "code",
+      "norm_label": ".initworker()",
+      "source_file": "js/ogl.js",
+      "source_location": "L198"
+    },
+    {
+      "id": "js_ogl_en_onmessage",
+      "label": ".onMessage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "pt",
+      "file_type": "code",
+      "norm_label": ".onmessage()",
+      "source_file": "js/ogl.js",
+      "source_location": "L198"
+    },
+    {
       "id": "js_ogl_i",
       "label": "_i()",
       "_callable": true,
@@ -2521,30 +2737,6 @@
       "norm_label": "_i()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_pn_constructor",
-      "label": ".constructor()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 13,
-      "community_name": "pt",
-      "file_type": "code",
-      "norm_label": ".constructor()",
-      "source_file": "js/ogl.js",
-      "source_location": "L247"
-    },
-    {
-      "id": "js_ogl_pn_draw",
-      "label": ".draw()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 13,
-      "community_name": "pt",
-      "file_type": "code",
-      "norm_label": ".draw()",
-      "source_file": "js/ogl.js",
-      "source_location": "L247"
     },
     {
       "id": "js_ogl_pt_constructor",
@@ -2607,18 +2799,6 @@
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_pt_getnormalmatrix",
-      "label": ".getNormalMatrix()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 13,
-      "community_name": "pt",
-      "file_type": "code",
-      "norm_label": ".getnormalmatrix()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
       "id": "js_ogl_pt_identity",
       "label": ".identity()",
       "_callable": true,
@@ -2667,18 +2847,6 @@
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_pt_scale",
-      "label": ".scale()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 13,
-      "community_name": "pt",
-      "file_type": "code",
-      "norm_label": ".scale()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
       "id": "js_ogl_pt_set",
       "label": ".set()",
       "_callable": true,
@@ -2687,6 +2855,18 @@
       "community_name": "pt",
       "file_type": "code",
       "norm_label": ".set()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_pt_translate",
+      "label": ".translate()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "pt",
+      "file_type": "code",
+      "norm_label": ".translate()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -2715,6 +2895,66 @@
       "source_location": "L13"
     },
     {
+      "id": "js_ogl_sn_constructor",
+      "label": ".constructor()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "pt",
+      "file_type": "code",
+      "norm_label": ".constructor()",
+      "source_file": "js/ogl.js",
+      "source_location": "L198"
+    },
+    {
+      "id": "js_ogl_sn_getsupportedformat",
+      "label": ".getSupportedFormat()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "pt",
+      "file_type": "code",
+      "norm_label": ".getsupportedformat()",
+      "source_file": "js/ogl.js",
+      "source_location": "L198"
+    },
+    {
+      "id": "js_ogl_sn_initworker",
+      "label": ".initWorker()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "pt",
+      "file_type": "code",
+      "norm_label": ".initworker()",
+      "source_file": "js/ogl.js",
+      "source_location": "L198"
+    },
+    {
+      "id": "js_ogl_sn_onmessage",
+      "label": ".onMessage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "pt",
+      "file_type": "code",
+      "norm_label": ".onmessage()",
+      "source_file": "js/ogl.js",
+      "source_location": "L198"
+    },
+    {
+      "id": "js_ogl_sn_parsetexture",
+      "label": ".parseTexture()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "pt",
+      "file_type": "code",
+      "norm_label": ".parsetexture()",
+      "source_file": "js/ogl.js",
+      "source_location": "L198"
+    },
+    {
       "id": "js_ogl_ti",
       "label": "Ti()",
       "_callable": true,
@@ -2740,30 +2980,6 @@
     },
     {
       "id": "js_ogl_w_constructor",
-      "label": ".constructor()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 13,
-      "community_name": "pt",
-      "file_type": "code",
-      "norm_label": ".constructor()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_xn_draw",
-      "label": ".draw()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 13,
-      "community_name": "pt",
-      "file_type": "code",
-      "norm_label": ".draw()",
-      "source_file": "js/ogl.js",
-      "source_location": "L269"
-    },
-    {
-      "id": "js_ogl_zi_constructor",
       "label": ".constructor()",
       "_callable": true,
       "_origin": "ast",
@@ -2835,14 +3051,14 @@
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_ke_copy",
-      "label": ".copy()",
+      "id": "js_ogl_ke_fromarray",
+      "label": ".fromArray()",
       "_callable": true,
       "_origin": "ast",
       "community": 14,
       "community_name": "ke",
       "file_type": "code",
-      "norm_label": ".copy()",
+      "norm_label": ".fromarray()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -2855,18 +3071,6 @@
       "community_name": "ke",
       "file_type": "code",
       "norm_label": ".normalize()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_ke_set",
-      "label": ".set()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 14,
-      "community_name": "ke",
-      "file_type": "code",
-      "norm_label": ".set()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -2931,14 +3135,146 @@
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_xe",
-      "label": "xe()",
+      "id": "js_ogl_xn_constructor",
+      "label": ".constructor()",
       "_callable": true,
       "_origin": "ast",
       "community": 14,
       "community_name": "ke",
       "file_type": "code",
-      "norm_label": "xe()",
+      "norm_label": ".constructor()",
+      "source_file": "js/ogl.js",
+      "source_location": "L269"
+    },
+    {
+      "id": "js_ogl_fr_m_v",
+      "label": "v()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": ".copy",
+      "file_type": "code",
+      "norm_label": "v()",
+      "source_file": "js/ogl.js",
+      "source_location": "L32"
+    },
+    {
+      "id": "js_ogl_he",
+      "label": "he()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": ".copy",
+      "file_type": "code",
+      "norm_label": "he()",
+      "source_file": "js/ogl.js",
+      "source_location": "L7"
+    },
+    {
+      "id": "js_ogl_ke_set",
+      "label": ".set()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": ".copy",
+      "file_type": "code",
+      "norm_label": ".set()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_ot_clone",
+      "label": ".clone()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": ".copy",
+      "file_type": "code",
+      "norm_label": ".clone()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_ot_constructor",
+      "label": ".constructor()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": ".copy",
+      "file_type": "code",
+      "norm_label": ".constructor()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_ot_copy",
+      "label": ".copy()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": ".copy",
+      "file_type": "code",
+      "norm_label": ".copy()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_ot_getlength",
+      "label": ".getLength()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": ".copy",
+      "file_type": "code",
+      "norm_label": ".getlength()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_ot_gettiltat",
+      "label": ".getTiltAt()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": ".copy",
+      "file_type": "code",
+      "norm_label": ".gettiltat()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_sr_j",
+      "label": "j()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": ".copy",
+      "file_type": "code",
+      "norm_label": "j()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_sub",
+      "label": ".sub()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": ".copy",
+      "file_type": "code",
+      "norm_label": ".sub()",
+      "source_file": "js/ogl.js",
+      "source_location": "L7"
+    },
+    {
+      "id": "js_ogl_v_set",
+      "label": ".set()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": ".copy",
+      "file_type": "code",
+      "norm_label": ".set()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -2947,142 +3283,22 @@
       "label": "ye()",
       "_callable": true,
       "_origin": "ast",
-      "community": 14,
-      "community_name": "ke",
+      "community": 15,
+      "community_name": ".copy",
       "file_type": "code",
       "norm_label": "ye()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_cr_castmouse",
-      "label": ".castMouse()",
+      "id": "js_ogl_z_set",
+      "label": ".set()",
       "_callable": true,
       "_origin": "ast",
       "community": 15,
-      "community_name": ".sub",
+      "community_name": ".copy",
       "file_type": "code",
-      "norm_label": ".castmouse()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_cr_constructor",
-      "label": ".constructor()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": ".sub",
-      "file_type": "code",
-      "norm_label": ".constructor()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_cr_getbarycoord",
-      "label": ".getBarycoord()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": ".sub",
-      "file_type": "code",
-      "norm_label": ".getbarycoord()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_cr_intersectbox",
-      "label": ".intersectBox()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": ".sub",
-      "file_type": "code",
-      "norm_label": ".intersectbox()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_cr_intersectplane",
-      "label": ".intersectPlane()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": ".sub",
-      "file_type": "code",
-      "norm_label": ".intersectplane()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_cr_intersectsphere",
-      "label": ".intersectSphere()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": ".sub",
-      "file_type": "code",
-      "norm_label": ".intersectsphere()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_cr_intersecttriangle",
-      "label": ".intersectTriangle()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": ".sub",
-      "file_type": "code",
-      "norm_label": ".intersecttriangle()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_ee",
-      "label": "Ee()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": ".sub",
-      "file_type": "code",
-      "norm_label": "ee()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_ke_dot",
-      "label": ".dot()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": ".sub",
-      "file_type": "code",
-      "norm_label": ".dot()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_st_unproject",
-      "label": ".unproject()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": ".sub",
-      "file_type": "code",
-      "norm_label": ".unproject()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_v_sub",
-      "label": ".sub()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": ".sub",
-      "file_type": "code",
-      "norm_label": ".sub()",
+      "norm_label": ".set()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -3255,18 +3471,6 @@
       "source_location": "L176"
     },
     {
-      "id": "js_ogl_nn",
-      "label": "nn()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 18,
-      "community_name": "sr",
-      "file_type": "code",
-      "norm_label": "nn()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
       "id": "js_ogl_sr",
       "label": "sr()",
       "_callable": true,
@@ -3397,18 +3601,6 @@
       "norm_label": ".lookat()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_xn_constructor",
-      "label": ".constructor()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 18,
-      "community_name": "sr",
-      "file_type": "code",
-      "norm_label": ".constructor()",
-      "source_file": "js/ogl.js",
-      "source_location": "L269"
     },
     {
       "id": "js_ogl_zt_g",
@@ -3555,30 +3747,6 @@
       "source_location": "L76"
     },
     {
-      "id": "js_ogl_ci",
-      "label": "ci()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "ks",
-      "file_type": "code",
-      "norm_label": "ci()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_ge",
-      "label": "ge()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "ks",
-      "file_type": "code",
-      "norm_label": "ge()",
-      "source_file": "js/ogl.js",
-      "source_location": "L11"
-    },
-    {
       "id": "js_ogl_ks_disable",
       "label": ".disable()",
       "_callable": true,
@@ -3603,18 +3771,6 @@
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_ks_getrenderlist",
-      "label": ".getRenderList()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "ks",
-      "file_type": "code",
-      "norm_label": ".getrenderlist()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
       "id": "js_ogl_ks_render",
       "label": ".render()",
       "_callable": true,
@@ -3635,18 +3791,6 @@
       "community_name": "ks",
       "file_type": "code",
       "norm_label": ".setblendequation()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_ks_setblendfunc",
-      "label": ".setBlendFunc()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "ks",
-      "file_type": "code",
-      "norm_label": ".setblendfunc()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -3819,18 +3963,6 @@
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_u_gettranslation",
-      "label": ".getTranslation()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "ks",
-      "file_type": "code",
-      "norm_label": ".gettranslation()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
       "id": "js_ogl_x_applystate",
       "label": ".applyState()",
       "_callable": true,
@@ -3839,90 +3971,6 @@
       "community_name": "ks",
       "file_type": "code",
       "norm_label": ".applystate()",
-      "source_file": "js/ogl.js",
-      "source_location": "L11"
-    },
-    {
-      "id": "js_ogl_x_constructor",
-      "label": ".constructor()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "ks",
-      "file_type": "code",
-      "norm_label": ".constructor()",
-      "source_file": "js/ogl.js",
-      "source_location": "L7"
-    },
-    {
-      "id": "js_ogl_x_remove",
-      "label": ".remove()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "ks",
-      "file_type": "code",
-      "norm_label": ".remove()",
-      "source_file": "js/ogl.js",
-      "source_location": "L11"
-    },
-    {
-      "id": "js_ogl_x_setblendequation",
-      "label": ".setBlendEquation()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "ks",
-      "file_type": "code",
-      "norm_label": ".setblendequation()",
-      "source_file": "js/ogl.js",
-      "source_location": "L11"
-    },
-    {
-      "id": "js_ogl_x_setblendfunc",
-      "label": ".setBlendFunc()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "ks",
-      "file_type": "code",
-      "norm_label": ".setblendfunc()",
-      "source_file": "js/ogl.js",
-      "source_location": "L11"
-    },
-    {
-      "id": "js_ogl_x_setshaders",
-      "label": ".setShaders()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "ks",
-      "file_type": "code",
-      "norm_label": ".setshaders()",
-      "source_file": "js/ogl.js",
-      "source_location": "L7"
-    },
-    {
-      "id": "js_ogl_x_setstencilfunc",
-      "label": ".setStencilFunc()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "ks",
-      "file_type": "code",
-      "norm_label": ".setstencilfunc()",
-      "source_file": "js/ogl.js",
-      "source_location": "L11"
-    },
-    {
-      "id": "js_ogl_x_setstencilop",
-      "label": ".setStencilOp()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "ks",
-      "file_type": "code",
-      "norm_label": ".setstencilop()",
       "source_file": "js/ogl.js",
       "source_location": "L11"
     },
@@ -4059,52 +4107,136 @@
       "source_location": "L7"
     },
     {
-      "id": "js_ogl_or_constructor",
+      "id": "js_ogl_fr_p",
+      "label": "p()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "q",
+      "file_type": "code",
+      "norm_label": "p()",
+      "source_file": "js/ogl.js",
+      "source_location": "L32"
+    },
+    {
+      "id": "js_ogl_ks_activetexture",
+      "label": ".activeTexture()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "q",
+      "file_type": "code",
+      "norm_label": ".activetexture()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_ks_getextension",
+      "label": ".getExtension()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "q",
+      "file_type": "code",
+      "norm_label": ".getextension()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_pt_scale",
+      "label": ".scale()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "q",
+      "file_type": "code",
+      "norm_label": ".scale()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_q_bind",
+      "label": ".bind()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "q",
+      "file_type": "code",
+      "norm_label": ".bind()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_q_buildplane",
+      "label": ".buildPlane()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "q",
+      "file_type": "code",
+      "norm_label": ".buildplane()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_q_constructor",
       "label": ".constructor()",
       "_callable": true,
       "_origin": "ast",
       "community": 21,
-      "community_name": ".constructor",
+      "community_name": "q",
       "file_type": "code",
       "norm_label": ".constructor()",
       "source_file": "js/ogl.js",
-      "source_location": "L116"
+      "source_location": "L13"
     },
     {
-      "id": "js_ogl_or_resize",
-      "label": ".resize()",
+      "id": "js_ogl_q_update",
+      "label": ".update()",
       "_callable": true,
       "_origin": "ast",
       "community": 21,
-      "community_name": ".constructor",
+      "community_name": "q",
       "file_type": "code",
-      "norm_label": ".resize()",
+      "norm_label": ".update()",
       "source_file": "js/ogl.js",
-      "source_location": "L116"
+      "source_location": "L13"
     },
     {
-      "id": "js_ogl_or_updategeometry",
-      "label": ".updateGeometry()",
+      "id": "js_ogl_ze",
+      "label": "ze",
       "_callable": true,
       "_origin": "ast",
       "community": 21,
-      "community_name": ".constructor",
+      "community_name": "q",
       "file_type": "code",
-      "norm_label": ".updategeometry()",
+      "norm_label": "ze",
       "source_file": "js/ogl.js",
-      "source_location": "L116"
+      "source_location": "L13"
     },
     {
-      "id": "js_ogl_he",
-      "label": "he()",
+      "id": "js_ogl_zi_constructor",
+      "label": ".constructor()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "q",
+      "file_type": "code",
+      "norm_label": ".constructor()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_cr_intersectplane",
+      "label": ".intersectPlane()",
       "_callable": true,
       "_origin": "ast",
       "community": 22,
-      "community_name": ".copy",
+      "community_name": ".sub",
       "file_type": "code",
-      "norm_label": "he()",
+      "norm_label": ".intersectplane()",
       "source_file": "js/ogl.js",
-      "source_location": "L7"
+      "source_location": "L13"
     },
     {
       "id": "js_ogl_lt_constructor",
@@ -4112,7 +4244,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 22,
-      "community_name": ".copy",
+      "community_name": ".sub",
       "file_type": "code",
       "norm_label": ".constructor()",
       "source_file": "js/ogl.js",
@@ -4124,7 +4256,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 22,
-      "community_name": ".copy",
+      "community_name": ".sub",
       "file_type": "code",
       "norm_label": "._getcatmullrompoints()",
       "source_file": "js/ogl.js",
@@ -4136,7 +4268,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 22,
-      "community_name": ".copy",
+      "community_name": ".sub",
       "file_type": "code",
       "norm_label": "._getcubicbezierpoints()",
       "source_file": "js/ogl.js",
@@ -4148,7 +4280,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 22,
-      "community_name": ".copy",
+      "community_name": ".sub",
       "file_type": "code",
       "norm_label": ".getpoints()",
       "source_file": "js/ogl.js",
@@ -4160,59 +4292,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 22,
-      "community_name": ".copy",
+      "community_name": ".sub",
       "file_type": "code",
       "norm_label": "._getquadraticbezierpoints()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_ot_copy",
-      "label": ".copy()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 22,
-      "community_name": ".copy",
-      "file_type": "code",
-      "norm_label": ".copy()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_st_frustumintersectsmesh",
-      "label": ".frustumIntersectsMesh()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 22,
-      "community_name": ".copy",
-      "file_type": "code",
-      "norm_label": ".frustumintersectsmesh()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_st_frustumintersectssphere",
-      "label": ".frustumIntersectsSphere()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 22,
-      "community_name": ".copy",
-      "file_type": "code",
-      "norm_label": ".frustumintersectssphere()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_sub",
-      "label": ".sub()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 22,
-      "community_name": ".copy",
-      "file_type": "code",
-      "norm_label": ".sub()",
-      "source_file": "js/ogl.js",
-      "source_location": "L7"
     },
     {
       "id": "js_ogl_ur",
@@ -4220,7 +4304,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 22,
-      "community_name": ".copy",
+      "community_name": ".sub",
       "file_type": "code",
       "norm_label": "ur()",
       "source_file": "js/ogl.js",
@@ -4232,33 +4316,21 @@
       "_callable": true,
       "_origin": "ast",
       "community": 22,
-      "community_name": ".copy",
+      "community_name": ".sub",
       "file_type": "code",
       "norm_label": ".scale()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_v_set",
-      "label": ".set()",
+      "id": "js_ogl_v_sub",
+      "label": ".sub()",
       "_callable": true,
       "_origin": "ast",
       "community": 22,
-      "community_name": ".copy",
+      "community_name": ".sub",
       "file_type": "code",
-      "norm_label": ".set()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_z_set",
-      "label": ".set()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 22,
-      "community_name": ".copy",
-      "file_type": "code",
-      "norm_label": ".set()",
+      "norm_label": ".sub()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -4407,40 +4479,100 @@
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_e",
-      "label": "_e()",
+      "id": "js_ogl_as_constructor",
+      "label": ".constructor()",
       "_callable": true,
       "_origin": "ast",
       "community": 25,
-      "community_name": ".multiply",
+      "community_name": "gr",
       "file_type": "code",
-      "norm_label": "_e()",
+      "norm_label": ".constructor()",
       "source_file": "js/ogl.js",
-      "source_location": "L13"
+      "source_location": "L198"
     },
     {
-      "id": "js_ogl_u_multiply",
-      "label": ".multiply()",
+      "id": "js_ogl_as_parsebuffer",
+      "label": ".parseBuffer()",
       "_callable": true,
       "_origin": "ast",
       "community": 25,
-      "community_name": ".multiply",
+      "community_name": "gr",
       "file_type": "code",
-      "norm_label": ".multiply()",
+      "norm_label": ".parsebuffer()",
       "source_file": "js/ogl.js",
-      "source_location": "L13"
+      "source_location": "L198"
     },
     {
-      "id": "js_ogl_yi",
-      "label": "yi()",
+      "id": "js_ogl_gr_clearcache",
+      "label": ".clearCache()",
       "_callable": true,
       "_origin": "ast",
       "community": 25,
-      "community_name": ".multiply",
+      "community_name": "gr",
       "file_type": "code",
-      "norm_label": "yi()",
+      "norm_label": ".clearcache()",
       "source_file": "js/ogl.js",
-      "source_location": "L13"
+      "source_location": "L198"
+    },
+    {
+      "id": "js_ogl_gr_getsupportedextensions",
+      "label": ".getSupportedExtensions()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "gr",
+      "file_type": "code",
+      "norm_label": ".getsupportedextensions()",
+      "source_file": "js/ogl.js",
+      "source_location": "L198"
+    },
+    {
+      "id": "js_ogl_gr_load",
+      "label": ".load()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "gr",
+      "file_type": "code",
+      "norm_label": ".load()",
+      "source_file": "js/ogl.js",
+      "source_location": "L198"
+    },
+    {
+      "id": "js_ogl_gr_loadimage",
+      "label": ".loadImage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "gr",
+      "file_type": "code",
+      "norm_label": ".loadimage()",
+      "source_file": "js/ogl.js",
+      "source_location": "L198"
+    },
+    {
+      "id": "js_ogl_gr_loadktx",
+      "label": ".loadKTX()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "gr",
+      "file_type": "code",
+      "norm_label": ".loadktx()",
+      "source_file": "js/ogl.js",
+      "source_location": "L198"
+    },
+    {
+      "id": "js_ogl_vr",
+      "label": "Vr()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "gr",
+      "file_type": "code",
+      "norm_label": "vr()",
+      "source_file": "js/ogl.js",
+      "source_location": "L198"
     },
     {
       "id": "js_ogl_angle",
@@ -4575,36 +4707,12 @@
       "source_location": "L7"
     },
     {
-      "id": "js_ogl_fr_m_v",
-      "label": "v()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 28,
-      "community_name": "j",
-      "file_type": "code",
-      "norm_label": "v()",
-      "source_file": "js/ogl.js",
-      "source_location": "L32"
-    },
-    {
-      "id": "js_ogl_sr_j",
-      "label": "j()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 28,
-      "community_name": "j",
-      "file_type": "code",
-      "norm_label": "j()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
       "id": "js_ogl_tr_constructor",
       "label": ".constructor()",
       "_callable": true,
       "_origin": "ast",
       "community": 28,
-      "community_name": "j",
+      "community_name": ".constructor",
       "file_type": "code",
       "norm_label": ".constructor()",
       "source_file": "js/ogl.js",
@@ -4616,7 +4724,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 28,
-      "community_name": "j",
+      "community_name": ".constructor",
       "file_type": "code",
       "norm_label": "r()",
       "source_file": "js/ogl.js",
@@ -4628,35 +4736,119 @@
       "_callable": true,
       "_origin": "ast",
       "community": 28,
-      "community_name": "j",
+      "community_name": ".constructor",
       "file_type": "code",
       "norm_label": "v()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_ji_constructor",
-      "label": ".constructor()",
+      "id": "js_ogl_ge",
+      "label": "ge()",
       "_callable": true,
       "_origin": "ast",
       "community": 29,
-      "community_name": "ji",
+      "community_name": ".x",
       "file_type": "code",
-      "norm_label": ".constructor()",
+      "norm_label": "ge()",
+      "source_file": "js/ogl.js",
+      "source_location": "L11"
+    },
+    {
+      "id": "js_ogl_ks_setblendfunc",
+      "label": ".setBlendFunc()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 29,
+      "community_name": ".x",
+      "file_type": "code",
+      "norm_label": ".setblendfunc()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_v_smoothlerp",
-      "label": ".smoothLerp()",
+      "id": "js_ogl_x_constructor",
+      "label": ".constructor()",
       "_callable": true,
       "_origin": "ast",
       "community": 29,
-      "community_name": "ji",
+      "community_name": ".x",
       "file_type": "code",
-      "norm_label": ".smoothlerp()",
+      "norm_label": ".constructor()",
       "source_file": "js/ogl.js",
-      "source_location": "L13"
+      "source_location": "L7"
+    },
+    {
+      "id": "js_ogl_x_remove",
+      "label": ".remove()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 29,
+      "community_name": ".x",
+      "file_type": "code",
+      "norm_label": ".remove()",
+      "source_file": "js/ogl.js",
+      "source_location": "L11"
+    },
+    {
+      "id": "js_ogl_x_setblendequation",
+      "label": ".setBlendEquation()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 29,
+      "community_name": ".x",
+      "file_type": "code",
+      "norm_label": ".setblendequation()",
+      "source_file": "js/ogl.js",
+      "source_location": "L11"
+    },
+    {
+      "id": "js_ogl_x_setblendfunc",
+      "label": ".setBlendFunc()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 29,
+      "community_name": ".x",
+      "file_type": "code",
+      "norm_label": ".setblendfunc()",
+      "source_file": "js/ogl.js",
+      "source_location": "L11"
+    },
+    {
+      "id": "js_ogl_x_setshaders",
+      "label": ".setShaders()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 29,
+      "community_name": ".x",
+      "file_type": "code",
+      "norm_label": ".setshaders()",
+      "source_file": "js/ogl.js",
+      "source_location": "L7"
+    },
+    {
+      "id": "js_ogl_x_setstencilfunc",
+      "label": ".setStencilFunc()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 29,
+      "community_name": ".x",
+      "file_type": "code",
+      "norm_label": ".setstencilfunc()",
+      "source_file": "js/ogl.js",
+      "source_location": "L11"
+    },
+    {
+      "id": "js_ogl_x_setstencilop",
+      "label": ".setStencilOp()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 29,
+      "community_name": ".x",
+      "file_type": "code",
+      "norm_label": ".setstencilop()",
+      "source_file": "js/ogl.js",
+      "source_location": "L11"
     },
     {
       "id": "js_app_applybackground",
@@ -4668,7 +4860,7 @@
       "file_type": "code",
       "norm_label": "applybackground()",
       "source_file": "js/app.js",
-      "source_location": "L470"
+      "source_location": "L492"
     },
     {
       "id": "js_app_applybackground_tryrender",
@@ -4680,7 +4872,7 @@
       "file_type": "code",
       "norm_label": "tryrender()",
       "source_file": "js/app.js",
-      "source_location": "L512"
+      "source_location": "L534"
     },
     {
       "id": "js_app_applyhashroute",
@@ -4692,7 +4884,7 @@
       "file_type": "code",
       "norm_label": "applyhashroute()",
       "source_file": "js/app.js",
-      "source_location": "L751"
+      "source_location": "L773"
     },
     {
       "id": "js_app_closedockerlogsmodal",
@@ -4704,7 +4896,7 @@
       "file_type": "code",
       "norm_label": "closedockerlogsmodal()",
       "source_file": "js/app.js",
-      "source_location": "L1474"
+      "source_location": "L1312"
     },
     {
       "id": "js_app_fetchcontainerlogs",
@@ -4716,7 +4908,7 @@
       "file_type": "code",
       "norm_label": "fetchcontainerlogs()",
       "source_file": "js/app.js",
-      "source_location": "L1484"
+      "source_location": "L1322"
     },
     {
       "id": "js_app_fetchdockertelemetry",
@@ -4728,7 +4920,7 @@
       "file_type": "code",
       "norm_label": "fetchdockertelemetry()",
       "source_file": "js/app.js",
-      "source_location": "L1275"
+      "source_location": "L1110"
     },
     {
       "id": "js_app_fetchglancestelemetry",
@@ -4740,7 +4932,7 @@
       "file_type": "code",
       "norm_label": "fetchglancestelemetry()",
       "source_file": "js/app.js",
-      "source_location": "L1508"
+      "source_location": "L1359"
     },
     {
       "id": "js_app_fetchservicestatus",
@@ -4752,7 +4944,7 @@
       "file_type": "code",
       "norm_label": "fetchservicestatus()",
       "source_file": "js/app.js",
-      "source_location": "L1040"
+      "source_location": "L1018"
     },
     {
       "id": "js_app_getdurablecookie",
@@ -4764,7 +4956,7 @@
       "file_type": "code",
       "norm_label": "getdurablecookie()",
       "source_file": "js/app.js",
-      "source_location": "L2108"
+      "source_location": "L1969"
     },
     {
       "id": "js_app_initclock",
@@ -4776,7 +4968,7 @@
       "file_type": "code",
       "norm_label": "initclock()",
       "source_file": "js/app.js",
-      "source_location": "L2082"
+      "source_location": "L1943"
     },
     {
       "id": "js_app_initclock_update",
@@ -4788,7 +4980,7 @@
       "file_type": "code",
       "norm_label": "update()",
       "source_file": "js/app.js",
-      "source_location": "L2084"
+      "source_location": "L1945"
     },
     {
       "id": "js_app_initsessionpersistence",
@@ -4800,7 +4992,7 @@
       "file_type": "code",
       "norm_label": "initsessionpersistence()",
       "source_file": "js/app.js",
-      "source_location": "L2122"
+      "source_location": "L1983"
     },
     {
       "id": "js_app_loadsavedbgpreference",
@@ -4812,7 +5004,7 @@
       "file_type": "code",
       "norm_label": "loadsavedbgpreference()",
       "source_file": "js/app.js",
-      "source_location": "L451"
+      "source_location": "L473"
     },
     {
       "id": "js_app_opendockerlogsmodal",
@@ -4824,7 +5016,7 @@
       "file_type": "code",
       "norm_label": "opendockerlogsmodal()",
       "source_file": "js/app.js",
-      "source_location": "L1458"
+      "source_location": "L1296"
     },
     {
       "id": "js_app_opensysteminbrowser",
@@ -4836,7 +5028,7 @@
       "file_type": "code",
       "norm_label": "opensysteminbrowser()",
       "source_file": "js/app.js",
-      "source_location": "L927"
+      "source_location": "L951"
     },
     {
       "id": "js_app_pushsparklinepoint",
@@ -4848,7 +5040,7 @@
       "file_type": "code",
       "norm_label": "pushsparklinepoint()",
       "source_file": "js/app.js",
-      "source_location": "L1400"
+      "source_location": "L1238"
     },
     {
       "id": "js_app_renderallsparklines",
@@ -4860,7 +5052,7 @@
       "file_type": "code",
       "norm_label": "renderallsparklines()",
       "source_file": "js/app.js",
-      "source_location": "L1414"
+      "source_location": "L1252"
     },
     {
       "id": "js_app_rendercpudetailed",
@@ -4872,7 +5064,7 @@
       "file_type": "code",
       "norm_label": "rendercpudetailed()",
       "source_file": "js/app.js",
-      "source_location": "L1789"
+      "source_location": "L1645"
     },
     {
       "id": "js_app_renderdockerhudlist",
@@ -4884,7 +5076,7 @@
       "file_type": "code",
       "norm_label": "renderdockerhudlist()",
       "source_file": "js/app.js",
-      "source_location": "L1221"
+      "source_location": "L1056"
     },
     {
       "id": "js_app_renderdockertable",
@@ -4896,7 +5088,7 @@
       "file_type": "code",
       "norm_label": "renderdockertable()",
       "source_file": "js/app.js",
-      "source_location": "L1935"
+      "source_location": "L1796"
     },
     {
       "id": "js_app_rendermemorydetailed",
@@ -4908,7 +5100,7 @@
       "file_type": "code",
       "norm_label": "rendermemorydetailed()",
       "source_file": "js/app.js",
-      "source_location": "L1838"
+      "source_location": "L1699"
     },
     {
       "id": "js_app_renderminihighlights",
@@ -4920,7 +5112,7 @@
       "file_type": "code",
       "norm_label": "renderminihighlights()",
       "source_file": "js/app.js",
-      "source_location": "L1735"
+      "source_location": "L1591"
     },
     {
       "id": "js_app_renderportstable",
@@ -4932,7 +5124,7 @@
       "file_type": "code",
       "norm_label": "renderportstable()",
       "source_file": "js/app.js",
-      "source_location": "L1883"
+      "source_location": "L1744"
     },
     {
       "id": "js_app_renderprocesstable",
@@ -4944,7 +5136,7 @@
       "file_type": "code",
       "norm_label": "renderprocesstable()",
       "source_file": "js/app.js",
-      "source_location": "L1991"
+      "source_location": "L1852"
     },
     {
       "id": "js_app_renderservicesgrid",
@@ -4956,7 +5148,7 @@
       "file_type": "code",
       "norm_label": "renderservicesgrid()",
       "source_file": "js/app.js",
-      "source_location": "L1705"
+      "source_location": "L1561"
     },
     {
       "id": "js_app_rendersystemdtable",
@@ -4968,7 +5160,7 @@
       "file_type": "code",
       "norm_label": "rendersystemdtable()",
       "source_file": "js/app.js",
-      "source_location": "L1909"
+      "source_location": "L1770"
     },
     {
       "id": "js_app_resetpollingloop",
@@ -4980,7 +5172,7 @@
       "file_type": "code",
       "norm_label": "resetpollingloop()",
       "source_file": "js/app.js",
-      "source_location": "L2070"
+      "source_location": "L1931"
     },
     {
       "id": "js_app_savebgpreference",
@@ -4992,7 +5184,7 @@
       "file_type": "code",
       "norm_label": "savebgpreference()",
       "source_file": "js/app.js",
-      "source_location": "L440"
+      "source_location": "L462"
     },
     {
       "id": "js_app_setdurablecookie",
@@ -5004,7 +5196,7 @@
       "file_type": "code",
       "norm_label": "setdurablecookie()",
       "source_file": "js/app.js",
-      "source_location": "L2099"
+      "source_location": "L1960"
     },
     {
       "id": "js_app_setupbackgroundcontrols",
@@ -5016,7 +5208,7 @@
       "file_type": "code",
       "norm_label": "setupbackgroundcontrols()",
       "source_file": "js/app.js",
-      "source_location": "L597"
+      "source_location": "L619"
     },
     {
       "id": "js_app_setupbackgroundcontrols_setdropdownvisibility",
@@ -5028,7 +5220,7 @@
       "file_type": "code",
       "norm_label": "setdropdownvisibility()",
       "source_file": "js/app.js",
-      "source_location": "L607"
+      "source_location": "L629"
     },
     {
       "id": "js_app_setupdemointro",
@@ -5040,7 +5232,19 @@
       "file_type": "code",
       "norm_label": "setupdemointro()",
       "source_file": "js/app.js",
-      "source_location": "L2172"
+      "source_location": "L2033"
+    },
+    {
+      "id": "js_app_setupdemointro_clearalltimers",
+      "label": "clearAllTimers()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "app.js",
+      "file_type": "code",
+      "norm_label": "clearalltimers()",
+      "source_file": "js/app.js",
+      "source_location": "L2046"
     },
     {
       "id": "js_app_setupdemointro_revealapp",
@@ -5052,7 +5256,7 @@
       "file_type": "code",
       "norm_label": "revealapp()",
       "source_file": "js/app.js",
-      "source_location": "L2183"
+      "source_location": "L2055"
     },
     {
       "id": "js_app_setupdemointro_startsequence",
@@ -5064,7 +5268,7 @@
       "file_type": "code",
       "norm_label": "startsequence()",
       "source_file": "js/app.js",
-      "source_location": "L2190"
+      "source_location": "L2084"
     },
     {
       "id": "js_app_setupdemomodalhandlers",
@@ -5076,7 +5280,19 @@
       "file_type": "code",
       "norm_label": "setupdemomodalhandlers()",
       "source_file": "js/app.js",
-      "source_location": "L2241"
+      "source_location": "L2156"
+    },
+    {
+      "id": "js_app_setupdemomodalhandlers_opendemoarchitecturemodal",
+      "label": "openDemoArchitectureModal()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "app.js",
+      "file_type": "code",
+      "norm_label": "opendemoarchitecturemodal()",
+      "source_file": "js/app.js",
+      "source_location": "L2195"
     },
     {
       "id": "js_app_setupherolaunchers",
@@ -5088,7 +5304,7 @@
       "file_type": "code",
       "norm_label": "setupherolaunchers()",
       "source_file": "js/app.js",
-      "source_location": "L1004"
+      "source_location": "L961"
     },
     {
       "id": "js_app_setupiframecontrols",
@@ -5100,7 +5316,7 @@
       "file_type": "code",
       "norm_label": "setupiframecontrols()",
       "source_file": "js/app.js",
-      "source_location": "L875"
+      "source_location": "L897"
     },
     {
       "id": "js_app_setuplogsmodalcontrols",
@@ -5112,7 +5328,7 @@
       "file_type": "code",
       "norm_label": "setuplogsmodalcontrols()",
       "source_file": "js/app.js",
-      "source_location": "L1422"
+      "source_location": "L1260"
     },
     {
       "id": "js_app_setupnavigation",
@@ -5124,7 +5340,7 @@
       "file_type": "code",
       "norm_label": "setupnavigation()",
       "source_file": "js/app.js",
-      "source_location": "L771"
+      "source_location": "L793"
     },
     {
       "id": "js_app_setupsubnavigation",
@@ -5136,7 +5352,7 @@
       "file_type": "code",
       "norm_label": "setupsubnavigation()",
       "source_file": "js/app.js",
-      "source_location": "L1299"
+      "source_location": "L1137"
     },
     {
       "id": "js_app_shownextphoto",
@@ -5148,7 +5364,7 @@
       "file_type": "code",
       "norm_label": "shownextphoto()",
       "source_file": "js/app.js",
-      "source_location": "L555"
+      "source_location": "L577"
     },
     {
       "id": "js_app_switchsubnav",
@@ -5160,7 +5376,7 @@
       "file_type": "code",
       "norm_label": "switchsubnav()",
       "source_file": "js/app.js",
-      "source_location": "L1321"
+      "source_location": "L1159"
     },
     {
       "id": "js_app_switchview",
@@ -5172,7 +5388,19 @@
       "file_type": "code",
       "norm_label": "switchview()",
       "source_file": "js/app.js",
-      "source_location": "L702"
+      "source_location": "L724"
+    },
+    {
+      "id": "js_app_updateheroviewportmetrics",
+      "label": "updateHeroViewportMetrics()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "app.js",
+      "file_type": "code",
+      "norm_label": "updateheroviewportmetrics()",
+      "source_file": "js/app.js",
+      "source_location": "L985"
     },
     {
       "id": "js_app_updatesparkline",
@@ -5184,29 +5412,101 @@
       "file_type": "code",
       "norm_label": "updatesparkline()",
       "source_file": "js/app.js",
-      "source_location": "L1357"
+      "source_location": "L1195"
     },
     {
-      "id": "js_ogl_de",
-      "label": "De()",
+      "id": "js_ogl_computeboundingbox",
+      "label": ".computeBoundingBox()",
       "_callable": true,
       "_origin": "ast",
       "community": 31,
-      "community_name": "De",
+      "community_name": ".frustumIntersectsMesh",
       "file_type": "code",
-      "norm_label": "de()",
+      "norm_label": ".computeboundingbox()",
+      "source_file": "js/ogl.js",
+      "source_location": "L7"
+    },
+    {
+      "id": "js_ogl_computeboundingsphere",
+      "label": ".computeBoundingSphere()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 31,
+      "community_name": ".frustumIntersectsMesh",
+      "file_type": "code",
+      "norm_label": ".computeboundingsphere()",
+      "source_file": "js/ogl.js",
+      "source_location": "L7"
+    },
+    {
+      "id": "js_ogl_getposition",
+      "label": ".getPosition()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 31,
+      "community_name": ".frustumIntersectsMesh",
+      "file_type": "code",
+      "norm_label": ".getposition()",
+      "source_file": "js/ogl.js",
+      "source_location": "L7"
+    },
+    {
+      "id": "js_ogl_st_frustumintersectsmesh",
+      "label": ".frustumIntersectsMesh()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 31,
+      "community_name": ".frustumIntersectsMesh",
+      "file_type": "code",
+      "norm_label": ".frustumintersectsmesh()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_v_add",
-      "label": ".add()",
+      "id": "js_ogl_st_frustumintersectssphere",
+      "label": ".frustumIntersectsSphere()",
       "_callable": true,
       "_origin": "ast",
       "community": 31,
-      "community_name": "De",
+      "community_name": ".frustumIntersectsMesh",
       "file_type": "code",
-      "norm_label": ".add()",
+      "norm_label": ".frustumintersectssphere()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_u_getmaxscaleonaxis",
+      "label": ".getMaxScaleOnAxis()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 31,
+      "community_name": ".frustumIntersectsMesh",
+      "file_type": "code",
+      "norm_label": ".getmaxscaleonaxis()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_ui",
+      "label": "ui()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 31,
+      "community_name": ".frustumIntersectsMesh",
+      "file_type": "code",
+      "norm_label": "ui()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_v_divide",
+      "label": ".divide()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 31,
+      "community_name": ".frustumIntersectsMesh",
+      "file_type": "code",
+      "norm_label": ".divide()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -5307,6 +5607,78 @@
       "source_location": "L46"
     },
     {
+      "id": "js_ogl_ci",
+      "label": "ci()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 35,
+      "community_name": ".getRenderList",
+      "file_type": "code",
+      "norm_label": "ci()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_it_traverse",
+      "label": ".traverse()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 35,
+      "community_name": ".getRenderList",
+      "file_type": "code",
+      "norm_label": ".traverse()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_ks_getrenderlist",
+      "label": ".getRenderList()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 35,
+      "community_name": ".getRenderList",
+      "file_type": "code",
+      "norm_label": ".getrenderlist()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_u_gettranslation",
+      "label": ".getTranslation()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 35,
+      "community_name": ".getRenderList",
+      "file_type": "code",
+      "norm_label": ".gettranslation()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_ke_copy",
+      "label": ".copy()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 36,
+      "community_name": ".copy",
+      "file_type": "code",
+      "norm_label": ".copy()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_xe",
+      "label": "xe()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 36,
+      "community_name": ".copy",
+      "file_type": "code",
+      "norm_label": "xe()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
       "id": "js_ogl_ai",
       "label": "ai()",
       "_callable": true,
@@ -5327,6 +5699,18 @@
       "community_name": "U",
       "file_type": "code",
       "norm_label": "di()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_e",
+      "label": "_e()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 4,
+      "community_name": "U",
+      "file_type": "code",
+      "norm_label": "_e()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -5571,18 +5955,6 @@
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_u_getmaxscaleonaxis",
-      "label": ".getMaxScaleOnAxis()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "U",
-      "file_type": "code",
-      "norm_label": ".getmaxscaleonaxis()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
       "id": "js_ogl_u_identity",
       "label": ".identity()",
       "_callable": true,
@@ -5615,6 +5987,18 @@
       "community_name": "U",
       "file_type": "code",
       "norm_label": ".lookat()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_u_multiply",
+      "label": ".multiply()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 4,
+      "community_name": "U",
+      "file_type": "code",
+      "norm_label": ".multiply()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -5751,18 +6135,6 @@
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_ui",
-      "label": "ui()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "U",
-      "file_type": "code",
-      "norm_label": "ui()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
       "id": "js_ogl_xi",
       "label": "xi()",
       "_callable": true,
@@ -5771,6 +6143,18 @@
       "community_name": "U",
       "file_type": "code",
       "norm_label": "xi()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_yi",
+      "label": "yi()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 4,
+      "community_name": "U",
+      "file_type": "code",
+      "norm_label": "yi()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -6087,54 +6471,6 @@
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_ot_clone",
-      "label": ".clone()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "ar",
-      "file_type": "code",
-      "norm_label": ".clone()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_ot_constructor",
-      "label": ".constructor()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "ar",
-      "file_type": "code",
-      "norm_label": ".constructor()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_ot_getlength",
-      "label": ".getLength()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "ar",
-      "file_type": "code",
-      "norm_label": ".getlength()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_ot_gettiltat",
-      "label": ".getTiltAt()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "ar",
-      "file_type": "code",
-      "norm_label": ".gettiltat()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
       "id": "js_ogl_pr",
       "label": "pr()",
       "_callable": true,
@@ -6231,36 +6567,12 @@
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_as_constructor",
-      "label": ".constructor()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".constructor()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_as_parsebuffer",
-      "label": ".parseBuffer()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".parsebuffer()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
       "id": "js_ogl_br_addpass",
       "label": ".addPass()",
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "q",
+      "community_name": "K",
       "file_type": "code",
       "norm_label": ".addpass()",
       "source_file": "js/ogl.js",
@@ -6272,7 +6584,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "q",
+      "community_name": "K",
       "file_type": "code",
       "norm_label": ".constructor()",
       "source_file": "js/ogl.js",
@@ -6284,7 +6596,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "q",
+      "community_name": "K",
       "file_type": "code",
       "norm_label": ".render()",
       "source_file": "js/ogl.js",
@@ -6296,129 +6608,9 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "q",
+      "community_name": "K",
       "file_type": "code",
       "norm_label": ".resize()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_en_constructor",
-      "label": ".constructor()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".constructor()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_en_decodegeometry",
-      "label": ".decodeGeometry()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".decodegeometry()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_en_initworker",
-      "label": ".initWorker()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".initworker()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_en_onmessage",
-      "label": ".onMessage()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".onmessage()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_gr_clearcache",
-      "label": ".clearCache()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".clearcache()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_gr_getsupportedextensions",
-      "label": ".getSupportedExtensions()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".getsupportedextensions()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_gr_load",
-      "label": ".load()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".load()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_gr_loadimage",
-      "label": ".loadImage()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".loadimage()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_gr_loadktx",
-      "label": ".loadKTX()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".loadktx()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_it_traverse",
-      "label": ".traverse()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".traverse()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -6428,7 +6620,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "q",
+      "community_name": "K",
       "file_type": "code",
       "norm_label": ".constructor()",
       "source_file": "js/ogl.js",
@@ -6440,7 +6632,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "q",
+      "community_name": "K",
       "file_type": "code",
       "norm_label": ".setsize()",
       "source_file": "js/ogl.js",
@@ -6452,7 +6644,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "q",
+      "community_name": "K",
       "file_type": "code",
       "norm_label": ".constructor()",
       "source_file": "js/ogl.js",
@@ -6464,7 +6656,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "q",
+      "community_name": "K",
       "file_type": "code",
       "norm_label": ".render()",
       "source_file": "js/ogl.js",
@@ -6476,23 +6668,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "q",
+      "community_name": "K",
       "file_type": "code",
       "norm_label": ".setsize()",
       "source_file": "js/ogl.js",
       "source_location": "L176"
-    },
-    {
-      "id": "js_ogl_ks_activetexture",
-      "label": ".activeTexture()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".activetexture()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
     },
     {
       "id": "js_ogl_ks_bindframebuffer",
@@ -6500,7 +6680,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "q",
+      "community_name": "K",
       "file_type": "code",
       "norm_label": ".bindframebuffer()",
       "source_file": "js/ogl.js",
@@ -6512,21 +6692,9 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "q",
+      "community_name": "K",
       "file_type": "code",
       "norm_label": ".constructor()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_ks_getextension",
-      "label": ".getExtension()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".getextension()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -6536,7 +6704,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "q",
+      "community_name": "K",
       "file_type": "code",
       "norm_label": ".addpass()",
       "source_file": "js/ogl.js",
@@ -6548,7 +6716,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "q",
+      "community_name": "K",
       "file_type": "code",
       "norm_label": ".constructor()",
       "source_file": "js/ogl.js",
@@ -6560,203 +6728,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "q",
+      "community_name": "K",
       "file_type": "code",
       "norm_label": ".render()",
       "source_file": "js/ogl.js",
       "source_location": "L97"
-    },
-    {
-      "id": "js_ogl_pt_translate",
-      "label": ".translate()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".translate()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_q_bind",
-      "label": ".bind()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".bind()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_q_buildplane",
-      "label": ".buildPlane()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".buildplane()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_q_constructor",
-      "label": ".constructor()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".constructor()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_q_update",
-      "label": ".update()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".update()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_sn_constructor",
-      "label": ".constructor()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".constructor()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_sn_getsupportedformat",
-      "label": ".getSupportedFormat()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".getsupportedformat()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_sn_initworker",
-      "label": ".initWorker()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".initworker()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_sn_onmessage",
-      "label": ".onMessage()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".onmessage()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_sn_parsetexture",
-      "label": ".parseTexture()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".parsetexture()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_vr",
-      "label": "Vr()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": "vr()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_ze",
-      "label": "ze",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": "ze",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_zr_update",
-      "label": ".update()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "q",
-      "file_type": "code",
-      "norm_label": ".update()",
-      "source_file": "js/ogl.js",
-      "source_location": "L59"
-    },
-    {
-      "id": "js_ogl_cs_constructor",
-      "label": ".constructor()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "W",
-      "file_type": "code",
-      "norm_label": ".constructor()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_cs_cubicsplineinterpolate",
-      "label": ".cubicSplineInterpolate()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "W",
-      "file_type": "code",
-      "norm_label": ".cubicsplineinterpolate()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
-    },
-    {
-      "id": "js_ogl_cs_update",
-      "label": ".update()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "W",
-      "file_type": "code",
-      "norm_label": ".update()",
-      "source_file": "js/ogl.js",
-      "source_location": "L198"
     },
     {
       "id": "js_ogl_ds_addfrustumcull",
@@ -6851,18 +6827,6 @@
       "community_name": "W",
       "file_type": "code",
       "norm_label": ".constructor()",
-      "source_file": "js/ogl.js",
-      "source_location": "L32"
-    },
-    {
-      "id": "js_ogl_is_update",
-      "label": ".update()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "W",
-      "file_type": "code",
-      "norm_label": ".update()",
       "source_file": "js/ogl.js",
       "source_location": "L32"
     },
@@ -6963,18 +6927,6 @@
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_ke_fromarray",
-      "label": ".fromArray()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "W",
-      "file_type": "code",
-      "norm_label": ".fromarray()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
       "id": "js_ogl_ke_toarray",
       "label": ".toArray()",
       "_callable": true,
@@ -6997,6 +6949,42 @@
       "norm_label": ".constructor()",
       "source_file": "js/ogl.js",
       "source_location": "L213"
+    },
+    {
+      "id": "js_ogl_pn_constructor",
+      "label": ".constructor()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "W",
+      "file_type": "code",
+      "norm_label": ".constructor()",
+      "source_file": "js/ogl.js",
+      "source_location": "L247"
+    },
+    {
+      "id": "js_ogl_pn_draw",
+      "label": ".draw()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "W",
+      "file_type": "code",
+      "norm_label": ".draw()",
+      "source_file": "js/ogl.js",
+      "source_location": "L247"
+    },
+    {
+      "id": "js_ogl_pt_getnormalmatrix",
+      "label": ".getNormalMatrix()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "W",
+      "file_type": "code",
+      "norm_label": ".getnormalmatrix()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
     },
     {
       "id": "js_ogl_rn_constructor",
@@ -7179,18 +7167,6 @@
       "source_location": "L232"
     },
     {
-      "id": "js_ogl_v_lerp",
-      "label": ".lerp()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "W",
-      "file_type": "code",
-      "norm_label": ".lerp()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
       "id": "js_ogl_w_draw",
       "label": ".draw()",
       "_callable": true,
@@ -7227,28 +7203,16 @@
       "source_location": "L13"
     },
     {
-      "id": "js_ogl_ys",
-      "label": "Ys()",
+      "id": "js_ogl_xn_draw",
+      "label": ".draw()",
       "_callable": true,
       "_origin": "ast",
       "community": 7,
       "community_name": "W",
       "file_type": "code",
-      "norm_label": "ys()",
+      "norm_label": ".draw()",
       "source_file": "js/ogl.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "js_ogl_z_slerp",
-      "label": ".slerp()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "W",
-      "file_type": "code",
-      "norm_label": ".slerp()",
-      "source_file": "js/ogl.js",
-      "source_location": "L13"
+      "source_location": "L269"
     },
     {
       "id": "js_ogl_fr",
@@ -7295,18 +7259,6 @@
       "community_name": "tn",
       "file_type": "code",
       "norm_label": "m()",
-      "source_file": "js/ogl.js",
-      "source_location": "L32"
-    },
-    {
-      "id": "js_ogl_fr_p",
-      "label": "p()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 8,
-      "community_name": "tn",
-      "file_type": "code",
-      "norm_label": "p()",
       "source_file": "js/ogl.js",
       "source_location": "L32"
     },
@@ -7563,6 +7515,42 @@
       "source_location": "L198"
     },
     {
+      "id": "js_ogl_cs_constructor",
+      "label": ".constructor()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": ".z",
+      "file_type": "code",
+      "norm_label": ".constructor()",
+      "source_file": "js/ogl.js",
+      "source_location": "L198"
+    },
+    {
+      "id": "js_ogl_cs_cubicsplineinterpolate",
+      "label": ".cubicSplineInterpolate()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": ".z",
+      "file_type": "code",
+      "norm_label": ".cubicsplineinterpolate()",
+      "source_file": "js/ogl.js",
+      "source_location": "L198"
+    },
+    {
+      "id": "js_ogl_cs_update",
+      "label": ".update()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": ".z",
+      "file_type": "code",
+      "norm_label": ".update()",
+      "source_file": "js/ogl.js",
+      "source_location": "L198"
+    },
+    {
       "id": "js_ogl_gs",
       "label": "Gs()",
       "_callable": true,
@@ -7587,6 +7575,18 @@
       "source_location": "L13"
     },
     {
+      "id": "js_ogl_is_update",
+      "label": ".update()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": ".z",
+      "file_type": "code",
+      "norm_label": ".update()",
+      "source_file": "js/ogl.js",
+      "source_location": "L32"
+    },
+    {
       "id": "js_ogl_qs",
       "label": "qs()",
       "_callable": true,
@@ -7599,6 +7599,18 @@
       "source_location": "L13"
     },
     {
+      "id": "js_ogl_v_lerp",
+      "label": ".lerp()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": ".z",
+      "file_type": "code",
+      "norm_label": ".lerp()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
       "id": "js_ogl_xs",
       "label": "Xs()",
       "_callable": true,
@@ -7607,6 +7619,18 @@
       "community_name": ".z",
       "file_type": "code",
       "norm_label": "xs()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_ys",
+      "label": "Ys()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": ".z",
+      "file_type": "code",
+      "norm_label": "ys()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -7787,6 +7811,18 @@
       "community_name": ".z",
       "file_type": "code",
       "norm_label": ".rotatez()",
+      "source_file": "js/ogl.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "js_ogl_z_slerp",
+      "label": ".slerp()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": ".z",
+      "file_type": "code",
+      "norm_label": ".slerp()",
       "source_file": "js/ogl.js",
       "source_location": "L13"
     },
@@ -8341,7 +8377,7 @@
       "file_type": "code",
       "norm_label": "bg_titles",
       "source_file": "js/app.js",
-      "source_location": "L312"
+      "source_location": "L334"
     },
     {
       "id": "js_app_demosimulationengine",
@@ -8352,7 +8388,7 @@
       "file_type": "code",
       "norm_label": "demosimulationengine",
       "source_file": "js/app.js",
-      "source_location": "L7"
+      "source_location": "L9"
     },
     {
       "id": "js_app_galleries",
@@ -8363,7 +8399,18 @@
       "file_type": "code",
       "norm_label": "galleries",
       "source_file": "js/app.js",
-      "source_location": "L361"
+      "source_location": "L383"
+    },
+    {
+      "id": "js_app_hero_to_arch",
+      "label": "HERO_TO_ARCH",
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "app.js",
+      "file_type": "code",
+      "norm_label": "hero_to_arch",
+      "source_file": "js/app.js",
+      "source_location": "L935"
     },
     {
       "id": "js_app_state",
@@ -8374,7 +8421,7 @@
       "file_type": "code",
       "norm_label": "state",
       "source_file": "js/app.js",
-      "source_location": "L276"
+      "source_location": "L296"
     },
     {
       "id": "js_app_system_urls",
@@ -8385,7 +8432,7 @@
       "file_type": "code",
       "norm_label": "system_urls",
       "source_file": "js/app.js",
-      "source_location": "L913"
+      "source_location": "L943"
     },
     {
       "id": "js_app_webgl_shaders",
@@ -8396,7 +8443,7 @@
       "file_type": "code",
       "norm_label": "webgl_shaders",
       "source_file": "js/app.js",
-      "source_location": "L300"
+      "source_location": "L322"
     },
     {
       "id": "vercel",
@@ -8497,7 +8544,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L473",
+      "source_location": "L495",
       "weight": 1.0
     },
     {
@@ -8509,7 +8556,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L548",
+      "source_location": "L570",
       "weight": 1.0
     },
     {
@@ -8521,7 +8568,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L758",
+      "source_location": "L780",
       "weight": 1.0
     },
     {
@@ -8533,7 +8580,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L761",
+      "source_location": "L783",
       "weight": 1.0
     },
     {
@@ -8545,7 +8592,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L1288",
+      "source_location": "L1126",
       "weight": 1.0
     },
     {
@@ -8557,7 +8604,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L1552",
+      "source_location": "L1406",
       "weight": 1.0
     },
     {
@@ -8569,7 +8616,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L1570",
+      "source_location": "L1424",
       "weight": 1.0
     },
     {
@@ -8581,7 +8628,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L1574",
+      "source_location": "L1428",
       "weight": 1.0
     },
     {
@@ -8593,7 +8640,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L1680",
+      "source_location": "L1536",
       "weight": 1.0
     },
     {
@@ -8605,7 +8652,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L1681",
+      "source_location": "L1537",
       "weight": 1.0
     },
     {
@@ -8617,7 +8664,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L1684",
+      "source_location": "L1540",
       "weight": 1.0
     },
     {
@@ -8629,7 +8676,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L1687",
+      "source_location": "L1543",
       "weight": 1.0
     },
     {
@@ -8641,7 +8688,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L1690",
+      "source_location": "L1546",
       "weight": 1.0
     },
     {
@@ -8653,7 +8700,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L1691",
+      "source_location": "L1547",
       "weight": 1.0
     },
     {
@@ -8665,7 +8712,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L1694",
+      "source_location": "L1550",
       "weight": 1.0
     },
     {
@@ -8677,7 +8724,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L1697",
+      "source_location": "L1553",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_fetchservicestatus",
+      "target": "js_app_updateheroviewportmetrics",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L1032",
       "weight": 1.0
     },
     {
@@ -8689,7 +8748,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L2124",
+      "source_location": "L1985",
       "weight": 1.0
     },
     {
@@ -8701,7 +8760,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L2126",
+      "source_location": "L1987",
       "weight": 1.0
     },
     {
@@ -8713,7 +8772,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L1468",
+      "source_location": "L1306",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_opensysteminbrowser",
+      "target": "js_app_setupdemomodalhandlers_opendemoarchitecturemodal",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L955",
       "weight": 1.0
     },
     {
@@ -8725,7 +8796,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L1415",
+      "source_location": "L1253",
       "weight": 1.0
     },
     {
@@ -8737,7 +8808,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L2073",
+      "source_location": "L1934",
       "weight": 1.0
     },
     {
@@ -8749,7 +8820,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L2074",
+      "source_location": "L1935",
       "weight": 1.0
     },
     {
@@ -8761,7 +8832,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L2075",
+      "source_location": "L1936",
       "weight": 1.0
     },
     {
@@ -8773,7 +8844,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L669",
+      "source_location": "L691",
       "weight": 1.0
     },
     {
@@ -8785,7 +8856,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L688",
+      "source_location": "L710",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupdemointro_revealapp",
+      "target": "js_app_setupdemointro_clearalltimers",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L2056",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupdemointro_startsequence",
+      "target": "js_app_setupdemointro_clearalltimers",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L2085",
       "weight": 1.0
     },
     {
@@ -8797,7 +8892,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L2223",
+      "source_location": "L2123",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupdemomodalhandlers",
+      "target": "js_app_updateheroviewportmetrics",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L2230",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupdemomodalhandlers",
+      "target": "js_app_fetchglancestelemetry",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L2231",
       "weight": 1.0
     },
     {
@@ -8809,19 +8928,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L2298",
+      "source_location": "L2247",
       "weight": 1.0
     },
     {
       "source": "js_app_setupherolaunchers",
-      "target": "js_app_opensysteminbrowser",
+      "target": "js_app_setupdemomodalhandlers_opendemoarchitecturemodal",
       "relation": "calls",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L1012",
+      "source_location": "L970",
       "weight": 1.0
     },
     {
@@ -8833,7 +8952,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L772",
+      "source_location": "L794",
       "weight": 1.0
     },
     {
@@ -8845,7 +8964,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L773",
+      "source_location": "L795",
       "weight": 1.0
     },
     {
@@ -8857,7 +8976,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L781",
+      "source_location": "L803",
       "weight": 1.0
     },
     {
@@ -8869,7 +8988,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L850",
+      "source_location": "L872",
       "weight": 1.0
     },
     {
@@ -8881,7 +9000,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L857",
+      "source_location": "L879",
       "weight": 1.0
     },
     {
@@ -8893,7 +9012,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L858",
+      "source_location": "L880",
       "weight": 1.0
     },
     {
@@ -8905,7 +9024,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L859",
+      "source_location": "L881",
       "weight": 1.0
     },
     {
@@ -8917,7 +9036,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L867",
+      "source_location": "L889",
       "weight": 1.0
     },
     {
@@ -8929,7 +9048,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L1304",
+      "source_location": "L1142",
       "weight": 1.0
     },
     {
@@ -8941,7 +9060,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L730",
+      "source_location": "L752",
       "weight": 1.0
     },
     {
@@ -16021,7 +16140,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L512",
+      "source_location": "L534",
       "weight": 1.0
     },
     {
@@ -16033,7 +16152,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L2084",
+      "source_location": "L1945",
       "weight": 1.0
     },
     {
@@ -16045,7 +16164,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L607",
+      "source_location": "L629",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupdemointro",
+      "target": "js_app_setupdemointro_revealapp",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L2055",
       "weight": 1.0
     },
     {
@@ -16057,7 +16188,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L2190",
+      "source_location": "L2084",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupdemomodalhandlers",
+      "target": "js_app_setupdemomodalhandlers_opendemoarchitecturemodal",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L2195",
       "weight": 1.0
     },
     {
@@ -16674,24 +16817,13 @@
     },
     {
       "source": "js_app",
-      "target": "js_app_setupherolaunchers",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "js/app.js",
-      "source_location": "L1004",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app",
       "target": "js_app_fetchservicestatus",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1040",
+      "source_location": "L1018",
       "weight": 1.0
     },
     {
@@ -16702,7 +16834,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1221",
+      "source_location": "L1056",
       "weight": 1.0
     },
     {
@@ -16713,7 +16845,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1275",
+      "source_location": "L1110",
       "weight": 1.0
     },
     {
@@ -16724,7 +16856,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1299",
+      "source_location": "L1137",
       "weight": 1.0
     },
     {
@@ -16735,7 +16867,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1321",
+      "source_location": "L1159",
       "weight": 1.0
     },
     {
@@ -16746,7 +16878,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1357",
+      "source_location": "L1195",
       "weight": 1.0
     },
     {
@@ -16757,7 +16889,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1400",
+      "source_location": "L1238",
       "weight": 1.0
     },
     {
@@ -16768,7 +16900,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1414",
+      "source_location": "L1252",
       "weight": 1.0
     },
     {
@@ -16779,7 +16911,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1422",
+      "source_location": "L1260",
       "weight": 1.0
     },
     {
@@ -16790,7 +16922,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1458",
+      "source_location": "L1296",
       "weight": 1.0
     },
     {
@@ -16801,7 +16933,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1474",
+      "source_location": "L1312",
       "weight": 1.0
     },
     {
@@ -16812,7 +16944,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1484",
+      "source_location": "L1322",
       "weight": 1.0
     },
     {
@@ -16823,7 +16955,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1508",
+      "source_location": "L1359",
       "weight": 1.0
     },
     {
@@ -16834,7 +16966,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1705",
+      "source_location": "L1561",
       "weight": 1.0
     },
     {
@@ -16845,7 +16977,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1735",
+      "source_location": "L1591",
       "weight": 1.0
     },
     {
@@ -16856,7 +16988,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1789",
+      "source_location": "L1645",
       "weight": 1.0
     },
     {
@@ -16867,7 +16999,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1838",
+      "source_location": "L1699",
       "weight": 1.0
     },
     {
@@ -16878,7 +17010,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1883",
+      "source_location": "L1744",
       "weight": 1.0
     },
     {
@@ -16889,7 +17021,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1909",
+      "source_location": "L1770",
       "weight": 1.0
     },
     {
@@ -16900,7 +17032,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1935",
+      "source_location": "L1796",
       "weight": 1.0
     },
     {
@@ -16911,7 +17043,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1991",
+      "source_location": "L1852",
       "weight": 1.0
     },
     {
@@ -16922,7 +17054,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L2070",
+      "source_location": "L1931",
       "weight": 1.0
     },
     {
@@ -16933,7 +17065,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L2082",
+      "source_location": "L1943",
       "weight": 1.0
     },
     {
@@ -16944,7 +17076,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L2099",
+      "source_location": "L1960",
       "weight": 1.0
     },
     {
@@ -16955,7 +17087,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L2108",
+      "source_location": "L1969",
       "weight": 1.0
     },
     {
@@ -16966,7 +17098,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L2122",
+      "source_location": "L1983",
       "weight": 1.0
     },
     {
@@ -16977,7 +17109,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L2172",
+      "source_location": "L2033",
       "weight": 1.0
     },
     {
@@ -16988,7 +17120,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L2241",
+      "source_location": "L2156",
       "weight": 1.0
     },
     {
@@ -16999,7 +17131,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L276",
+      "source_location": "L296",
       "weight": 1.0
     },
     {
@@ -17010,7 +17142,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L300",
+      "source_location": "L322",
       "weight": 1.0
     },
     {
@@ -17021,7 +17153,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L312",
+      "source_location": "L334",
       "weight": 1.0
     },
     {
@@ -17032,7 +17164,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L361",
+      "source_location": "L383",
       "weight": 1.0
     },
     {
@@ -17043,7 +17175,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L440",
+      "source_location": "L462",
       "weight": 1.0
     },
     {
@@ -17054,7 +17186,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L451",
+      "source_location": "L473",
       "weight": 1.0
     },
     {
@@ -17065,7 +17197,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L470",
+      "source_location": "L492",
       "weight": 1.0
     },
     {
@@ -17076,7 +17208,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L555",
+      "source_location": "L577",
       "weight": 1.0
     },
     {
@@ -17087,18 +17219,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L597",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app",
-      "target": "js_app_demosimulationengine",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "js/app.js",
-      "source_location": "L7",
+      "source_location": "L619",
       "weight": 1.0
     },
     {
@@ -17109,7 +17230,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L702",
+      "source_location": "L724",
       "weight": 1.0
     },
     {
@@ -17120,7 +17241,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L751",
+      "source_location": "L773",
       "weight": 1.0
     },
     {
@@ -17131,7 +17252,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L771",
+      "source_location": "L793",
       "weight": 1.0
     },
     {
@@ -17142,7 +17263,29 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L875",
+      "source_location": "L897",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app",
+      "target": "js_app_demosimulationengine",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/app.js",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app",
+      "target": "js_app_hero_to_arch",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/app.js",
+      "source_location": "L935",
       "weight": 1.0
     },
     {
@@ -17153,7 +17296,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L913",
+      "source_location": "L943",
       "weight": 1.0
     },
     {
@@ -17164,7 +17307,40 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L927",
+      "source_location": "L951",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app",
+      "target": "js_app_setupherolaunchers",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/app.js",
+      "source_location": "L961",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app",
+      "target": "js_app_updateheroviewportmetrics",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/app.js",
+      "source_location": "L985",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupdemointro",
+      "target": "js_app_setupdemointro_clearalltimers",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/app.js",
+      "source_location": "L2046",
       "weight": 1.0
     },
     {
@@ -23911,18 +24087,6 @@
       "weight": 1.0
     },
     {
-      "source": "js_app_setupdemointro",
-      "target": "js_app_setupdemointro_revealapp",
-      "relation": "indirect_call",
-      "_origin": "ast",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "context": "argument",
-      "source_file": "js/app.js",
-      "source_location": "L2228",
-      "weight": 1.0
-    },
-    {
       "source": "js_app_setuplogsmodalcontrols",
       "target": "js_app_closedockerlogsmodal",
       "relation": "indirect_call",
@@ -23931,7 +24095,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "js/app.js",
-      "source_location": "L1428",
+      "source_location": "L1266",
       "weight": 1.0
     },
     {
@@ -23943,7 +24107,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "js/app.js",
-      "source_location": "L1429",
+      "source_location": "L1267",
       "weight": 1.0
     },
     {
@@ -23955,7 +24119,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "js/app.js",
-      "source_location": "L774",
+      "source_location": "L796",
       "weight": 1.0
     },
     {
@@ -24355,5 +24519,6 @@
       "weight": 1.0
     }
   ],
-  "hyperedges": []
+  "hyperedges": [],
+  "built_at_commit": "338b640fe1444b0bb7954b84edb822a96f5e89a3"
 }

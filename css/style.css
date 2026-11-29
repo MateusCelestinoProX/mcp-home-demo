@@ -23,6 +23,7 @@
 
   /* Acentos Neutros de Vidro / Prata (Zero Neon) */
   --accent-glass: rgba(255, 255, 255, 0.85);
+  --accent-emerald: #00f0b4;
   --status-emerald: #10b981;
   --status-amber: #f59e0b;
 
@@ -732,6 +733,12 @@ body.atmosphere-mode #bg-overlay {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 16px;
+}
+
+@media (min-width: 1101px) {
+  .heroes-grid > .hero-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (max-width: 1100px) {
@@ -2341,8 +2348,18 @@ body.atmosphere-mode #bg-overlay {
     color: #ffffff !important;
   }
 
-  #btn-bg-toggle span#bg-current-name {
+  #btn-bg-toggle span#bg-current-name,
+  #btn-replay-intro span {
     display: none !important;
+  }
+
+  #btn-replay-intro {
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px !important;
+    padding: 0 !important;
+    justify-content: center !important;
+    border-radius: 10px !important;
   }
 
   /* Dropdown Atmosfera como Bottom Sheet Mobile — Vidro Límpido Transparente */
@@ -2682,7 +2699,6 @@ body.atmosphere-mode #bg-overlay {
     width: 100% !important;
   }
 
-  #hero-clienthunter .hero-actions-row,
   .hero-actions-row:has(> :only-child) {
     grid-template-columns: 1fr !important;
   }
@@ -2910,30 +2926,30 @@ body.atmosphere-mode #bg-overlay {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: radial-gradient(circle at 50% 30%, rgba(20, 24, 38, 0.98), rgba(4, 4, 7, 0.99) 75%);
-  backdrop-filter: blur(60px);
-  -webkit-backdrop-filter: blur(60px);
+  background: transparent;
   opacity: 1;
   visibility: visible;
   transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.85s ease, transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .demo-splash-overlay.hidden {
-  opacity: 0;
-  visibility: hidden;
+  opacity: 0 !important;
+  visibility: hidden !important;
   transform: scale(1.03);
-  pointer-events: none;
+  pointer-events: none !important;
 }
 
 .demo-splash-content {
   position: relative;
-  width: 92%;
-  max-width: 580px;
-  padding: 44px 38px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: var(--radius-xl);
-  box-shadow: 0 30px 100px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  width: 90%;
+  max-width: 460px;
+  padding: 38px 32px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 28px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
   text-align: center;
   display: flex;
   flex-direction: column;
@@ -2945,7 +2961,7 @@ body.atmosphere-mode #bg-overlay {
 @keyframes splashCardFloat {
   0% {
     opacity: 0;
-    transform: translateY(30px) scale(0.96);
+    transform: translateY(25px) scale(0.96);
   }
   100% {
     opacity: 1;
@@ -2954,15 +2970,7 @@ body.atmosphere-mode #bg-overlay {
 }
 
 .demo-splash-glow {
-  position: absolute;
-  top: -80px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 280px;
-  height: 180px;
-  background: radial-gradient(ellipse at center, rgba(56, 189, 248, 0.28), rgba(99, 102, 241, 0.15), transparent 70%);
-  filter: blur(40px);
-  pointer-events: none;
+  display: none !important;
 }
 
 .demo-splash-badge {
@@ -2971,12 +2979,12 @@ body.atmosphere-mode #bg-overlay {
   gap: 8px;
   padding: 6px 14px;
   background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 999px;
   font-family: var(--font-mono);
   font-size: 0.68rem;
   letter-spacing: 0.12em;
-  color: #38bdf8;
+  color: rgba(255, 255, 255, 0.85);
   text-transform: uppercase;
   font-weight: 600;
   margin-bottom: 20px;
@@ -2986,8 +2994,8 @@ body.atmosphere-mode #bg-overlay {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #38bdf8;
-  box-shadow: 0 0 10px #38bdf8;
+  background: #ffffff;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
   animation: demoPulse 1.8s infinite;
 }
 
@@ -2997,88 +3005,53 @@ body.atmosphere-mode #bg-overlay {
 }
 
 .demo-splash-icon-wrap {
-  width: 68px;
-  height: 68px;
-  border-radius: 20px;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.03));
-  border: 1px solid rgba(255, 255, 255, 0.22);
+  width: 60px;
+  height: 60px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
   display: flex;
   align-items: center;
   justify-content: center;
   color: #ffffff;
-  margin-bottom: 22px;
-  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  margin-bottom: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.25);
 }
 
 .demo-splash-icon {
-  width: 34px;
-  height: 34px;
-  filter: drop-shadow(0 2px 8px rgba(56, 189, 248, 0.4));
+  width: 28px;
+  height: 28px;
+  color: #ffffff;
 }
 
 .demo-splash-title {
   font-family: var(--font-display);
-  font-size: 1.9rem;
+  font-size: 2rem;
   font-weight: 800;
   letter-spacing: -0.02em;
   color: #ffffff;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
   line-height: 1.2;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
 }
 
 .demo-splash-highlight {
-  background: linear-gradient(135deg, #38bdf8, #818cf8);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: rgba(255, 255, 255, 0.7);
   font-weight: 700;
 }
 
 .demo-splash-subtitle {
   font-family: var(--font-sans);
-  font-size: 0.88rem;
-  color: var(--text-secondary);
+  font-size: 0.84rem;
+  color: rgba(255, 255, 255, 0.65);
   line-height: 1.5;
-  max-width: 440px;
-  margin-bottom: 26px;
+  max-width: 380px;
+  margin-bottom: 22px;
 }
 
 /* Boot Terminal Micro-Logs */
 .demo-boot-terminal {
-  width: 100%;
-  background: rgba(0, 0, 0, 0.45);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: var(--radius-sm);
-  padding: 14px 16px;
-  font-size: 0.72rem;
-  text-align: left;
-  line-height: 1.6;
-  margin-bottom: 24px;
-  min-height: 80px;
-}
-
-.boot-line {
-  color: var(--text-tertiary);
-  opacity: 0.35;
-  transition: all 0.3s ease;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.boot-line.active {
-  color: var(--text-primary);
-  opacity: 1;
-}
-
-.boot-line.completed {
-  color: #34d399;
-  opacity: 0.9;
-}
-
-.boot-tag {
-  color: #38bdf8;
-  font-weight: 700;
-  font-size: 0.65rem;
+  display: none !important;
 }
 
 /* Barra de Progresso do Boot */
@@ -3089,8 +3062,9 @@ body.atmosphere-mode #bg-overlay {
 
 .demo-progress-track {
   width: 100%;
-  height: 6px;
+  height: 4px;
   background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 999px;
   overflow: hidden;
   margin-bottom: 8px;
@@ -3099,17 +3073,17 @@ body.atmosphere-mode #bg-overlay {
 .demo-progress-fill {
   width: 0%;
   height: 100%;
-  background: linear-gradient(90deg, #38bdf8, #818cf8, #34d399);
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.7) 0%, #ffffff 100%);
   border-radius: 999px;
   transition: width 0.15s linear;
-  box-shadow: 0 0 12px rgba(56, 189, 248, 0.6);
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
 }
 
 .demo-progress-labels {
   display: flex;
   justify-content: space-between;
   font-size: 0.68rem;
-  color: var(--text-tertiary);
+  color: rgba(255, 255, 255, 0.55);
   letter-spacing: 0.05em;
 }
 
@@ -3119,24 +3093,24 @@ body.atmosphere-mode #bg-overlay {
   justify-content: center;
   gap: 10px;
   width: 100%;
-  padding: 14px 24px;
-  background: linear-gradient(135deg, rgba(56, 189, 248, 0.25), rgba(129, 140, 248, 0.18));
-  border: 1px solid rgba(56, 189, 248, 0.5);
-  border-radius: var(--radius-md);
+  padding: 13px 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 16px;
   color: #ffffff;
   font-size: 0.82rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   cursor: pointer;
   transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-  box-shadow: 0 8px 24px rgba(56, 189, 248, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.2);
 }
 
 .demo-enter-btn:hover {
-  background: linear-gradient(135deg, rgba(56, 189, 248, 0.4), rgba(129, 140, 248, 0.3));
-  border-color: rgba(56, 189, 248, 0.8);
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.45);
   transform: translateY(-2px);
-  box-shadow: 0 14px 35px rgba(56, 189, 248, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
 }
 
 .demo-enter-btn svg {
@@ -3154,15 +3128,30 @@ body.atmosphere-mode #bg-overlay {
    ========================================================= */
 #app-shell {
   opacity: 0;
-  transform: scale(0.985);
-  filter: blur(10px);
-  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1), filter 0.8s ease;
+  transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 #app-shell.app-revealed {
   opacity: 1;
-  transform: scale(1);
-  filter: blur(0px);
+  animation: appShellReveal 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes appShellReveal {
+  0% {
+    opacity: 0;
+    transform: scale(0.985);
+    filter: blur(8px);
+  }
+  99% {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0px);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
 }
 
 #app-shell.app-revealed #top-bar {
@@ -3319,7 +3308,10 @@ body.atmosphere-mode #bg-overlay {
   display: flex;
   flex-direction: column;
   gap: 16px;
-  padding: 10px 0;
+  padding: 6px 0;
+  width: 100%;
+  max-height: 62vh;
+  overflow-y: auto;
 }
 
 .demo-info-item {

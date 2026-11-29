@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <meta name="description" content="MCP OS — Linux Server Home & Control Hub">
+  <meta name="description" content="MCP OS Cloud Hub — Interactive Software Portfolio Demo">
   <meta name="theme-color" content="#040407">
-  <title>MCP OS // LINUX SERVER CORE</title>
+  <title>MCP OS // CLOUD HUB — PORTFOLIO DEMO</title>
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="css/style.css?v=20261016_v5">
+  <link rel="stylesheet" href="css/style.css?v=demo_20261111_v2">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><polygon points='12 2 2 7 12 12 22 7 12 2'></polygon><polyline points='2 17 12 22 22 17'></polyline><polyline points='2 12 12 17 22 12'></polyline></svg>">
 </head>
 <body>
@@ -19,10 +19,9 @@
   <!-- Demo Smooth Splash & Entrance Experience -->
   <div id="demo-splash-screen" class="demo-splash-overlay">
     <div class="demo-splash-content">
-      <div class="demo-splash-glow"></div>
       <div class="demo-splash-badge">
         <span class="demo-pulse-dot"></span>
-        <span>PORTFOLIO DEMO EXPERIENCE · ENTERPRISE SUITE</span>
+        <span>PORTFOLIO DEMO EXPERIENCE</span>
       </div>
       <div class="demo-splash-icon-wrap">
         <svg class="demo-splash-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
@@ -32,31 +31,20 @@
         </svg>
       </div>
       <h1 class="demo-splash-title">MCP OS <span class="demo-splash-highlight">// CLOUD HUB</span></h1>
-      <p class="demo-splash-subtitle">Virtual Cloud Infrastructure, Containers & Live Telemetry Engine</p>
-      
-      <div class="demo-boot-terminal mono" id="demo-boot-terminal">
-        <div class="boot-line active" id="boot-line-1"><span class="boot-tag">[BOOT]</span> Inicializando ambiente virtual de demonstração...</div>
-        <div class="boot-line" id="boot-line-2"><span class="boot-tag">[ENGINE]</span> Carregando 34 Shaders WebGL e aceleração gráfica...</div>
-        <div class="boot-line" id="boot-line-3"><span class="boot-tag">[CLUSTER]</span> Conectando contêineres Docker e nós de telemetria...</div>
-        <div class="boot-line" id="boot-line-4"><span class="boot-tag">[READY]</span> Sistema operacional simulado pronto para exploração.</div>
-      </div>
+      <p class="demo-splash-subtitle">Virtual Cloud Infrastructure & Telemetry Hub</p>
 
       <div class="demo-progress-container">
         <div class="demo-progress-track">
           <div class="demo-progress-fill" id="demo-progress-bar"></div>
         </div>
         <div class="demo-progress-labels mono">
-          <span id="demo-progress-status">INICIALIZANDO SUBSISTEMAS...</span>
+          <span id="demo-progress-status">INICIALIZANDO...</span>
           <span id="demo-progress-pct">0%</span>
         </div>
       </div>
 
-      <button id="btn-enter-demo" class="demo-enter-btn mono">
+      <button id="btn-enter-demo" type="button" class="demo-enter-btn mono">
         <span>EXPLORAR DEMO INTERATIVA</span>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <line x1="5" y1="12" x2="19" y2="12"></line>
-          <polyline points="12 5 19 12 12 19"></polyline>
-        </svg>
       </button>
     </div>
   </div>
@@ -249,7 +237,7 @@
           <div class="mobile-hud-summary-card glass-panel" id="mobile-hud-chip">
             <div class="m-chip-left">
               <span class="tele-dot green-pulse"></span>
-              <span class="mono" id="m-chip-docker">CLUSTER: 2 ATIVOS</span>
+              <span class="mono" id="m-chip-docker">CLUSTER: 6 ATIVOS</span>
               <span style="opacity:0.3;">·</span>
               <span class="mono" id="m-chip-ram">RAM: -- GB</span>
             </div>
@@ -316,7 +304,7 @@
                     <span class="url-text mono" id="deskcomm-url-display">https://seu-servico-web.internal:3000</span>
                   </div>
                   <div class="window-controls">
-                    <button class="win-btn win-demo-action" data-target="web" title="Simular Recarga">
+                    <button class="win-btn win-demo-refresh" data-target="web" title="Recalcular Telemetria Simulada">
                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M23 4v6h-6M1 20v-6h6"></path>
                         <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
@@ -451,7 +439,7 @@
                     <span class="url-text mono" id="clienthunter-url-display">https://seu-conteiner-docker.internal:8080</span>
                   </div>
                   <div class="window-controls">
-                    <button class="win-btn win-demo-action" data-target="docker" title="Simular Recarga">
+                    <button class="win-btn win-demo-refresh" data-target="docker" title="Recalcular Telemetria Simulada">
                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M23 4v6h-6M1 20v-6h6"></path>
                         <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
@@ -585,7 +573,7 @@
                     <span class="url-text mono" id="omniroute-url-display">https://seu-banco-dados.internal:5432</span>
                   </div>
                   <div class="window-controls">
-                    <button class="win-btn win-demo-action" data-target="database" title="Simular Recarga">
+                    <button class="win-btn win-demo-refresh" data-target="database" title="Recalcular Telemetria Simulada">
                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M23 4v6h-6M1 20v-6h6"></path>
                         <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
@@ -721,7 +709,7 @@
                     <span class="url-text mono" id="n8n-url-display">https://sua-automacao.internal:5678</span>
                   </div>
                   <div class="window-controls">
-                    <button class="win-btn win-demo-action" data-target="automation" title="Simular Recarga">
+                    <button class="win-btn win-demo-refresh" data-target="automation" title="Recalcular Telemetria Simulada">
                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M23 4v6h-6M1 20v-6h6"></path>
                         <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
@@ -854,7 +842,7 @@
                     <span class="url-text mono" id="vpsmanager-url-display">https://seu-sentinel.internal:5050</span>
                   </div>
                   <div class="window-controls">
-                    <button class="win-btn win-demo-action" data-target="security" title="Simular Recarga">
+                    <button class="win-btn win-demo-refresh" data-target="security" title="Recalcular Telemetria Simulada">
                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M23 4v6h-6M1 20v-6h6"></path>
                         <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
@@ -1156,7 +1144,7 @@
                   </div>
                   <div class="detail-item">
                     <span class="d-label">TOTAL</span>
-                    <span class="d-val">12.0 GB</span>
+                    <span class="d-val" id="mon-mem-total-val">16.0 GB</span>
                   </div>
                 </div>
               </div>
@@ -1194,7 +1182,7 @@
                   <div class="core-meter-row">
                     <div class="meter-info mono">
                       <span>USO DA PARTIÇÃO RAIZ:</span>
-                      <span id="mon-disk-used-total">-- / 193 GB</span>
+                      <span id="mon-disk-used-total">-- / 500 GB</span>
                     </div>
                     <div class="meter-track">
                       <div class="meter-fill" id="mon-disk-bar" style="width: 11%;"></div>
@@ -1230,7 +1218,7 @@
                       <polyline points="16 18 22 12 16 6"></polyline>
                       <polyline points="8 6 2 12 8 18"></polyline>
                     </svg>
-                    <span class="kpi-title">REDE PRIMÁRIA (enp0s6)</span>
+                    <span class="kpi-title">REDE PRIMÁRIA (eth0)</span>
                   </div>
                   <span class="kpi-main-val mono" id="mon-net-rates">-- KB/s</span>
                 </div>
@@ -1273,7 +1261,7 @@
                   </div>
                   <div class="detail-item">
                     <span class="d-label">INTERFACE</span>
-                    <span class="d-val">enp0s6</span>
+                    <span class="d-val">eth0</span>
                   </div>
                   <div class="detail-item">
                     <span class="d-label">ESTADO</span>
@@ -1297,13 +1285,13 @@
                   <span class="infra-uptime-chip mono" id="mon-vps-uptime-chip">UPTIME: 1d 18h</span>
                 </div>
                 <div class="infra-hardware-info">
-                  <h4 class="infra-cpu-name" id="mon-cpu-model-name">ARM Neoverse-N1 (Ampere Altra)</h4>
+                  <h4 class="infra-cpu-name" id="mon-cpu-model-name">AMD EPYC 7763 64-Core Processor (4 vCPUs)</h4>
                   <div class="infra-tags-row mono">
-                    <span class="infra-tag">2 vCPUs ARM64</span>
-                    <span class="infra-tag">12.0 GB RAM</span>
-                    <span class="infra-tag">193 GB NVMe ext4</span>
-                    <span class="infra-tag">Kernel 6.8 Oracle</span>
-                    <span class="infra-tag tag-secure">SSH Encapsulado</span>
+                    <span class="infra-tag">4 vCPUs x86_64</span>
+                    <span class="infra-tag">16.0 GB ECC RAM</span>
+                    <span class="infra-tag">500 GB NVMe ext4</span>
+                    <span class="infra-tag">Kernel 6.8 Cloud LTS</span>
+                    <span class="infra-tag tag-secure">Zero-Trust TLS 1.3</span>
                   </div>
                 </div>
               </div>
@@ -1359,9 +1347,9 @@
                 <div class="card-det-header">
                   <div class="sec-title-wrap">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="sec-icon"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect></svg>
-                    <h3>NÚCLEOS DE PROCESSAMENTO ARM64</h3>
+                    <h3>NÚCLEOS DE PROCESSAMENTO (vCPUS)</h3>
                   </div>
-                  <span class="mono sec-badge" id="mon-cpu-core-count">2 NÚCLEOS DISPONÍVEIS</span>
+                  <span class="mono sec-badge" id="mon-cpu-core-count">4 NÚCLEOS DISPONÍVEIS</span>
                 </div>
 
                 <div class="cpu-cores-cards-grid" id="mon-cpu-cores-container">
@@ -1438,7 +1426,7 @@
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="sec-icon"><rect x="2" y="8" width="20" height="8" rx="2"></rect></svg>
                     <h3>DECOMPOSIÇÃO DE MEMÓRIA RAM</h3>
                   </div>
-                  <span class="mono sec-badge">12.0 GB TOTAL</span>
+                  <span class="mono sec-badge">16.0 GB TOTAL</span>
                 </div>
 
                 <div class="mem-segmented-visual-panel">
@@ -1816,8 +1804,8 @@
   </div>
 
   <!-- Application Scripts (WebGL como Módulo ES6 para compatibilidade total) -->
-  <script type="module" src="js/webgl-backgrounds.js?v=20260908_v4"></script>
-  <script src="js/app.js?v=20260908_v4"></script>
+  <script type="module" src="js/webgl-backgrounds.js?v=demo_20261111_v2"></script>
+  <script src="js/app.js?v=demo_20261111_v2"></script>
 
   <!-- Docker Container Live Logs Modal (Apple Liquid Glass) -->
   <div id="docker-logs-modal" class="glass-modal-backdrop" style="display: none;">
