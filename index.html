@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <meta name="description" content="MCP OS Cloud Hub — Interactive Software Portfolio Demo">
+  <meta name="description" content="MCP HOME DEMO — Interactive Cloud Infrastructure & Telemetry Hub">
   <meta name="theme-color" content="#040407">
-  <title>MCP OS // CLOUD HUB — PORTFOLIO DEMO</title>
+  <title>MCP HOME DEMO // CLOUD HUB</title>
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="css/style.css?v=demo_20261111_v2">
+  <link rel="stylesheet" href="css/style.css?v=demo_20261208_hero1">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><polygon points='12 2 2 7 12 12 22 7 12 2'></polygon><polyline points='2 17 12 22 22 17'></polyline><polyline points='2 12 12 17 22 12'></polyline></svg>">
 </head>
 <body>
@@ -30,7 +30,7 @@
           <polyline points="2 12 12 17 22 12"></polyline>
         </svg>
       </div>
-      <h1 class="demo-splash-title">MCP OS <span class="demo-splash-highlight">// CLOUD HUB</span></h1>
+      <h1 class="demo-splash-title">MCP HOME <span class="demo-splash-highlight">DEMO</span></h1>
       <p class="demo-splash-subtitle">Virtual Cloud Infrastructure & Telemetry Hub</p>
 
       <div class="demo-progress-container">
@@ -67,7 +67,8 @@
           <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
             <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
           </svg>
-          <span class="brand-title">MCP OS</span>
+          <span class="brand-title">MCP HOME</span>
+          <span class="demo-mode-pill"><span class="demo-pulse-dot"></span><span>DEMO</span></span>
           <span class="brand-badge"><span class="badge-prefix">LINUX // </span>CLOUD CORE</span>
         </div>
       </div>
@@ -99,11 +100,21 @@
         <!-- Quick Host Telemetry Pill -->
         <div class="quick-telemetry-pill">
           <span class="tele-dot green-pulse"></span>
-          <div class="demo-mode-pill"><span class="demo-pulse-dot"></span><span>DEMO</span></div>
           <span class="mono tele-ip">198.51.100.42</span>
           <span class="tele-sep" style="opacity: 0.3;">·</span>
           <span class="mono" id="top-ram-quick">-- GB</span>
         </div>
+
+        <!-- Glances HUD Drawer Toggle -->
+        <button id="btn-toggle-hud" class="glass-button-sm" title="Abrir/Fechar Glances & Docker HUD">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="2" y="3" width="20" height="7" rx="2"></rect>
+            <rect x="2" y="14" width="20" height="7" rx="2"></rect>
+            <circle cx="6" cy="6.5" r="1"></circle>
+            <circle cx="6" cy="17.5" r="1"></circle>
+          </svg>
+          <span>GLANCES HUD</span>
+        </button>
 
         <!-- Background / Atmosphere Selector -->
         <!-- Replay Intro Button -->
@@ -160,10 +171,13 @@
               </svg>
               <span class="hud-title">GLANCES HUD</span>
             </div>
-            <span class="hud-live-tag">
-              <span class="tele-dot green-pulse"></span>
-              LIVE
-            </span>
+            <div style="display:flex;align-items:center;gap:8px;">
+              <span class="hud-live-tag">
+                <span class="tele-dot green-pulse"></span>
+                LIVE
+              </span>
+              <button id="hud-close-btn" class="hud-close-btn" type="button" title="Fechar HUD">✕</button>
+            </div>
           </div>
 
           <!-- Docker Cluster Summary -->
@@ -230,9 +244,9 @@
           </div>
         </aside>
 
-        <!-- CENTER HERO STAGE (The 3 Enriched Hero Sessions) -->
-        <section id="heroes-container">
-          
+        <!-- CENTER CINEMATIC HERO STAGE (MCP HOME Aesthetic + Interactive Demo Focus Deck) -->
+        <section id="heroes-container" class="cinematic-hero-stage">
+
           <!-- Mobile Server Quick Status Chip (Exclusivo telas <= 768px) -->
           <div class="mobile-hud-summary-card glass-panel" id="mobile-hud-chip">
             <div class="m-chip-left">
@@ -245,690 +259,189 @@
           </div>
 
           <div class="hero-stage-intro">
-            <span class="stage-overline">CORE ARCHITECTURE & SYSTEMS</span>
-            <h1 class="stage-headline">SERVIÇOS EM PRODUÇÃO & WORKFLOWS</h1>
-            <p class="stage-subtitle">Aplicações Web Full-Stack, Microsserviços Conteinerizados, Clusters de Bancos de Dados, Pipelines de Automação e Módulos de Segurança operando em ambiente de demonstração de alta performance.</p>
+            <span class="stage-overline">MCP HOME DEMO // CORE PLATFORMS</span>
+            <h1 class="stage-headline">Sistemas em Produção</h1>
+            <p class="stage-subtitle">Selecione qualquer módulo para abrir o painel interativo da demonstração em tela cinemática</p>
           </div>
 
-          <!-- The Core Hero Cards Grid (4 Core Systems) -->
-          <div class="heroes-grid">
+          <!-- Symmetrical Minimalist 3x2 Hero Grid -->
+          <div class="heroes-grid" id="heroes-grid">
 
-            <!-- ============================================================= -->
-            <!-- HERO 1: DESKCOMM CRM & WAHA ENGINE                            -->
-            <!-- ============================================================= -->
-            <article class="hero-card" id="hero-deskcomm" data-hero="deskcomm">
-              <!-- Card Header -->
-              <div class="hero-card-header">
-                <div class="hero-title-group">
-                  <div class="hero-icon-container clickable-hero-icon" data-hero="deskcomm" role="button" tabindex="0" title="Ver detalhes do Serviço Web">
-                    <svg class="hero-vector-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-                      <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
-                      <line x1="8" y1="21" x2="16" y2="21"></line>
-                      <line x1="12" y1="17" x2="12" y2="21"></line>
-                    </svg>
-                    <span class="external-launcher-badge" title="Explorar">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                        <polyline points="15 3 21 3 21 9"></polyline>
-                        <line x1="10" y1="14" x2="21" y2="3"></line>
-                      </svg>
-                    </span>
-                  </div>
-                  <div>
-                    <h2 class="hero-title clickable-hero-title" data-hero="deskcomm" title="Clique para detalhes">Seu Serviço Web Aqui</h2>
-                    <span class="hero-sub">Full-Stack Web App · Front-End & Micro-Frontends</span>
-                  </div>
-                </div>
-
-                <div class="hero-header-actions">
-                  <div class="hero-status-pill">
-                    <span class="tele-dot green-pulse"></span>
-                    <span class="status-txt" id="deskcomm-status-badge">ONLINE · 14ms</span>
-                  </div>
-                </div>
+            <!-- 1. SEU SERVIÇO WEB AQUI -->
+            <button type="button" class="hero-card" id="hero-deskcomm" data-hero="web">
+              <div class="hero-glow" style="background: radial-gradient(circle, rgba(16,185,129,0.75) 0%, transparent 70%);"></div>
+              <div class="hero-status-pill">
+                <span class="status-dot green-pulse"></span>
+                <span class="mono" id="deskcomm-status-badge">ONLINE · 14ms</span>
               </div>
-
-              <!-- Mini-Browser Glass Viewport (Simulação Interativa de Alta Fidelidade) -->
-              <div class="hero-preview-window">
-                <div class="window-bar">
-                  <div class="window-dots">
-                    <span class="dot"></span>
-                    <span class="dot"></span>
-                    <span class="dot"></span>
-                  </div>
-                  <div class="window-url-bar">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="lock-icon">
-                      <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-                      <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-                    </svg>
-                    <span class="url-text mono" id="deskcomm-url-display">https://seu-servico-web.internal:3000</span>
-                  </div>
-                  <div class="window-controls">
-                    <button class="win-btn win-demo-refresh" data-target="web" title="Recalcular Telemetria Simulada">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M23 4v6h-6M1 20v-6h6"></path>
-                        <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
-                      </svg>
-                    </button>
-                    <button class="win-btn win-demo-info" data-target="web" title="Especificações da Arquitetura">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <circle cx="12" cy="12" r="10"></circle>
-                        <line x1="12" y1="16" x2="12" y2="12"></line>
-                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
-                      </svg>
-                    </button>
-                  </div>
-                </div>
-
-                <div class="window-viewport-wrap">
-                  <div class="simulated-viewport">
-                    <div class="sim-vp-top">
-                      <div class="sim-vp-title">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" style="width:14px;height:14px;"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
-                        <span>Painel Web Operacional</span>
-                      </div>
-                      <span class="sim-vp-tag mono">PRODUÇÃO 100%</span>
-                    </div>
-                    <div class="sim-vp-grid">
-                      <div class="sim-stat-box">
-                        <span class="sim-stat-label mono">TRÁFEGO / SEG</span>
-                        <span class="sim-stat-val mono" id="sim-web-qps">2,480 req/s</span>
-                      </div>
-                      <div class="sim-stat-box">
-                        <span class="sim-stat-label mono">LATÊNCIA P95</span>
-                        <span class="sim-stat-val mono" id="sim-web-lat">12.4 ms</span>
-                      </div>
-                      <div class="sim-stat-box">
-                        <span class="sim-stat-label mono">UPTIME</span>
-                        <span class="sim-stat-val mono" style="color:#34d399;">99.99%</span>
-                      </div>
-                    </div>
-                    <div class="sim-vp-wave">
-                      <svg viewBox="0 0 300 40" preserveAspectRatio="none" style="width:100%;height:100%;">
-                        <path d="M0,25 Q40,5 80,20 T160,18 T240,8 T300,16 L300,40 L0,40 Z" fill="rgba(56, 189, 248, 0.15)"></path>
-                        <path d="M0,25 Q40,5 80,20 T160,18 T240,8 T300,16" fill="none" stroke="#38bdf8" stroke-width="2"></path>
-                      </svg>
-                    </div>
-                    <div class="sim-vp-bottom mono">
-                      <span>HTTP/2 · SSL TLS 1.3 ATIVO</span>
-                      <span>RESPOSTA: 200 OK</span>
-                    </div>
-                  </div>
-                </div>
+              <div class="hero-figure">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
               </div>
-
-              <!-- Tech Specs -->
-              <div class="hero-tech-specs">
-                <div class="spec-pills-row">
-                  <span class="spec-pill mono">Next.js 15</span>
-                  <span class="spec-pill mono">TypeScript</span>
-                  <span class="spec-pill mono">Tailwind CSS</span>
-                  <span class="spec-pill mono">Port 3000 // Edge</span>
-                </div>
-                <p class="hero-description">
-                  Instância de produção dedicada à sua plataforma web ou SaaS full-stack. Arquitetura serverless/edge com renderização híbrida, gerenciamento de estado resiliente e telemetria de performance em tempo real.
-                </p>
+              <div class="hero-meta">
+                <h2 class="hero-title">Seu Serviço Web Aqui</h2>
+                <span class="hero-sub">Full-Stack Web App · Next.js & Edge</span>
               </div>
+              <span class="hero-launch-hint mono">:3000 · Abrir painel ↗</span>
+            </button>
 
-              <!-- Footer Actions -->
-              <div class="hero-footer">
-                <div class="hero-actions-row">
-                  <button class="hero-btn-primary win-demo-action" data-target="web">
-                    <span>EXPLORAR SERVIÇO</span>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-arrow">
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline>
-                    </svg>
-                  </button>
-                  <button class="hero-btn-secondary win-demo-info" data-target="web" title="Ver Arquitetura Técnica">
-                    <span>ESPECIFICAÇÕES</span>
-                  </button>
-                </div>
+            <!-- 2. SEU CONTAINER DOCKER AQUI -->
+            <button type="button" class="hero-card" id="hero-clienthunter" data-hero="docker">
+              <div class="hero-glow" style="background: radial-gradient(circle, rgba(245,158,11,0.75) 0%, transparent 70%);"></div>
+              <div class="hero-status-pill">
+                <span class="status-dot green-pulse"></span>
+                <span class="mono" id="clienthunter-status-badge">ONLINE · 18ms</span>
               </div>
-            </article>
-
-            <!-- ============================================================= -->
-            <!-- ============================================================= -->
-            <!-- HERO 2: CLIENT HUNTER (SUÍTE UNIFICADA PROSPECÇÃO & OUTREACH) -->
-            <!-- ============================================================= -->
-            <article class="hero-card" id="hero-clienthunter" data-hero="clienthunter">
-              <!-- Card Header -->
-              <div class="hero-card-header">
-                <div class="hero-title-group">
-                  <div class="hero-icon-container clickable-hero-icon" data-hero="clienthunter" role="button" tabindex="0" title="Ver detalhes do Contêiner Docker">
-                    <svg class="hero-vector-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-                      <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
-                      <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
-                      <line x1="12" y1="22.08" x2="12" y2="12"></line>
-                    </svg>
-                    <span class="external-launcher-badge" title="Explorar">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                        <polyline points="15 3 21 3 21 9"></polyline>
-                        <line x1="10" y1="14" x2="21" y2="3"></line>
-                      </svg>
-                    </span>
-                  </div>
-                  <div>
-                    <h2 class="hero-title clickable-hero-title" data-hero="clienthunter" title="Clique para detalhes">Seu Contêiner Docker Aqui</h2>
-                    <span class="hero-sub">Microserviço Backend & Filas Assíncronas de Alta Vazão</span>
-                  </div>
-                </div>
-
-                <div class="hero-header-actions">
-                  <div class="hero-status-pill">
-                    <span class="tele-dot green-pulse"></span>
-                    <span class="status-txt" id="clienthunter-status-badge">ONLINE · 9ms</span>
-                  </div>
-                </div>
+              <div class="hero-figure">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                  <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                  <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                </svg>
               </div>
-
-              <!-- Mini-Browser Glass Viewport (Simulação Interativa de Alta Fidelidade) -->
-              <div class="hero-preview-window">
-                <div class="window-bar">
-                  <div class="window-dots">
-                    <span class="dot"></span>
-                    <span class="dot"></span>
-                    <span class="dot"></span>
-                  </div>
-                  <div class="window-url-bar">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="lock-icon">
-                      <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-                      <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-                    </svg>
-                    <span class="url-text mono" id="clienthunter-url-display">https://seu-conteiner-docker.internal:8080</span>
-                  </div>
-                  <div class="window-controls">
-                    <button class="win-btn win-demo-refresh" data-target="docker" title="Recalcular Telemetria Simulada">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M23 4v6h-6M1 20v-6h6"></path>
-                        <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
-                      </svg>
-                    </button>
-                    <button class="win-btn win-demo-info" data-target="docker" title="Especificações da Arquitetura">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <circle cx="12" cy="12" r="10"></circle>
-                        <line x1="12" y1="16" x2="12" y2="12"></line>
-                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
-                      </svg>
-                    </button>
-                  </div>
-                </div>
-
-                <div class="window-viewport-wrap">
-                  <div class="simulated-viewport">
-                    <div class="sim-vp-top">
-                      <div class="sim-vp-title">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="#818cf8" stroke-width="2" style="width:14px;height:14px;"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
-                        <span>Worker Cluster & Microserviço</span>
-                      </div>
-                      <span class="sim-vp-tag mono" style="background:rgba(99,102,241,0.15);color:#a5b4fc;border-color:rgba(99,102,241,0.3);">CGROUPS ISOLADOS</span>
-                    </div>
-                    <div class="sim-vp-grid">
-                      <div class="sim-stat-box">
-                        <span class="sim-stat-label mono">WORKERS ATIVOS</span>
-                        <span class="sim-stat-val mono" id="sim-docker-workers">8 / 8 THREADS</span>
-                      </div>
-                      <div class="sim-stat-box">
-                        <span class="sim-stat-label mono">FILA REDIS</span>
-                        <span class="sim-stat-val mono" id="sim-docker-queue">0 PENDENTES</span>
-                      </div>
-                      <div class="sim-stat-box">
-                        <span class="sim-stat-label mono">USO DE MEMÓRIA</span>
-                        <span class="sim-stat-val mono" style="color:#a5b4fc;">145 MB</span>
-                      </div>
-                    </div>
-                    <div class="sim-vp-wave">
-                      <svg viewBox="0 0 300 40" preserveAspectRatio="none" style="width:100%;height:100%;">
-                        <path d="M0,18 Q50,30 100,12 T200,24 T300,10 L300,40 L0,40 Z" fill="rgba(129, 140, 248, 0.15)"></path>
-                        <path d="M0,18 Q50,30 100,12 T200,24 T300,10" fill="none" stroke="#818cf8" stroke-width="2"></path>
-                      </svg>
-                    </div>
-                    <div class="sim-vp-bottom mono">
-                      <span>DOCKER ALPINE · RESTART: ALWAYS</span>
-                      <span>STATUS: HEALTHY</span>
-                    </div>
-                  </div>
-                </div>
+              <div class="hero-meta">
+                <h2 class="hero-title">Seu Container Docker Aqui</h2>
+                <span class="hero-sub">Microsserviços & Workers · FastAPI/Go</span>
               </div>
+              <span class="hero-launch-hint mono">:8080 · Abrir painel ↗</span>
+            </button>
 
-              <!-- Tech Specs -->
-              <div class="hero-tech-specs">
-                <div class="spec-pills-row">
-                  <span class="spec-pill mono">Docker Alpine</span>
-                  <span class="spec-pill mono">FastAPI / Go</span>
-                  <span class="spec-pill mono">Redis Workers</span>
-                  <span class="spec-pill mono">Port 8080 // IPC</span>
-                </div>
-                <p class="hero-description">
-                  Contêiner isolado no cluster com alocação eficiente de recursos (cgroups Linux), balanceamento de carga, processamento assíncrono de eventos e filas de execução com tolerância a falhas.
-                </p>
+            <!-- 3. SEU BANCO DE DADOS AQUI -->
+            <button type="button" class="hero-card" id="hero-omniroute" data-hero="database">
+              <div class="hero-glow" style="background: radial-gradient(circle, rgba(6,182,212,0.78) 0%, transparent 70%);"></div>
+              <div class="hero-status-pill">
+                <span class="status-dot green-pulse"></span>
+                <span class="mono" id="omniroute-status-badge">ONLINE · 6ms</span>
               </div>
-
-              <!-- Footer Actions -->
-              <div class="hero-footer">
-                <div class="hero-actions-row">
-                  <button class="hero-btn-primary win-demo-action" data-target="docker">
-                    <span>VER CONTÊINER</span>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-arrow">
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline>
-                    </svg>
-                  </button>
-                  <button class="hero-btn-secondary win-demo-logs" data-container="seu-conteiner-docker" title="Inspecionar Logs do Contêiner">
-                    <span>LOGS AO VIVO</span>
-                  </button>
-                </div>
+              <div class="hero-figure">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
               </div>
-            </article>
-
-            <!-- ============================================================= -->
-            <!-- HERO 3: OMNIROUTE AI GATEWAY SUPREME                          -->
-            <!-- ============================================================= -->
-            <article class="hero-card" id="hero-omniroute" data-hero="omniroute">
-              <!-- Card Header -->
-              <div class="hero-card-header">
-                <div class="hero-title-group">
-                  <div class="hero-icon-container clickable-hero-icon" data-hero="omniroute" role="button" tabindex="0" title="Ver detalhes do Banco de Dados">
-                    <svg class="hero-vector-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-                      <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
-                      <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
-                      <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
-                    </svg>
-                    <span class="external-launcher-badge" title="Explorar">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                        <polyline points="15 3 21 3 21 9"></polyline>
-                        <line x1="10" y1="14" x2="21" y2="3"></line>
-                      </svg>
-                    </span>
-                  </div>
-                  <div>
-                    <h2 class="hero-title clickable-hero-title" data-hero="omniroute" title="Clique para detalhes">Seu Banco de Dados Aqui</h2>
-                    <span class="hero-sub">Cluster Relacional & Cache In-Memory de Ultra-Baixa Latência</span>
-                  </div>
-                </div>
-
-                <div class="hero-header-actions">
-                  <div class="hero-status-pill">
-                    <span class="tele-dot green-pulse"></span>
-                    <span class="status-txt" id="omniroute-status-badge">ONLINE · 2ms</span>
-                  </div>
-                </div>
+              <div class="hero-meta">
+                <h2 class="hero-title">Seu Banco de Dados Aqui</h2>
+                <span class="hero-sub">PostgreSQL 16 & Redis 7 · ACID</span>
               </div>
+              <span class="hero-launch-hint mono">:5432 · Abrir painel ↗</span>
+            </button>
 
-              <!-- Mini-Browser Glass Viewport (Simulação Interativa de Alta Fidelidade) -->
-              <div class="hero-preview-window">
-                <div class="window-bar">
-                  <div class="window-dots">
-                    <span class="dot"></span>
-                    <span class="dot"></span>
-                    <span class="dot"></span>
-                  </div>
-                  <div class="window-url-bar">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="lock-icon">
-                      <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-                      <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-                    </svg>
-                    <span class="url-text mono" id="omniroute-url-display">https://seu-banco-dados.internal:5432</span>
-                  </div>
-                  <div class="window-controls">
-                    <button class="win-btn win-demo-refresh" data-target="database" title="Recalcular Telemetria Simulada">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M23 4v6h-6M1 20v-6h6"></path>
-                        <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
-                      </svg>
-                    </button>
-                    <button class="win-btn win-demo-info" data-target="database" title="Especificações da Arquitetura">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <circle cx="12" cy="12" r="10"></circle>
-                        <line x1="12" y1="16" x2="12" y2="12"></line>
-                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
-                      </svg>
-                    </button>
-                  </div>
-                </div>
-
-                <div class="window-viewport-wrap">
-                  <div class="simulated-viewport">
-                    <div class="sim-vp-top">
-                      <div class="sim-vp-title">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2" style="width:14px;height:14px;"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
-                        <span>Cluster PostgreSQL 16 & Redis</span>
-                      </div>
-                      <span class="sim-vp-tag mono" style="background:rgba(16,185,129,0.15);color:#34d399;border-color:rgba(16,185,129,0.3);">ACID TRANSACTIONS</span>
-                    </div>
-                    <div class="sim-vp-grid">
-                      <div class="sim-stat-box">
-                        <span class="sim-stat-label mono">QUERIES / SEG</span>
-                        <span class="sim-stat-val mono" id="sim-db-qps">5,120 QPS</span>
-                      </div>
-                      <div class="sim-stat-box">
-                        <span class="sim-stat-label mono">CACHE HIT RATIO</span>
-                        <span class="sim-stat-val mono" style="color:#34d399;">99.8%</span>
-                      </div>
-                      <div class="sim-stat-box">
-                        <span class="sim-stat-label mono">POOL CONEXÕES</span>
-                        <span class="sim-stat-val mono">48 / 100</span>
-                      </div>
-                    </div>
-                    <div class="sim-vp-wave">
-                      <svg viewBox="0 0 300 40" preserveAspectRatio="none" style="width:100%;height:100%;">
-                        <path d="M0,28 Q60,10 120,24 T240,14 T300,20 L300,40 L0,40 Z" fill="rgba(52, 211, 153, 0.15)"></path>
-                        <path d="M0,28 Q60,10 120,24 T240,14 T300,20" fill="none" stroke="#34d399" stroke-width="2"></path>
-                      </svg>
-                    </div>
-                    <div class="sim-vp-bottom mono">
-                      <span>WAL REPLICATION · POINT-IN-TIME RECOVERY</span>
-                      <span>LATÊNCIA: 0.8ms</span>
-                    </div>
-                  </div>
-                </div>
+            <!-- 4. SUA AUTOMAÇÃO DE WORKFLOWS AQUI -->
+            <button type="button" class="hero-card" id="hero-n8n" data-hero="automation">
+              <div class="hero-glow" style="background: radial-gradient(circle, rgba(168,85,247,0.8) 0%, transparent 70%);"></div>
+              <div class="hero-status-pill">
+                <span class="status-dot green-pulse"></span>
+                <span class="mono" id="n8n-status-badge">ONLINE · 22ms</span>
               </div>
-
-              <!-- Tech Specs -->
-              <div class="hero-tech-specs">
-                <div class="spec-pills-row">
-                  <span class="spec-pill mono">PostgreSQL 16</span>
-                  <span class="spec-pill mono">Redis 7</span>
-                  <span class="spec-pill mono">WAL Replicas</span>
-                  <span class="spec-pill mono">Port 5432 // 6379</span>
-                </div>
-                <p class="hero-description">
-                  Camada de persistência relacional com conformidade estrita a ACID, pool de conexões otimizado, cache distribuído em memória e snapshots contínuos de integridade e redundância.
-                </p>
+              <div class="hero-figure">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="5" cy="12" r="2.5"></circle>
+                  <circle cx="19" cy="6" r="2.5"></circle>
+                  <circle cx="19" cy="18" r="2.5"></circle>
+                  <path d="M7.5 12h4l3-6h2M11.5 12l3 6h2"></path>
+                </svg>
               </div>
-
-              <!-- Footer Actions -->
-              <div class="hero-footer">
-                <div class="hero-actions-row">
-                  <button class="hero-btn-primary win-demo-action" data-target="database">
-                    <span>MÉTRICAS DO BANCO</span>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-arrow">
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline>
-                    </svg>
-                  </button>
-                  <button class="hero-btn-secondary win-demo-info" data-target="database" title="Arquitetura de Dados">
-                    <span>CACHE STATUS</span>
-                  </button>
-                </div>
+              <div class="hero-meta">
+                <h2 class="hero-title">Sua Automação de Workflows Aqui</h2>
+                <span class="hero-sub">Pipelines & Agentes IA · Webhooks</span>
               </div>
-            </article>
+              <span class="hero-launch-hint mono">:5678 · Abrir painel ↗</span>
+            </button>
 
-            <!-- ============================================================= -->
-            <!-- HERO 4: N8N WORKFLOW AUTOMATION & AI ORCHESTRATION            -->
-            <!-- ============================================================= -->
-            <article class="hero-card" id="hero-n8n" data-hero="n8n">
-              <!-- Card Header -->
-              <div class="hero-card-header">
-                <div class="hero-title-group">
-                  <div class="hero-icon-container clickable-hero-icon" data-hero="n8n" role="button" tabindex="0" title="Ver detalhes da Automação">
-                    <svg class="hero-vector-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-                      <circle cx="6" cy="18" r="3"></circle>
-                      <circle cx="6" cy="6" r="3"></circle>
-                      <circle cx="18" cy="12" r="3"></circle>
-                      <line x1="8.59" y1="7.41" x2="15.42" y2="10.59"></line>
-                      <line x1="8.59" y1="16.59" x2="15.42" y2="13.41"></line>
-                    </svg>
-                    <span class="external-launcher-badge" title="Explorar">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                        <polyline points="15 3 21 3 21 9"></polyline>
-                        <line x1="10" y1="14" x2="21" y2="3"></line>
-                      </svg>
-                    </span>
-                  </div>
-                  <div>
-                    <h2 class="hero-title clickable-hero-title" data-hero="n8n" title="Clique para detalhes">Sua Automação de Workflows Aqui</h2>
-                    <span class="hero-sub">Orquestração de Agentes IA, Pipelines & Webhooks</span>
-                  </div>
-                </div>
-
-                <div class="hero-header-actions">
-                  <div class="hero-status-pill">
-                    <span class="tele-dot green-pulse"></span>
-                    <span class="status-txt" id="n8n-status-badge">ONLINE · 18ms</span>
-                  </div>
-                </div>
+            <!-- 5. SEU MÓDULO DE SEGURANÇA AQUI -->
+            <button type="button" class="hero-card" id="hero-vpsmanager" data-hero="security">
+              <div class="hero-glow" style="background: radial-gradient(circle, rgba(59,130,246,0.8) 0%, transparent 70%);"></div>
+              <div class="hero-status-pill">
+                <span class="status-dot green-pulse"></span>
+                <span class="mono" id="vpsmanager-status-badge">ONLINE · 9ms</span>
               </div>
-
-              <!-- Mini-Browser Glass Viewport (Simulação Interativa de Alta Fidelidade) -->
-              <div class="hero-preview-window">
-                <div class="window-bar">
-                  <div class="window-dots">
-                    <span class="dot"></span>
-                    <span class="dot"></span>
-                    <span class="dot"></span>
-                  </div>
-                  <div class="window-url-bar">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="lock-icon">
-                      <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-                      <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-                    </svg>
-                    <span class="url-text mono" id="n8n-url-display">https://sua-automacao.internal:5678</span>
-                  </div>
-                  <div class="window-controls">
-                    <button class="win-btn win-demo-refresh" data-target="automation" title="Recalcular Telemetria Simulada">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M23 4v6h-6M1 20v-6h6"></path>
-                        <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
-                      </svg>
-                    </button>
-                    <button class="win-btn win-demo-info" data-target="automation" title="Especificações da Arquitetura">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <circle cx="12" cy="12" r="10"></circle>
-                        <line x1="12" y1="16" x2="12" y2="12"></line>
-                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
-                      </svg>
-                    </button>
-                  </div>
-                </div>
-
-                <div class="window-viewport-wrap">
-                  <div class="simulated-viewport">
-                    <div class="sim-vp-top">
-                      <div class="sim-vp-title">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" style="width:14px;height:14px;"><circle cx="6" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><circle cx="18" cy="12" r="3"></circle><line x1="8.59" y1="7.41" x2="15.42" y2="10.59"></line></svg>
-                        <span>Pipeline de Eventos & Agentes IA</span>
-                      </div>
-                      <span class="sim-vp-tag mono" style="background:rgba(245,158,11,0.15);color:#fbbf24;border-color:rgba(245,158,11,0.3);">EVENT DRIVEN</span>
-                    </div>
-                    <div class="sim-vp-grid">
-                      <div class="sim-stat-box">
-                        <span class="sim-stat-label mono">WORKFLOWS ATIVOS</span>
-                        <span class="sim-stat-val mono" id="sim-auto-count">18 PIPELINES</span>
-                      </div>
-                      <div class="sim-stat-box">
-                        <span class="sim-stat-label mono">EXECUÇÕES HOJE</span>
-                        <span class="sim-stat-val mono" id="sim-auto-exec">14,892</span>
-                      </div>
-                      <div class="sim-stat-box">
-                        <span class="sim-stat-label mono">TAXA DE SUCESSO</span>
-                        <span class="sim-stat-val mono" style="color:#34d399;">99.94%</span>
-                      </div>
-                    </div>
-                    <div class="sim-vp-wave">
-                      <svg viewBox="0 0 300 40" preserveAspectRatio="none" style="width:100%;height:100%;">
-                        <path d="M0,20 Q40,32 90,14 T180,26 T270,12 L300,18 L300,40 L0,40 Z" fill="rgba(245, 158, 11, 0.15)"></path>
-                        <path d="M0,20 Q40,32 90,14 T180,26 T270,12 L300,18" fill="none" stroke="#f59e0b" stroke-width="2"></path>
-                      </svg>
-                    </div>
-                    <div class="sim-vp-bottom mono">
-                      <span>NÓS CONECTADOS: 42 ATIVOS</span>
-                      <span>TRIGGERS: WEBHOOKS & CRON</span>
-                    </div>
-                  </div>
-                </div>
+              <div class="hero-figure">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="M9 12l2 2 4-4"></path>
+                </svg>
               </div>
-
-              <!-- Tech Specs -->
-              <div class="hero-tech-specs">
-                <div class="spec-pills-row">
-                  <span class="spec-pill mono">Workflow Engine</span>
-                  <span class="spec-pill mono">AI Multi-Agent</span>
-                  <span class="spec-pill mono">Webhook Gateway</span>
-                  <span class="spec-pill mono">Port 5678 // Queues</span>
-                </div>
-                <p class="hero-description">
-                  Central de inteligência automatizada para conexão de pipelines, automação de tarefas corporativas, integração de APIs e disparos de agentes inteligentes em tempo real.
-                </p>
+              <div class="hero-meta">
+                <h2 class="hero-title">Seu Módulo de Segurança Aqui</h2>
+                <span class="hero-sub">Sentinel Guardian & WAF · eBPF</span>
               </div>
+              <span class="hero-launch-hint mono">:5050 · Abrir painel ↗</span>
+            </button>
 
-              <!-- Footer Actions -->
-              <div class="hero-footer">
-                <div class="hero-actions-row">
-                  <button class="hero-btn-primary win-demo-action" data-target="automation">
-                    <span>ABRIR WORKFLOWS</span>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-arrow">
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline>
-                    </svg>
-                  </button>
-                  <button class="hero-btn-secondary win-demo-info" data-target="automation" title="Detalhes dos Agentes">
-                    <span>NÓS CONECTADOS</span>
-                  </button>
-                </div>
+            <!-- 6. SEU GATEWAY AI & MCP AQUI -->
+            <button type="button" class="hero-card" id="hero-docuseal" data-hero="aigateway">
+              <div class="hero-glow" style="background: radial-gradient(circle, rgba(244,63,94,0.75) 0%, transparent 70%);"></div>
+              <div class="hero-status-pill">
+                <span class="status-dot green-pulse"></span>
+                <span class="mono" id="aigateway-status-badge">ONLINE · 11ms</span>
               </div>
-            </article>
-
-            <!-- ============================================================= -->
-            <!-- HERO 5: VPS MANAGER — SECURITY SQUADRON & SENTINEL             -->
-            <!-- ============================================================= -->
-            <article class="hero-card" id="hero-vpsmanager" data-hero="vpsmanager">
-              <!-- Card Header -->
-              <div class="hero-card-header">
-                <div class="hero-title-group">
-                  <div class="hero-icon-container clickable-hero-icon" data-hero="vpsmanager" role="button" tabindex="0" title="Ver detalhes da Segurança">
-                    <svg class="hero-vector-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                      <polyline points="9 12 11 14 15 10"></polyline>
-                    </svg>
-                    <span class="external-launcher-badge" title="Explorar">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                        <polyline points="15 3 21 3 21 9"></polyline>
-                        <line x1="10" y1="14" x2="21" y2="3"></line>
-                      </svg>
-                    </span>
-                  </div>
-                  <div>
-                    <h2 class="hero-title clickable-hero-title" data-hero="vpsmanager" title="Clique para detalhes">Seu Módulo de Segurança Aqui</h2>
-                    <span class="hero-sub">Sentinel Shield · Firewall Ativo & Monitoramento Zero-Trust</span>
-                  </div>
-                </div>
-
-                <div class="hero-header-actions">
-                  <div class="hero-status-pill">
-                    <span class="tele-dot green-pulse"></span>
-                    <span class="status-txt" id="vpsmanager-status-badge">ONLINE · 4ms</span>
-                  </div>
-                </div>
+              <div class="hero-figure">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
               </div>
-
-              <!-- Mini-Browser Glass Viewport (Simulação Interativa de Alta Fidelidade) -->
-              <div class="hero-preview-window">
-                <div class="window-bar">
-                  <div class="window-dots">
-                    <span class="dot"></span>
-                    <span class="dot"></span>
-                    <span class="dot"></span>
-                  </div>
-                  <div class="window-url-bar">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="lock-icon">
-                      <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-                      <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-                    </svg>
-                    <span class="url-text mono" id="vpsmanager-url-display">https://seu-sentinel.internal:5050</span>
-                  </div>
-                  <div class="window-controls">
-                    <button class="win-btn win-demo-refresh" data-target="security" title="Recalcular Telemetria Simulada">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M23 4v6h-6M1 20v-6h6"></path>
-                        <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
-                      </svg>
-                    </button>
-                    <button class="win-btn win-demo-info" data-target="security" title="Especificações da Arquitetura">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <circle cx="12" cy="12" r="10"></circle>
-                        <line x1="12" y1="16" x2="12" y2="12"></line>
-                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
-                      </svg>
-                    </button>
-                  </div>
-                </div>
-
-                <div class="window-viewport-wrap">
-                  <div class="simulated-viewport">
-                    <div class="sim-vp-top">
-                      <div class="sim-vp-title">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="#ec4899" stroke-width="2" style="width:14px;height:14px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-                        <span>Sentinel Guardian & WAF Ativo</span>
-                      </div>
-                      <span class="sim-vp-tag mono" style="background:rgba(236,72,153,0.15);color:#f472b6;border-color:rgba(236,72,153,0.3);">ZERO-TRUST SHIELD</span>
-                    </div>
-                    <div class="sim-vp-grid">
-                      <div class="sim-stat-box">
-                        <span class="sim-stat-label mono">AMEAÇAS BLOQUEADAS</span>
-                        <span class="sim-stat-val mono" id="sim-sec-threats">142 HOJE</span>
-                      </div>
-                      <div class="sim-stat-box">
-                        <span class="sim-stat-label mono">INSPEÇÃO PACOTES</span>
-                        <span class="sim-stat-val mono" style="color:#34d399;">0.12 ms</span>
-                      </div>
-                      <div class="sim-stat-box">
-                        <span class="sim-stat-label mono">INTEGRIDADE KERNEL</span>
-                        <span class="sim-stat-val mono" style="color:#38bdf8;">100% OK</span>
-                      </div>
-                    </div>
-                    <div class="sim-vp-wave">
-                      <svg viewBox="0 0 300 40" preserveAspectRatio="none" style="width:100%;height:100%;">
-                        <path d="M0,15 Q75,30 150,10 T300,18 L300,40 L0,40 Z" fill="rgba(236, 72, 153, 0.15)"></path>
-                        <path d="M0,15 Q75,30 150,10 T300,18" fill="none" stroke="#ec4899" stroke-width="2"></path>
-                      </svg>
-                    </div>
-                    <div class="sim-vp-bottom mono">
-                      <span>TLS 1.3 CERTIFICATE · ACTIVE FIREWALL</span>
-                      <span>STATUS: BLINDADO</span>
-                    </div>
-                  </div>
-                </div>
+              <div class="hero-meta">
+                <h2 class="hero-title">Seu Gateway AI & MCP Aqui</h2>
+                <span class="hero-sub">AI Router · Multi-Model Proxy</span>
               </div>
-
-              <!-- Tech Specs -->
-              <div class="hero-tech-specs">
-                <div class="spec-pills-row">
-                  <span class="spec-pill mono">Sentinel Shield</span>
-                  <span class="spec-pill mono">TLS 1.3</span>
-                  <span class="spec-pill mono">Zero-Trust WAF</span>
-                  <span class="spec-pill mono">Port 5050 // eBPF</span>
-                </div>
-                <p class="hero-description">
-                  Defesa perimetral avançada em tempo real com mitigação de anomalias, filtragem inteligente de requisições, auditoria contínua de integridade do host e compliance perimetral.
-                </p>
-              </div>
-
-              <!-- Footer Actions -->
-              <div class="hero-footer">
-                <div class="hero-actions-row">
-                  <button class="hero-btn-primary win-demo-action" data-target="security">
-                    <span>PAINEL DE SEGURANÇA</span>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-arrow">
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline>
-                    </svg>
-                  </button>
-                  <button class="hero-btn-secondary win-demo-info" data-target="security" title="Status do Firewall">
-                    <span>STATUS DEFENSIVO</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+              <span class="hero-launch-hint mono">:20128 · Abrir painel ↗</span>
+            </button>
 
           </div>
         </section>
 
       </div>
+
+      <!-- Centered Glass Focus Deck (Interactive Demo Panel Modal) -->
+      <section id="focus-overlay" class="focus-overlay hidden" aria-hidden="true">
+        <div id="focus-deck" class="focus-deck" role="dialog" aria-modal="true" aria-labelledby="focus-deck-title">
+          <header class="deck-head">
+            <div class="deck-head-left">
+              <div id="focus-deck-figure" class="deck-figure"></div>
+              <div class="deck-title-group">
+                <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+                  <h2 id="focus-deck-title" class="deck-title">Módulo Demo</h2>
+                  <div class="hero-status-pill">
+                    <span class="status-dot green-pulse"></span>
+                    <span class="mono" id="focus-status-badge">ONLINE</span>
+                  </div>
+                </div>
+                <span id="focus-deck-sub" class="deck-sub">Carregando...</span>
+              </div>
+            </div>
+            <div class="deck-head-actions">
+              <div class="deck-nav-group">
+                <button id="focus-prev-btn" class="deck-icon-btn" type="button" title="Módulo Anterior (←)">‹</button>
+                <button id="focus-next-btn" class="deck-icon-btn" type="button" title="Próximo Módulo (→)">›</button>
+              </div>
+              <button id="focus-secondary-btn" class="deck-action-btn hidden" type="button"></button>
+              <button id="focus-reload-btn" class="deck-action-btn" type="button" title="Recalcular Telemetria Simulada">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;">
+                  <path d="M23 4v6h-6M1 20v-6h6"></path>
+                  <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+                </svg>
+                <span>Atualizar</span>
+              </button>
+              <button id="focus-external-btn" class="deck-action-btn deck-action-primary" type="button" title="Ver Telemetria Completa">
+                <span>Server Telemetry</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;">
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                </svg>
+              </button>
+              <button id="focus-close-btn" class="close-btn" type="button" title="Fechar (ESC)">✕</button>
+            </div>
+          </header>
+          <div class="focus-body">
+            <div id="focus-iframe-stage" class="focus-iframe-stage"></div>
+          </div>
+        </div>
+      </section>
 
       <!-- ================================================================= -->
       <!-- VIEW 2: COMPLETE PANEL, FULL GLASS ELEGANTE WEB PANEL MONITORING -->
@@ -1805,7 +1318,7 @@
 
   <!-- Application Scripts (WebGL como Módulo ES6 para compatibilidade total) -->
   <script type="module" src="js/webgl-backgrounds.js?v=demo_20261111_v2"></script>
-  <script src="js/app.js?v=demo_20261111_v2"></script>
+  <script src="js/app.js?v=demo_20261208_hero1"></script>
 
   <!-- Docker Container Live Logs Modal (Apple Liquid Glass) -->
   <div id="docker-logs-modal" class="glass-modal-backdrop" style="display: none;">

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mcp-os-demo-v2';
+const CACHE_NAME = 'mcp-home-demo-v3';
 const MEDIA_CACHE_NAME = 'mcp-offline-media-v2';
 
 const ASSETS_TO_CACHE = [

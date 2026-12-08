@@ -2262,3 +2262,257 @@ function setupDemoModalHandlers() {
     });
   }
 }
+
+/* === CINEMATIC DEMO FOCUS DECK CONTROLLER (2026-12-08) === */
+(function initCinematicDemoFocusDeck() {
+  const DEMO_HERO_CATALOG = [
+    {
+      id: "web",
+      title: "Seu Serviço Web Aqui",
+      sub: "Full-Stack Web App · Next.js 15 & Edge · :3000",
+      badgeId: "deskcomm-status-badge",
+      stack: ["Next.js 15", "TypeScript", "Tailwind CSS", "TLS 1.3", "Port :3000"],
+      desc: "Instância de demonstração para sua plataforma web, portal ou SaaS full-stack com renderização híbrida server-side/client-side e tolerância a falhas na borda.",
+      kpis: () => [
+        { label: "Tráfego / Req", val: `${(2400 + Math.floor(Math.random() * 480)).toLocaleString('pt-BR')} req/s` },
+        { label: "Latência P95", val: `${(11 + Math.random() * 4).toFixed(1)} ms` },
+        { label: "Uptime SLA", val: "99.99%" }
+      ],
+      secondary: { label: "Arquitetura", action: "arch" }
+    },
+    {
+      id: "docker",
+      title: "Seu Container Docker Aqui",
+      sub: "Microsserviços & Workers · FastAPI / Go · :8080",
+      badgeId: "clienthunter-status-badge",
+      stack: ["Docker Engine v27", "FastAPI / Go", "Redis Workers", "cgroups v2", "Port :8080"],
+      desc: "Microserviço conteinerizado em cluster Linux isolado por cgroups v2 e namespaces de kernel, processando filas assíncronas com healthchecks contínuos.",
+      kpis: () => [
+        { label: "Workers Ativos", val: "8 / 8 THREADS" },
+        { label: "Fila Redis", val: `${Math.floor(Math.random() * 5)} PENDENTES` },
+        { label: "Uso de Memória", val: `${(138 + Math.random() * 14).toFixed(0)} MB` }
+      ],
+      secondary: { label: "Logs ao Vivo", action: "logs", container: "seu-conteiner-docker" }
+    },
+    {
+      id: "database",
+      title: "Seu Banco de Dados Aqui",
+      sub: "PostgreSQL 16 & Redis 7 · WAL Replicas · :5432",
+      badgeId: "omniroute-status-badge",
+      stack: ["PostgreSQL 16", "Redis 7", "WAL Replicas", "ACID", "Ports :5432 / :6379"],
+      desc: "Camada de persistência transacional estrita (ACID) combinada a cache distribuído in-memory com latência sub-milissegundo e snapshots point-in-time.",
+      kpis: () => [
+        { label: "Queries / Seg", val: `${(4700 + Math.floor(Math.random() * 550)).toLocaleString('pt-BR')} QPS` },
+        { label: "Cache Hit Ratio", val: "99.8%" },
+        { label: "Pool Conexões", val: `${38 + Math.floor(Math.random() * 12)} / 100` }
+      ],
+      secondary: { label: "Arquitetura", action: "arch" }
+    },
+    {
+      id: "automation",
+      title: "Sua Automação de Workflows Aqui",
+      sub: "Workflow Engine · Multi-Agent IA · :5678",
+      badgeId: "n8n-status-badge",
+      stack: ["Workflow Engine", "Multi-Agent IA", "Webhook Gateway", "Queue Mode", "Port :5678"],
+      desc: "Orquestrador de pipelines orientado a eventos e agentes inteligentes com execução assíncrona, filas de reprocessamento e integração padronizada de webhooks.",
+      kpis: () => [
+        { label: "Pipelines Ativos", val: "18 PIPELINES" },
+        { label: "Execuções Hoje", val: `${(14800 + Math.floor(Math.random() * 350)).toLocaleString('pt-BR')}` },
+        { label: "Taxa de Sucesso", val: "99.94%" }
+      ],
+      secondary: { label: "Arquitetura", action: "arch" }
+    },
+    {
+      id: "security",
+      title: "Seu Módulo de Segurança Aqui",
+      sub: "Sentinel Guardian · WAF Adaptativo & eBPF · :5050",
+      badgeId: "vpsmanager-status-badge",
+      stack: ["Sentinel Shield", "WAF Adaptativo", "eBPF Kernel", "Zero-Trust", "Port :5050"],
+      desc: "Camada perimetral de defesa e monitoramento contínuo do servidor com mitigação de anomalias, auditoria eBPF em nível de kernel Linux e criptografia TLS 1.3.",
+      kpis: () => [
+        { label: "Ameaças Bloqueadas", val: `${340 + Math.floor(Math.random() * 25)} HOJE` },
+        { label: "Inspeção Pacotes", val: `${(0.11 + Math.random() * 0.04).toFixed(2)} ms` },
+        { label: "Integridade Kernel", val: "100% OK" }
+      ],
+      secondary: { label: "Arquitetura", action: "arch" }
+    },
+    {
+      id: "aigateway",
+      title: "Seu Gateway AI & MCP Aqui",
+      sub: "AI Router · Multi-Model Proxy & MCP Hub · :20128",
+      badgeId: "aigateway-status-badge",
+      stack: ["MCP Protocol", "LLM Router", "Failover Automático", "Streaming SSE", "Port :20128"],
+      desc: "Gateway unificado para roteamento inteligente entre múltiplos provedores de IA, balanceamento de cotas, fallback automático e ferramentas MCP.",
+      kpis: () => [
+        { label: "Provedores Ativos", val: "358 MODELOS" },
+        { label: "Tokens / Min", val: `${(82 + Math.floor(Math.random() * 24)).toLocaleString('pt-BR')}k tok/m` },
+        { label: "Latência TTFT", val: `${(185 + Math.floor(Math.random() * 45))} ms` }
+      ],
+      secondary: null
+    }
+  ];
+
+  let activeHeroId = null;
+
+  function setupDemoFocusDeck() {
+    const overlay = document.getElementById("focus-overlay");
+    const deck = document.getElementById("focus-deck");
+    const titleEl = document.getElementById("focus-deck-title");
+    const subEl = document.getElementById("focus-deck-sub");
+    const figEl = document.getElementById("focus-deck-figure");
+    const statusEl = document.getElementById("focus-status-badge");
+    const stageEl = document.getElementById("focus-iframe-stage");
+    const secBtn = document.getElementById("focus-secondary-btn");
+    const prevBtn = document.getElementById("focus-prev-btn");
+    const nextBtn = document.getElementById("focus-next-btn");
+    const reloadBtn = document.getElementById("focus-reload-btn");
+    const extBtn = document.getElementById("focus-external-btn");
+    const closeBtn = document.getElementById("focus-close-btn");
+
+    if (!overlay || !deck || !stageEl) return;
+
+    function renderDemoStage(hero) {
+      const kpis = hero.kpis();
+      const tagsHtml = hero.stack.map((t) => `<span class="demo-focus-tag mono">${t}</span>`).join("");
+      const kpisHtml = kpis.map((k) => `
+        <div class="demo-focus-kpi">
+          <span class="demo-focus-kpi-label mono">${k.label}</span>
+          <span class="demo-focus-kpi-val mono">${k.val}</span>
+        </div>
+      `).join("");
+
+      stageEl.innerHTML = `
+        <div class="demo-focus-stage">
+          <div class="demo-focus-banner">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <span class="demo-mode-pill"><span class="demo-pulse-dot"></span><span>AMBIENTE DEMO INTERATIVO</span></span>
+              <span class="mono" style="font-size:0.78rem;color:rgba(255,255,255,0.65);">NODE: srv-edge-alpha01.demo-cloud.internal</span>
+            </div>
+            <span class="mono" style="font-size:0.75rem;color:#6ee7b7;">● TELEMETRIA SIMULADA EM TEMPO REAL</span>
+          </div>
+          <div class="demo-focus-kpis">${kpisHtml}</div>
+          <div class="demo-focus-card">
+            <h3>Arquitetura & Capacidades</h3>
+            <p>${hero.desc}</p>
+            <div class="demo-focus-tags">${tagsHtml}</div>
+          </div>
+        </div>
+      `;
+    }
+
+    function openDemoFocus(heroId) {
+      const hero = DEMO_HERO_CATALOG.find((h) => h.id === heroId);
+      if (!hero) return;
+      activeHeroId = heroId;
+
+      if (titleEl) titleEl.textContent = hero.title;
+      if (subEl) subEl.textContent = hero.sub;
+      const cardBadge = document.getElementById(hero.badgeId);
+      if (statusEl && cardBadge) statusEl.textContent = cardBadge.textContent || "ONLINE";
+
+      const card = document.querySelector(`#heroes-grid .hero-card[data-hero="${heroId}"]`);
+      const cardSvg = card ? card.querySelector(".hero-figure svg") : null;
+      if (figEl) figEl.innerHTML = cardSvg ? cardSvg.outerHTML : "";
+
+      if (secBtn) {
+        if (hero.secondary) {
+          secBtn.textContent = hero.secondary.label;
+          secBtn.classList.remove("hidden");
+          secBtn.onclick = () => {
+            if (hero.secondary.action === "logs" && typeof openDockerLogsModal === "function") {
+              openDockerLogsModal(hero.secondary.container || "seu-conteiner-docker");
+            } else if (typeof window.openDemoArchitectureModal === "function") {
+              window.openDemoArchitectureModal(hero.id);
+            }
+          };
+        } else {
+          secBtn.classList.add("hidden");
+          secBtn.onclick = null;
+        }
+      }
+
+      renderDemoStage(hero);
+      overlay.classList.remove("hidden");
+      overlay.setAttribute("aria-hidden", "false");
+    }
+
+    function closeDemoFocus() {
+      activeHeroId = null;
+      overlay.classList.add("hidden");
+      overlay.setAttribute("aria-hidden", "true");
+    }
+
+    function stepDemoHero(delta) {
+      if (!activeHeroId) return;
+      const idx = DEMO_HERO_CATALOG.findIndex((h) => h.id === activeHeroId);
+      if (idx === -1) return;
+      const nextIdx = (idx + delta + DEMO_HERO_CATALOG.length) % DEMO_HERO_CATALOG.length;
+      openDemoFocus(DEMO_HERO_CATALOG[nextIdx].id);
+    }
+
+    document.querySelectorAll("#heroes-grid .hero-card[data-hero]").forEach((card) => {
+      card.addEventListener("click", (e) => {
+        e.preventDefault();
+        const heroId = card.getAttribute("data-hero");
+        if (heroId) openDemoFocus(heroId);
+      });
+    });
+
+    if (closeBtn) closeBtn.addEventListener("click", closeDemoFocus);
+    if (prevBtn) prevBtn.addEventListener("click", () => stepDemoHero(-1));
+    if (nextBtn) nextBtn.addEventListener("click", () => stepDemoHero(1));
+    if (reloadBtn) {
+      reloadBtn.addEventListener("click", () => {
+        if (!activeHeroId) return;
+        const hero = DEMO_HERO_CATALOG.find((h) => h.id === activeHeroId);
+        if (hero) renderDemoStage(hero);
+      });
+    }
+    if (extBtn) {
+      extBtn.addEventListener("click", () => {
+        closeDemoFocus();
+        const monTab = document.getElementById("tab-monitoring");
+        if (monTab) monTab.click();
+      });
+    }
+
+    overlay.addEventListener("click", (e) => {
+      if (e.target === overlay) closeDemoFocus();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (!activeHeroId || overlay.classList.contains("hidden")) return;
+      if (e.key === "Escape") closeDemoFocus();
+      if (e.key === "ArrowLeft" && !e.metaKey && !e.ctrlKey && !e.altKey) stepDemoHero(-1);
+      if (e.key === "ArrowRight" && !e.metaKey && !e.ctrlKey && !e.altKey) stepDemoHero(1);
+    });
+
+    // Glances HUD floating drawer toggle
+    const heroesView = document.getElementById("heroes-view");
+    const btnToggleHud = document.getElementById("btn-toggle-hud");
+    const btnCloseHud = document.getElementById("hud-close-btn");
+    const quickTelePill = document.querySelector(".quick-telemetry-pill");
+
+    function toggleHud(forceState) {
+      if (!heroesView) return;
+      const next = typeof forceState === "boolean" ? forceState : !heroesView.classList.contains("hud-open");
+      heroesView.classList.toggle("hud-open", next);
+      heroesView.classList.toggle("mobile-show-hud", next);
+      if (btnToggleHud) btnToggleHud.classList.toggle("active", next);
+    }
+
+    if (btnToggleHud) btnToggleHud.addEventListener("click", () => toggleHud());
+    if (btnCloseHud) btnCloseHud.addEventListener("click", () => toggleHud(false));
+    if (quickTelePill) {
+      quickTelePill.style.cursor = "pointer";
+      quickTelePill.title = "Abrir/Fechar Glances HUD";
+      quickTelePill.addEventListener("click", () => toggleHud());
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", setupDemoFocusDeck);
+  } else {
+    setupDemoFocusDeck();
+  }
+})();
