@@ -1,8 +1,8 @@
 {
   "js/app.js": {
-    "mtime": 1797210920.557375,
-    "seen": 1797210929.9248729,
-    "ast_hash": "5f3dd6ce666b96cdf41a98e379b79736",
+    "mtime": 1797266459.4917264,
+    "seen": 1797266669.075236,
+    "ast_hash": "08c032a2dbbfd82eae6989e88cde754f",
     "semantic_hash": ""
   },
   "js/media-cache-manager.js": {
@@ -24,9 +24,9 @@
     "semantic_hash": ""
   },
   "js/webgl-backgrounds.js": {
-    "mtime": 1796758250.4538002,
-    "seen": 1796758441.615059,
-    "ast_hash": "cb630c4c159c18decfc9c7e55a9160c2",
+    "mtime": 1797266459.5187807,
+    "seen": 1797266669.0752692,
+    "ast_hash": "e11f269746e3eecd481d67a20a7d5407",
     "semantic_hash": ""
   },
   "sw.js": {
@@ -42,9 +42,9 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1797210927.6385143,
-    "seen": 1797210929.9248881,
-    "ast_hash": "c0941481765dc2c405d2a68eebc467d1",
+    "mtime": 1797266459.4685051,
+    "seen": 1797266669.075281,
+    "ast_hash": "7942444e7507f2fe7eae0acfcc845595",
     "semantic_hash": ""
   },
   "images/flowers/59da96db902a205e9f90e651a4bcaa72.jpg": {
@@ -777,6 +777,12 @@
     "mtime": 1796758250.1201203,
     "seen": 1796758441.615062,
     "ast_hash": "06892b2b708609e1b6f31d0494208f6c",
+    "semantic_hash": ""
+  },
+  "js/vendor/three.min.js": {
+    "mtime": 1797266415.203748,
+    "seen": 1797266669.075265,
+    "ast_hash": "eb8549863a97355411c3259a3f93b8e1",
     "semantic_hash": ""
   }
 }

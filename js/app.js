@@ -302,6 +302,7 @@ const state = {
   galleryIndex: 0,
   slideshowTimer: null,
   shaderCycleTimer: null,
+  shaderCycleQueue: [],
   shaderCycleIndex: 0,
   activeSlideNum: 1,
   pollRateMs: 2000,
@@ -553,11 +554,29 @@ function applyBackground(type, id) {
     }
 
     if (id === 'auto') {
-      const cycleList = WEBGL_SHADERS.filter(s => s !== 'galaxybits');
+      const cycleList = WEBGL_SHADERS.filter(s => s !== 'galaxybits' && s !== 'ancidsquares');
+      const shuffleQueue = (list, lastPlayed = null) => {
+        const arr = list.slice();
+        for (let i = arr.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [arr[i], arr[j]] = [arr[j], arr[i]];
+        }
+        if (lastPlayed && arr.length > 1 && arr[0] === lastPlayed) {
+          const swapIdx = 1 + Math.floor(Math.random() * (arr.length - 1));
+          [arr[0], arr[swapIdx]] = [arr[swapIdx], arr[0]];
+        }
+        return arr;
+      };
+      state.shaderCycleQueue = shuffleQueue(cycleList);
+      state.shaderCycleIndex = 0;
       const renderNextCycleShader = () => {
         if (state.activeBgType !== 'shader' || state.activeBgId !== 'auto') return;
-        const nextShader = cycleList[state.shaderCycleIndex % cycleList.length];
-        state.shaderCycleIndex = (state.shaderCycleIndex + 1) % cycleList.length;
+        const nextShader = state.shaderCycleQueue[state.shaderCycleIndex];
+        state.shaderCycleIndex++;
+        if (state.shaderCycleIndex >= state.shaderCycleQueue.length) {
+          state.shaderCycleQueue = shuffleQueue(cycleList, nextShader);
+          state.shaderCycleIndex = 0;
+        }
         tryRender(nextShader);
       };
       renderNextCycleShader();
