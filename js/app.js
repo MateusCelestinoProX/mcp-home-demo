@@ -297,10 +297,12 @@ const state = {
   currentView: 'heroes', // 'heroes' ou 'monitoring'
   currentSubNav: 'cockpit',
   activeBgType: 'shader', // 'shader' ou 'gallery'
-  activeBgId: 'strands',
+  activeBgId: 'auto',
   currentGallery: 'red',
   galleryIndex: 0,
   slideshowTimer: null,
+  shaderCycleTimer: null,
+  shaderCycleIndex: 0,
   activeSlideNum: 1,
   pollRateMs: 2000,
   pollTimer: null,
@@ -371,6 +373,7 @@ const BG_TITLES = {
   'acidsquares': 'Acid Squares',
   'moltenmetal': 'Molten Metal',
   'galaxybits': 'Galaxy Bits',
+  'auto': 'Modo Contínuo (3s)',
   'red': 'Red Aesthetic',
   'soft': 'Gen X Soft Club',
   'flowers': 'Flowers & Nature',
@@ -483,7 +486,7 @@ function loadSavedBgPreference() {
     if (matchType) type = matchType[2];
     if (matchId) id = matchId[2];
   }
-  return { type: type || 'shader', id: id || 'strands' };
+  return { type: type || 'shader', id: id || 'auto' };
 }
 
 /* =========================================================
@@ -517,6 +520,12 @@ function applyBackground(type, id) {
     });
   }
 
+  // Limpa qualquer ciclo automático anterior de shader
+  if (state.shaderCycleTimer) {
+    clearInterval(state.shaderCycleTimer);
+    state.shaderCycleTimer = null;
+  }
+
   // Se for Shader WebGL
   if (type === 'shader') {
     if (state.slideshowTimer) {
@@ -531,18 +540,32 @@ function applyBackground(type, id) {
     }
 
     // Tenta renderizar o shader; se o módulo ainda estiver carregando, tenta com pequeno retry
-    function tryRender() {
+    function tryRender(shaderName) {
       if (typeof window.renderWebGLBackground === 'function') {
         try {
-          window.renderWebGLBackground(id);
+          window.renderWebGLBackground(shaderName);
         } catch (err) {
           console.warn('[WebGL] Shader render skipped or unsupported:', err);
         }
       } else {
-        setTimeout(tryRender, 100);
+        setTimeout(() => tryRender(shaderName), 100);
       }
     }
-    tryRender();
+
+    if (id === 'auto') {
+      const cycleList = WEBGL_SHADERS.filter(s => s !== 'galaxybits');
+      const renderNextCycleShader = () => {
+        if (state.activeBgType !== 'shader' || state.activeBgId !== 'auto') return;
+        const nextShader = cycleList[state.shaderCycleIndex % cycleList.length];
+        state.shaderCycleIndex = (state.shaderCycleIndex + 1) % cycleList.length;
+        tryRender(nextShader);
+      };
+      renderNextCycleShader();
+      state.shaderCycleTimer = setInterval(renderNextCycleShader, 3000);
+      return;
+    }
+
+    tryRender(id);
     return;
   }
 

@@ -4800,7 +4800,7 @@
       "file_type": "code",
       "norm_label": "applybackground()",
       "source_file": "js/app.js",
-      "source_location": "L492"
+      "source_location": "L495"
     },
     {
       "id": "js_app_applybackground_tryrender",
@@ -4812,7 +4812,7 @@
       "file_type": "code",
       "norm_label": "tryrender()",
       "source_file": "js/app.js",
-      "source_location": "L534"
+      "source_location": "L543"
     },
     {
       "id": "js_app_applyhashroute",
@@ -4824,7 +4824,7 @@
       "file_type": "code",
       "norm_label": "applyhashroute()",
       "source_file": "js/app.js",
-      "source_location": "L773"
+      "source_location": "L796"
     },
     {
       "id": "js_app_closedockerlogsmodal",
@@ -4836,7 +4836,7 @@
       "file_type": "code",
       "norm_label": "closedockerlogsmodal()",
       "source_file": "js/app.js",
-      "source_location": "L1312"
+      "source_location": "L1335"
     },
     {
       "id": "js_app_fetchcontainerlogs",
@@ -4848,7 +4848,7 @@
       "file_type": "code",
       "norm_label": "fetchcontainerlogs()",
       "source_file": "js/app.js",
-      "source_location": "L1322"
+      "source_location": "L1345"
     },
     {
       "id": "js_app_fetchdockertelemetry",
@@ -4860,7 +4860,7 @@
       "file_type": "code",
       "norm_label": "fetchdockertelemetry()",
       "source_file": "js/app.js",
-      "source_location": "L1110"
+      "source_location": "L1133"
     },
     {
       "id": "js_app_fetchglancestelemetry",
@@ -4872,7 +4872,7 @@
       "file_type": "code",
       "norm_label": "fetchglancestelemetry()",
       "source_file": "js/app.js",
-      "source_location": "L1359"
+      "source_location": "L1382"
     },
     {
       "id": "js_app_fetchservicestatus",
@@ -4884,7 +4884,7 @@
       "file_type": "code",
       "norm_label": "fetchservicestatus()",
       "source_file": "js/app.js",
-      "source_location": "L1018"
+      "source_location": "L1041"
     },
     {
       "id": "js_app_getdurablecookie",
@@ -4896,7 +4896,7 @@
       "file_type": "code",
       "norm_label": "getdurablecookie()",
       "source_file": "js/app.js",
-      "source_location": "L1969"
+      "source_location": "L1992"
     },
     {
       "id": "js_app_initclock",
@@ -4908,7 +4908,7 @@
       "file_type": "code",
       "norm_label": "initclock()",
       "source_file": "js/app.js",
-      "source_location": "L1943"
+      "source_location": "L1966"
     },
     {
       "id": "js_app_initclock_update",
@@ -4920,7 +4920,7 @@
       "file_type": "code",
       "norm_label": "update()",
       "source_file": "js/app.js",
-      "source_location": "L1945"
+      "source_location": "L1968"
     },
     {
       "id": "js_app_initsessionpersistence",
@@ -4932,7 +4932,7 @@
       "file_type": "code",
       "norm_label": "initsessionpersistence()",
       "source_file": "js/app.js",
-      "source_location": "L1983"
+      "source_location": "L2006"
     },
     {
       "id": "js_app_loadsavedbgpreference",
@@ -4944,7 +4944,7 @@
       "file_type": "code",
       "norm_label": "loadsavedbgpreference()",
       "source_file": "js/app.js",
-      "source_location": "L473"
+      "source_location": "L476"
     },
     {
       "id": "js_app_opendockerlogsmodal",
@@ -4956,7 +4956,7 @@
       "file_type": "code",
       "norm_label": "opendockerlogsmodal()",
       "source_file": "js/app.js",
-      "source_location": "L1296"
+      "source_location": "L1319"
     },
     {
       "id": "js_app_opensysteminbrowser",
@@ -4968,7 +4968,7 @@
       "file_type": "code",
       "norm_label": "opensysteminbrowser()",
       "source_file": "js/app.js",
-      "source_location": "L951"
+      "source_location": "L974"
     },
     {
       "id": "js_app_pushsparklinepoint",
@@ -4980,7 +4980,7 @@
       "file_type": "code",
       "norm_label": "pushsparklinepoint()",
       "source_file": "js/app.js",
-      "source_location": "L1238"
+      "source_location": "L1261"
     },
     {
       "id": "js_app_renderallsparklines",
@@ -4992,7 +4992,7 @@
       "file_type": "code",
       "norm_label": "renderallsparklines()",
       "source_file": "js/app.js",
-      "source_location": "L1252"
+      "source_location": "L1275"
     },
     {
       "id": "js_app_rendercpudetailed",
@@ -5004,7 +5004,7 @@
       "file_type": "code",
       "norm_label": "rendercpudetailed()",
       "source_file": "js/app.js",
-      "source_location": "L1645"
+      "source_location": "L1668"
     },
     {
       "id": "js_app_renderdockerhudlist",
@@ -5016,7 +5016,7 @@
       "file_type": "code",
       "norm_label": "renderdockerhudlist()",
       "source_file": "js/app.js",
-      "source_location": "L1056"
+      "source_location": "L1079"
     },
     {
       "id": "js_app_renderdockertable",
@@ -5028,7 +5028,7 @@
       "file_type": "code",
       "norm_label": "renderdockertable()",
       "source_file": "js/app.js",
-      "source_location": "L1796"
+      "source_location": "L1819"
     },
     {
       "id": "js_app_rendermemorydetailed",
@@ -5040,7 +5040,7 @@
       "file_type": "code",
       "norm_label": "rendermemorydetailed()",
       "source_file": "js/app.js",
-      "source_location": "L1699"
+      "source_location": "L1722"
     },
     {
       "id": "js_app_renderminihighlights",
@@ -5052,7 +5052,7 @@
       "file_type": "code",
       "norm_label": "renderminihighlights()",
       "source_file": "js/app.js",
-      "source_location": "L1591"
+      "source_location": "L1614"
     },
     {
       "id": "js_app_renderportstable",
@@ -5064,7 +5064,7 @@
       "file_type": "code",
       "norm_label": "renderportstable()",
       "source_file": "js/app.js",
-      "source_location": "L1744"
+      "source_location": "L1767"
     },
     {
       "id": "js_app_renderprocesstable",
@@ -5076,7 +5076,7 @@
       "file_type": "code",
       "norm_label": "renderprocesstable()",
       "source_file": "js/app.js",
-      "source_location": "L1852"
+      "source_location": "L1875"
     },
     {
       "id": "js_app_renderservicesgrid",
@@ -5088,7 +5088,7 @@
       "file_type": "code",
       "norm_label": "renderservicesgrid()",
       "source_file": "js/app.js",
-      "source_location": "L1561"
+      "source_location": "L1584"
     },
     {
       "id": "js_app_rendersystemdtable",
@@ -5100,7 +5100,7 @@
       "file_type": "code",
       "norm_label": "rendersystemdtable()",
       "source_file": "js/app.js",
-      "source_location": "L1770"
+      "source_location": "L1793"
     },
     {
       "id": "js_app_resetpollingloop",
@@ -5112,7 +5112,7 @@
       "file_type": "code",
       "norm_label": "resetpollingloop()",
       "source_file": "js/app.js",
-      "source_location": "L1931"
+      "source_location": "L1954"
     },
     {
       "id": "js_app_savebgpreference",
@@ -5124,7 +5124,7 @@
       "file_type": "code",
       "norm_label": "savebgpreference()",
       "source_file": "js/app.js",
-      "source_location": "L462"
+      "source_location": "L465"
     },
     {
       "id": "js_app_setdurablecookie",
@@ -5136,7 +5136,7 @@
       "file_type": "code",
       "norm_label": "setdurablecookie()",
       "source_file": "js/app.js",
-      "source_location": "L1960"
+      "source_location": "L1983"
     },
     {
       "id": "js_app_setupbackgroundcontrols",
@@ -5148,7 +5148,7 @@
       "file_type": "code",
       "norm_label": "setupbackgroundcontrols()",
       "source_file": "js/app.js",
-      "source_location": "L619"
+      "source_location": "L642"
     },
     {
       "id": "js_app_setupbackgroundcontrols_setdropdownvisibility",
@@ -5160,7 +5160,7 @@
       "file_type": "code",
       "norm_label": "setdropdownvisibility()",
       "source_file": "js/app.js",
-      "source_location": "L629"
+      "source_location": "L652"
     },
     {
       "id": "js_app_setupdemofocusdeck",
@@ -5172,7 +5172,7 @@
       "file_type": "code",
       "norm_label": "setupdemofocusdeck()",
       "source_file": "js/app.js",
-      "source_location": "L2357"
+      "source_location": "L2380"
     },
     {
       "id": "js_app_setupdemofocusdeck_closedemofocus",
@@ -5184,7 +5184,7 @@
       "file_type": "code",
       "norm_label": "closedemofocus()",
       "source_file": "js/app.js",
-      "source_location": "L2439"
+      "source_location": "L2462"
     },
     {
       "id": "js_app_setupdemofocusdeck_opendemofocus",
@@ -5196,7 +5196,7 @@
       "file_type": "code",
       "norm_label": "opendemofocus()",
       "source_file": "js/app.js",
-      "source_location": "L2403"
+      "source_location": "L2426"
     },
     {
       "id": "js_app_setupdemofocusdeck_renderdemostage",
@@ -5208,7 +5208,7 @@
       "file_type": "code",
       "norm_label": "renderdemostage()",
       "source_file": "js/app.js",
-      "source_location": "L2374"
+      "source_location": "L2397"
     },
     {
       "id": "js_app_setupdemofocusdeck_stepdemohero",
@@ -5220,7 +5220,7 @@
       "file_type": "code",
       "norm_label": "stepdemohero()",
       "source_file": "js/app.js",
-      "source_location": "L2445"
+      "source_location": "L2468"
     },
     {
       "id": "js_app_setupdemofocusdeck_togglehud",
@@ -5232,7 +5232,7 @@
       "file_type": "code",
       "norm_label": "togglehud()",
       "source_file": "js/app.js",
-      "source_location": "L2496"
+      "source_location": "L2519"
     },
     {
       "id": "js_app_setupdemointro",
@@ -5244,7 +5244,7 @@
       "file_type": "code",
       "norm_label": "setupdemointro()",
       "source_file": "js/app.js",
-      "source_location": "L2033"
+      "source_location": "L2056"
     },
     {
       "id": "js_app_setupdemointro_clearalltimers",
@@ -5256,7 +5256,7 @@
       "file_type": "code",
       "norm_label": "clearalltimers()",
       "source_file": "js/app.js",
-      "source_location": "L2046"
+      "source_location": "L2069"
     },
     {
       "id": "js_app_setupdemointro_revealapp",
@@ -5268,7 +5268,7 @@
       "file_type": "code",
       "norm_label": "revealapp()",
       "source_file": "js/app.js",
-      "source_location": "L2055"
+      "source_location": "L2078"
     },
     {
       "id": "js_app_setupdemointro_startsequence",
@@ -5280,7 +5280,7 @@
       "file_type": "code",
       "norm_label": "startsequence()",
       "source_file": "js/app.js",
-      "source_location": "L2084"
+      "source_location": "L2107"
     },
     {
       "id": "js_app_setupdemomodalhandlers",
@@ -5292,7 +5292,7 @@
       "file_type": "code",
       "norm_label": "setupdemomodalhandlers()",
       "source_file": "js/app.js",
-      "source_location": "L2156"
+      "source_location": "L2179"
     },
     {
       "id": "js_app_setupdemomodalhandlers_opendemoarchitecturemodal",
@@ -5304,7 +5304,7 @@
       "file_type": "code",
       "norm_label": "opendemoarchitecturemodal()",
       "source_file": "js/app.js",
-      "source_location": "L2195"
+      "source_location": "L2218"
     },
     {
       "id": "js_app_setupherolaunchers",
@@ -5316,7 +5316,7 @@
       "file_type": "code",
       "norm_label": "setupherolaunchers()",
       "source_file": "js/app.js",
-      "source_location": "L961"
+      "source_location": "L984"
     },
     {
       "id": "js_app_setupiframecontrols",
@@ -5328,7 +5328,7 @@
       "file_type": "code",
       "norm_label": "setupiframecontrols()",
       "source_file": "js/app.js",
-      "source_location": "L897"
+      "source_location": "L920"
     },
     {
       "id": "js_app_setuplogsmodalcontrols",
@@ -5340,7 +5340,7 @@
       "file_type": "code",
       "norm_label": "setuplogsmodalcontrols()",
       "source_file": "js/app.js",
-      "source_location": "L1260"
+      "source_location": "L1283"
     },
     {
       "id": "js_app_setupnavigation",
@@ -5352,7 +5352,7 @@
       "file_type": "code",
       "norm_label": "setupnavigation()",
       "source_file": "js/app.js",
-      "source_location": "L793"
+      "source_location": "L816"
     },
     {
       "id": "js_app_setupsubnavigation",
@@ -5364,7 +5364,7 @@
       "file_type": "code",
       "norm_label": "setupsubnavigation()",
       "source_file": "js/app.js",
-      "source_location": "L1137"
+      "source_location": "L1160"
     },
     {
       "id": "js_app_shownextphoto",
@@ -5376,7 +5376,7 @@
       "file_type": "code",
       "norm_label": "shownextphoto()",
       "source_file": "js/app.js",
-      "source_location": "L577"
+      "source_location": "L600"
     },
     {
       "id": "js_app_switchsubnav",
@@ -5388,7 +5388,7 @@
       "file_type": "code",
       "norm_label": "switchsubnav()",
       "source_file": "js/app.js",
-      "source_location": "L1159"
+      "source_location": "L1182"
     },
     {
       "id": "js_app_switchview",
@@ -5400,7 +5400,7 @@
       "file_type": "code",
       "norm_label": "switchview()",
       "source_file": "js/app.js",
-      "source_location": "L724"
+      "source_location": "L747"
     },
     {
       "id": "js_app_updateheroviewportmetrics",
@@ -5412,7 +5412,7 @@
       "file_type": "code",
       "norm_label": "updateheroviewportmetrics()",
       "source_file": "js/app.js",
-      "source_location": "L985"
+      "source_location": "L1008"
     },
     {
       "id": "js_app_updatesparkline",
@@ -5424,7 +5424,7 @@
       "file_type": "code",
       "norm_label": "updatesparkline()",
       "source_file": "js/app.js",
-      "source_location": "L1195"
+      "source_location": "L1218"
     },
     {
       "id": "js_ogl_fs_constructor",
@@ -8449,7 +8449,7 @@
       "file_type": "code",
       "norm_label": "bg_titles",
       "source_file": "js/app.js",
-      "source_location": "L334"
+      "source_location": "L336"
     },
     {
       "id": "js_app_demosimulationengine",
@@ -8471,7 +8471,7 @@
       "file_type": "code",
       "norm_label": "galleries",
       "source_file": "js/app.js",
-      "source_location": "L383"
+      "source_location": "L386"
     },
     {
       "id": "js_app_hero_to_arch",
@@ -8482,7 +8482,7 @@
       "file_type": "code",
       "norm_label": "hero_to_arch",
       "source_file": "js/app.js",
-      "source_location": "L935"
+      "source_location": "L958"
     },
     {
       "id": "js_app_state",
@@ -8504,7 +8504,7 @@
       "file_type": "code",
       "norm_label": "system_urls",
       "source_file": "js/app.js",
-      "source_location": "L943"
+      "source_location": "L966"
     },
     {
       "id": "js_app_webgl_shaders",
@@ -8515,7 +8515,7 @@
       "file_type": "code",
       "norm_label": "webgl_shaders",
       "source_file": "js/app.js",
-      "source_location": "L322"
+      "source_location": "L324"
     },
     {
       "id": "vercel",
@@ -8616,7 +8616,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L495",
+      "source_location": "L498",
       "weight": 1.0
     },
     {
@@ -8628,467 +8628,11 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L570",
+      "source_location": "L593",
       "weight": 1.0
     },
     {
       "source": "js_app_applyhashroute",
-      "target": "js_app_switchview",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L780",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_applyhashroute",
-      "target": "js_app_switchsubnav",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L783",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_fetchdockertelemetry",
-      "target": "js_app_renderdockerhudlist",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1126",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_fetchglancestelemetry",
-      "target": "js_app_renderdockerhudlist",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1406",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_fetchglancestelemetry",
-      "target": "js_app_pushsparklinepoint",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1424",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_fetchglancestelemetry",
-      "target": "js_app_renderallsparklines",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1428",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_fetchglancestelemetry",
-      "target": "js_app_renderservicesgrid",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1536",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_fetchglancestelemetry",
-      "target": "js_app_renderminihighlights",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1537",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_fetchglancestelemetry",
-      "target": "js_app_rendercpudetailed",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1540",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_fetchglancestelemetry",
-      "target": "js_app_rendermemorydetailed",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1543",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_fetchglancestelemetry",
-      "target": "js_app_renderdockertable",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1546",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_fetchglancestelemetry",
-      "target": "js_app_rendersystemdtable",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1547",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_fetchglancestelemetry",
-      "target": "js_app_renderportstable",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1550",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_fetchglancestelemetry",
-      "target": "js_app_renderprocesstable",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1553",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_fetchservicestatus",
-      "target": "js_app_updateheroviewportmetrics",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1032",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_initsessionpersistence",
-      "target": "js_app_getdurablecookie",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1985",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_initsessionpersistence",
-      "target": "js_app_setdurablecookie",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1987",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_opendockerlogsmodal",
-      "target": "js_app_fetchcontainerlogs",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1306",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_opensysteminbrowser",
-      "target": "js_app_setupdemomodalhandlers_opendemoarchitecturemodal",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L955",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_renderallsparklines",
-      "target": "js_app_updatesparkline",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1253",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_resetpollingloop",
-      "target": "js_app_fetchglancestelemetry",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1934",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_resetpollingloop",
-      "target": "js_app_fetchservicestatus",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1935",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_resetpollingloop",
-      "target": "js_app_fetchdockertelemetry",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L1936",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_setupbackgroundcontrols",
-      "target": "js_app_applybackground",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L691",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_setupbackgroundcontrols",
-      "target": "js_app_shownextphoto",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L710",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_setupdemofocusdeck_opendemofocus",
-      "target": "js_app_opendockerlogsmodal",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L2423",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_setupdemofocusdeck_opendemofocus",
-      "target": "js_app_setupdemomodalhandlers_opendemoarchitecturemodal",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L2425",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_setupdemofocusdeck_opendemofocus",
-      "target": "js_app_setupdemofocusdeck_renderdemostage",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L2434",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_setupdemofocusdeck_stepdemohero",
-      "target": "js_app_setupdemofocusdeck_opendemofocus",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L2450",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_setupdemointro_revealapp",
-      "target": "js_app_setupdemointro_clearalltimers",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L2056",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_setupdemointro_startsequence",
-      "target": "js_app_setupdemointro_clearalltimers",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L2085",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_setupdemointro_startsequence",
-      "target": "js_app_setupdemointro_revealapp",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L2123",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_setupdemomodalhandlers",
-      "target": "js_app_updateheroviewportmetrics",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L2230",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_setupdemomodalhandlers",
-      "target": "js_app_fetchglancestelemetry",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L2231",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_setupdemomodalhandlers",
-      "target": "js_app_opendockerlogsmodal",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L2247",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_setupherolaunchers",
-      "target": "js_app_setupdemomodalhandlers_opendemoarchitecturemodal",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L970",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_setupnavigation",
-      "target": "js_app_setupsubnavigation",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L794",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_setupnavigation",
-      "target": "js_app_setuplogsmodalcontrols",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "js/app.js",
-      "source_location": "L795",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app_setupnavigation",
       "target": "js_app_switchview",
       "relation": "calls",
       "_origin": "ast",
@@ -9100,6 +8644,462 @@
       "weight": 1.0
     },
     {
+      "source": "js_app_applyhashroute",
+      "target": "js_app_switchsubnav",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L806",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_fetchdockertelemetry",
+      "target": "js_app_renderdockerhudlist",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L1149",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_fetchglancestelemetry",
+      "target": "js_app_renderdockerhudlist",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L1429",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_fetchglancestelemetry",
+      "target": "js_app_pushsparklinepoint",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L1447",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_fetchglancestelemetry",
+      "target": "js_app_renderallsparklines",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L1451",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_fetchglancestelemetry",
+      "target": "js_app_renderservicesgrid",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L1559",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_fetchglancestelemetry",
+      "target": "js_app_renderminihighlights",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L1560",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_fetchglancestelemetry",
+      "target": "js_app_rendercpudetailed",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L1563",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_fetchglancestelemetry",
+      "target": "js_app_rendermemorydetailed",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L1566",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_fetchglancestelemetry",
+      "target": "js_app_renderdockertable",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L1569",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_fetchglancestelemetry",
+      "target": "js_app_rendersystemdtable",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L1570",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_fetchglancestelemetry",
+      "target": "js_app_renderportstable",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L1573",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_fetchglancestelemetry",
+      "target": "js_app_renderprocesstable",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L1576",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_fetchservicestatus",
+      "target": "js_app_updateheroviewportmetrics",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L1055",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_initsessionpersistence",
+      "target": "js_app_getdurablecookie",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L2008",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_initsessionpersistence",
+      "target": "js_app_setdurablecookie",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L2010",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_opendockerlogsmodal",
+      "target": "js_app_fetchcontainerlogs",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L1329",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_opensysteminbrowser",
+      "target": "js_app_setupdemomodalhandlers_opendemoarchitecturemodal",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L978",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_renderallsparklines",
+      "target": "js_app_updatesparkline",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L1276",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_resetpollingloop",
+      "target": "js_app_fetchglancestelemetry",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L1957",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_resetpollingloop",
+      "target": "js_app_fetchservicestatus",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L1958",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_resetpollingloop",
+      "target": "js_app_fetchdockertelemetry",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L1959",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupbackgroundcontrols",
+      "target": "js_app_applybackground",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L714",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupbackgroundcontrols",
+      "target": "js_app_shownextphoto",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L733",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupdemofocusdeck_opendemofocus",
+      "target": "js_app_opendockerlogsmodal",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L2446",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupdemofocusdeck_opendemofocus",
+      "target": "js_app_setupdemomodalhandlers_opendemoarchitecturemodal",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L2448",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupdemofocusdeck_opendemofocus",
+      "target": "js_app_setupdemofocusdeck_renderdemostage",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L2457",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupdemofocusdeck_stepdemohero",
+      "target": "js_app_setupdemofocusdeck_opendemofocus",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L2473",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupdemointro_revealapp",
+      "target": "js_app_setupdemointro_clearalltimers",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L2079",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupdemointro_startsequence",
+      "target": "js_app_setupdemointro_clearalltimers",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L2108",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupdemointro_startsequence",
+      "target": "js_app_setupdemointro_revealapp",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L2146",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupdemomodalhandlers",
+      "target": "js_app_updateheroviewportmetrics",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L2253",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupdemomodalhandlers",
+      "target": "js_app_fetchglancestelemetry",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L2254",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupdemomodalhandlers",
+      "target": "js_app_opendockerlogsmodal",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L2270",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupherolaunchers",
+      "target": "js_app_setupdemomodalhandlers_opendemoarchitecturemodal",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L993",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupnavigation",
+      "target": "js_app_setupsubnavigation",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L817",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupnavigation",
+      "target": "js_app_setuplogsmodalcontrols",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L818",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app_setupnavigation",
+      "target": "js_app_switchview",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "js/app.js",
+      "source_location": "L826",
+      "weight": 1.0
+    },
+    {
       "source": "js_app_setupnavigation",
       "target": "js_app_resetpollingloop",
       "relation": "calls",
@@ -9108,7 +9108,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L872",
+      "source_location": "L895",
       "weight": 1.0
     },
     {
@@ -9120,7 +9120,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L879",
+      "source_location": "L902",
       "weight": 1.0
     },
     {
@@ -9132,7 +9132,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L880",
+      "source_location": "L903",
       "weight": 1.0
     },
     {
@@ -9144,7 +9144,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L881",
+      "source_location": "L904",
       "weight": 1.0
     },
     {
@@ -9156,7 +9156,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L889",
+      "source_location": "L912",
       "weight": 1.0
     },
     {
@@ -9168,7 +9168,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L1142",
+      "source_location": "L1165",
       "weight": 1.0
     },
     {
@@ -9180,7 +9180,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L752",
+      "source_location": "L775",
       "weight": 1.0
     },
     {
@@ -16260,7 +16260,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L534",
+      "source_location": "L543",
       "weight": 1.0
     },
     {
@@ -16272,7 +16272,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L1945",
+      "source_location": "L1968",
       "weight": 1.0
     },
     {
@@ -16284,7 +16284,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L629",
+      "source_location": "L652",
       "weight": 1.0
     },
     {
@@ -16296,7 +16296,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L2374",
+      "source_location": "L2397",
       "weight": 1.0
     },
     {
@@ -16308,7 +16308,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L2403",
+      "source_location": "L2426",
       "weight": 1.0
     },
     {
@@ -16320,7 +16320,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L2445",
+      "source_location": "L2468",
       "weight": 1.0
     },
     {
@@ -16332,7 +16332,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L2496",
+      "source_location": "L2519",
       "weight": 1.0
     },
     {
@@ -16344,7 +16344,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L2055",
+      "source_location": "L2078",
       "weight": 1.0
     },
     {
@@ -16356,7 +16356,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L2084",
+      "source_location": "L2107",
       "weight": 1.0
     },
     {
@@ -16368,7 +16368,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "js/app.js",
-      "source_location": "L2195",
+      "source_location": "L2218",
       "weight": 1.0
     },
     {
@@ -16985,13 +16985,24 @@
     },
     {
       "source": "js_app",
+      "target": "js_app_updateheroviewportmetrics",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/app.js",
+      "source_location": "L1008",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app",
       "target": "js_app_fetchservicestatus",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1018",
+      "source_location": "L1041",
       "weight": 1.0
     },
     {
@@ -17002,7 +17013,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1056",
+      "source_location": "L1079",
       "weight": 1.0
     },
     {
@@ -17013,7 +17024,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1110",
+      "source_location": "L1133",
       "weight": 1.0
     },
     {
@@ -17024,7 +17035,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1137",
+      "source_location": "L1160",
       "weight": 1.0
     },
     {
@@ -17035,7 +17046,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1159",
+      "source_location": "L1182",
       "weight": 1.0
     },
     {
@@ -17046,7 +17057,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1195",
+      "source_location": "L1218",
       "weight": 1.0
     },
     {
@@ -17057,7 +17068,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1238",
+      "source_location": "L1261",
       "weight": 1.0
     },
     {
@@ -17068,7 +17079,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1252",
+      "source_location": "L1275",
       "weight": 1.0
     },
     {
@@ -17079,7 +17090,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1260",
+      "source_location": "L1283",
       "weight": 1.0
     },
     {
@@ -17090,7 +17101,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1296",
+      "source_location": "L1319",
       "weight": 1.0
     },
     {
@@ -17101,7 +17112,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1312",
+      "source_location": "L1335",
       "weight": 1.0
     },
     {
@@ -17112,7 +17123,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1322",
+      "source_location": "L1345",
       "weight": 1.0
     },
     {
@@ -17123,7 +17134,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1359",
+      "source_location": "L1382",
       "weight": 1.0
     },
     {
@@ -17134,7 +17145,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1561",
+      "source_location": "L1584",
       "weight": 1.0
     },
     {
@@ -17145,7 +17156,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1591",
+      "source_location": "L1614",
       "weight": 1.0
     },
     {
@@ -17156,7 +17167,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1645",
+      "source_location": "L1668",
       "weight": 1.0
     },
     {
@@ -17167,7 +17178,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1699",
+      "source_location": "L1722",
       "weight": 1.0
     },
     {
@@ -17178,7 +17189,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1744",
+      "source_location": "L1767",
       "weight": 1.0
     },
     {
@@ -17189,7 +17200,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1770",
+      "source_location": "L1793",
       "weight": 1.0
     },
     {
@@ -17200,7 +17211,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1796",
+      "source_location": "L1819",
       "weight": 1.0
     },
     {
@@ -17211,7 +17222,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1852",
+      "source_location": "L1875",
       "weight": 1.0
     },
     {
@@ -17222,7 +17233,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1931",
+      "source_location": "L1954",
       "weight": 1.0
     },
     {
@@ -17233,7 +17244,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1943",
+      "source_location": "L1966",
       "weight": 1.0
     },
     {
@@ -17244,7 +17255,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1960",
+      "source_location": "L1983",
       "weight": 1.0
     },
     {
@@ -17255,7 +17266,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1969",
+      "source_location": "L1992",
       "weight": 1.0
     },
     {
@@ -17266,7 +17277,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L1983",
+      "source_location": "L2006",
       "weight": 1.0
     },
     {
@@ -17277,7 +17288,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L2033",
+      "source_location": "L2056",
       "weight": 1.0
     },
     {
@@ -17288,7 +17299,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L2156",
+      "source_location": "L2179",
       "weight": 1.0
     },
     {
@@ -17299,7 +17310,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L2357",
+      "source_location": "L2380",
       "weight": 1.0
     },
     {
@@ -17321,7 +17332,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L322",
+      "source_location": "L324",
       "weight": 1.0
     },
     {
@@ -17332,7 +17343,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L334",
+      "source_location": "L336",
       "weight": 1.0
     },
     {
@@ -17343,7 +17354,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L383",
+      "source_location": "L386",
       "weight": 1.0
     },
     {
@@ -17354,7 +17365,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L462",
+      "source_location": "L465",
       "weight": 1.0
     },
     {
@@ -17365,7 +17376,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L473",
+      "source_location": "L476",
       "weight": 1.0
     },
     {
@@ -17376,7 +17387,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L492",
+      "source_location": "L495",
       "weight": 1.0
     },
     {
@@ -17387,7 +17398,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L577",
+      "source_location": "L600",
       "weight": 1.0
     },
     {
@@ -17398,7 +17409,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L619",
+      "source_location": "L642",
       "weight": 1.0
     },
     {
@@ -17409,7 +17420,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L724",
+      "source_location": "L747",
       "weight": 1.0
     },
     {
@@ -17420,7 +17431,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L773",
+      "source_location": "L796",
       "weight": 1.0
     },
     {
@@ -17431,18 +17442,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L793",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app",
-      "target": "js_app_setupiframecontrols",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "js/app.js",
-      "source_location": "L897",
+      "source_location": "L816",
       "weight": 1.0
     },
     {
@@ -17458,13 +17458,24 @@
     },
     {
       "source": "js_app",
+      "target": "js_app_setupiframecontrols",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "js/app.js",
+      "source_location": "L920",
+      "weight": 1.0
+    },
+    {
+      "source": "js_app",
       "target": "js_app_hero_to_arch",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L935",
+      "source_location": "L958",
       "weight": 1.0
     },
     {
@@ -17475,7 +17486,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L943",
+      "source_location": "L966",
       "weight": 1.0
     },
     {
@@ -17486,7 +17497,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L951",
+      "source_location": "L974",
       "weight": 1.0
     },
     {
@@ -17497,18 +17508,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L961",
-      "weight": 1.0
-    },
-    {
-      "source": "js_app",
-      "target": "js_app_updateheroviewportmetrics",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "js/app.js",
-      "source_location": "L985",
+      "source_location": "L984",
       "weight": 1.0
     },
     {
@@ -17519,7 +17519,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "js/app.js",
-      "source_location": "L2046",
+      "source_location": "L2069",
       "weight": 1.0
     },
     {
@@ -24274,7 +24274,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "js/app.js",
-      "source_location": "L2461",
+      "source_location": "L2484",
       "weight": 1.0
     },
     {
@@ -24286,7 +24286,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "js/app.js",
-      "source_location": "L1266",
+      "source_location": "L1289",
       "weight": 1.0
     },
     {
@@ -24298,7 +24298,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "js/app.js",
-      "source_location": "L1267",
+      "source_location": "L1290",
       "weight": 1.0
     },
     {
@@ -24310,7 +24310,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "js/app.js",
-      "source_location": "L796",
+      "source_location": "L819",
       "weight": 1.0
     },
     {
@@ -24711,5 +24711,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "87cbc6cf99fefb2313aa0111472d3ebde64181f7"
+  "built_at_commit": "87fa41347c94b714079a4737f3757c7b4934364b"
 }
