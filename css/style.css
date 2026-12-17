@@ -150,8 +150,8 @@ html, body {
 
 .glass-subpanel {
   background: rgba(255, 255, 255, 0.03);
-  backdrop-filter: blur(24px);
-  -webkit-backdrop-filter: blur(24px);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
   border: 1px solid rgba(255, 255, 255, 0.09);
   border-radius: var(--radius-md);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
@@ -2233,8 +2233,8 @@ body.atmosphere-mode #bg-overlay {
     border-radius: 14px !important;
     justify-content: space-between !important;
     background: rgba(255, 255, 255, 0.08) !important;
-    backdrop-filter: blur(24px) saturate(180%) !important;
-    -webkit-backdrop-filter: blur(24px) saturate(180%) !important;
+    backdrop-filter: blur(20px) saturate(180%) !important;
+    -webkit-backdrop-filter: blur(20px) saturate(180%) !important;
     border: 1px solid rgba(255, 255, 255, 0.16) !important;
     box-shadow: 0 8px 28px rgba(0, 0, 0, 0.3), inset 0 1px 1px rgba(255, 255, 255, 0.35) !important;
   }
@@ -2539,8 +2539,8 @@ body.atmosphere-mode #bg-overlay {
     border-radius: 16px !important;
     gap: 12px !important;
     background: rgba(255, 255, 255, 0.09) !important;
-    backdrop-filter: blur(24px) saturate(180%) !important;
-    -webkit-backdrop-filter: blur(24px) saturate(180%) !important;
+    backdrop-filter: blur(20px) saturate(180%) !important;
+    -webkit-backdrop-filter: blur(20px) saturate(180%) !important;
     border: 1px solid rgba(255, 255, 255, 0.16) !important;
     box-shadow: 0 10px 32px rgba(0, 0, 0, 0.28), inset 0 1px 1px rgba(255, 255, 255, 0.35) !important;
     transition: transform 0.2s ease, border-color 0.2s ease !important;
@@ -3610,8 +3610,8 @@ body.atmosphere-mode #bg-overlay {
   background: rgba(12, 10, 18, 0.74);
   border: 1px solid rgba(255, 255, 255, 0.24);
   box-shadow: 0 36px 96px rgba(0, 0, 0, 0.8), inset 0 1px 1px rgba(255, 255, 255, 0.18);
-  backdrop-filter: blur(22px) saturate(220%);
-  -webkit-backdrop-filter: blur(22px) saturate(220%);
+  backdrop-filter: blur(20px) saturate(220%);
+  -webkit-backdrop-filter: blur(20px) saturate(220%);
   display: flex;
   flex-direction: column;
   overflow: hidden;
