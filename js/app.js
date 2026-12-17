@@ -580,7 +580,7 @@ function applyBackground(type, id) {
         tryRender(nextShader);
       };
       renderNextCycleShader();
-      state.shaderCycleTimer = setInterval(renderNextCycleShader, 3000);
+      state.shaderCycleTimer = setInterval(() => { if (document.hidden) return; renderNextCycleShader(); }, 3000);
       return;
     }
 
@@ -613,7 +613,7 @@ function applyBackground(type, id) {
 
   // Inicia slideshow automático a cada 10 segundos
   if (state.slideshowTimer) clearInterval(state.slideshowTimer);
-  state.slideshowTimer = setInterval(() => showNextPhoto(false), 10000);
+  state.slideshowTimer = setInterval(() => { if (document.hidden) return; showNextPhoto(false); }, 10000);
 }
 
 function showNextPhoto(forceInstant = false) {
@@ -1348,7 +1348,7 @@ function openDockerLogsModal(containerName) {
   fetchContainerLogs();
 
   if (state.logsAutoTimer) clearInterval(state.logsAutoTimer);
-  state.logsAutoTimer = setInterval(fetchContainerLogs, 3000);
+  state.logsAutoTimer = setInterval(() => { if (document.hidden) return; fetchContainerLogs(); }, 3000);
 }
 
 function closeDockerLogsModal() {
@@ -1972,7 +1972,7 @@ window.openDockerLogsModal = openDockerLogsModal;
    ========================================================= */
 function resetPollingLoop() {
   if (state.pollTimer) clearInterval(state.pollTimer);
-  state.pollTimer = setInterval(() => {
+  state.pollTimer = setInterval(() => { if (document.hidden) return;
     fetchGlancesTelemetry();
     fetchServiceStatus();
     fetchDockerTelemetry();
@@ -1990,7 +1990,7 @@ function initClock() {
     clockEl.textContent = now.toTimeString().split(' ')[0] + ' UTC';
   }
   update();
-  setInterval(update, 1000);
+  setInterval(() => { if (document.hidden) return; update(); }, 1000);
 }
 
 /* =========================================================

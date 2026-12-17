@@ -241,7 +241,7 @@
       let totalBytesThisSession = 0;
       let startTime = Date.now();
 
-      const speedInterval = setInterval(() => {
+      const speedInterval = setInterval(() => { if (document.hidden) return;
         const elapsedSec = (Date.now() - startTime) / 1000;
         if (elapsedSec > 0) {
           this.stats.currentSpeedBps = totalBytesThisSession / elapsedSec;

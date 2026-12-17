@@ -79,6 +79,7 @@ html, body {
   width: 100%; height: 100%;
   z-index: 1;
   pointer-events: none;
+  contain: strict;
 }
 
 .bg-slide {
@@ -104,6 +105,7 @@ html, body {
   z-index: 2;
   pointer-events: none;
   display: none;
+  contain: strict;
 }
 
 #bg-webgl-container canvas {
@@ -1510,8 +1512,8 @@ body.atmosphere-mode #bg-overlay {
   background: rgba(255, 255, 255, 0.035);
   border: 1px solid var(--border-glass);
   border-radius: var(--radius-md);
-  backdrop-filter: blur(28px) saturate(180%);
-  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  backdrop-filter: blur(18px) saturate(180%);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.15);
   overflow-x: auto;
   scrollbar-width: none;
@@ -2081,8 +2083,8 @@ body.atmosphere-mode #bg-overlay {
   top: 0; left: 0;
   width: 100vw; height: 100vh;
   background: rgba(0, 0, 0, 0.72);
-  backdrop-filter: blur(32px) saturate(160%);
-  -webkit-backdrop-filter: blur(32px) saturate(160%);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
   z-index: 99999;
   display: flex;
   align-items: center;
@@ -2845,8 +2847,8 @@ body.atmosphere-mode #bg-overlay {
   right: 0;
   height: 64px;
   background: rgba(10, 12, 18, 0.78);
-  backdrop-filter: blur(28px) saturate(190%);
-  -webkit-backdrop-filter: blur(28px) saturate(190%);
+  backdrop-filter: blur(18px) saturate(190%);
+  -webkit-backdrop-filter: blur(18px) saturate(190%);
   border-top: 1px solid rgba(255, 255, 255, 0.16);
   box-shadow: 0 -8px 32px rgba(0, 0, 0, 0.6), inset 0 1px 1px rgba(255, 255, 255, 0.25);
   z-index: 99999;
@@ -2948,8 +2950,8 @@ body.atmosphere-mode #bg-overlay {
   border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: 28px;
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.25);
-  backdrop-filter: blur(28px) saturate(180%);
-  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  backdrop-filter: blur(18px) saturate(180%);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
   text-align: center;
   display: flex;
   flex-direction: column;
@@ -3406,8 +3408,8 @@ body.atmosphere-mode #bg-overlay {
   background: rgba(14, 10, 18, 0.48);
   border: 1px solid rgba(255, 255, 255, 0.13);
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), inset 0 1px 1px rgba(255, 255, 255, 0.16);
-  backdrop-filter: blur(44px) saturate(215%);
-  -webkit-backdrop-filter: blur(44px) saturate(215%);
+  backdrop-filter: blur(20px) saturate(215%);
+  -webkit-backdrop-filter: blur(20px) saturate(215%);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -3538,8 +3540,8 @@ body.atmosphere-mode #bg-overlay {
   overflow-y: auto;
   z-index: 50;
   background: rgba(12, 10, 18, 0.78);
-  backdrop-filter: blur(44px) saturate(210%);
-  -webkit-backdrop-filter: blur(44px) saturate(210%);
+  backdrop-filter: blur(20px) saturate(210%);
+  -webkit-backdrop-filter: blur(20px) saturate(210%);
   border: 1px solid rgba(255, 255, 255, 0.18);
   box-shadow: 0 28px 70px rgba(0, 0, 0, 0.72);
   transform: translateX(calc(-100% - 36px));
@@ -3608,8 +3610,8 @@ body.atmosphere-mode #bg-overlay {
   background: rgba(12, 10, 18, 0.74);
   border: 1px solid rgba(255, 255, 255, 0.24);
   box-shadow: 0 36px 96px rgba(0, 0, 0, 0.8), inset 0 1px 1px rgba(255, 255, 255, 0.18);
-  backdrop-filter: blur(48px) saturate(220%);
-  -webkit-backdrop-filter: blur(48px) saturate(220%);
+  backdrop-filter: blur(22px) saturate(220%);
+  -webkit-backdrop-filter: blur(22px) saturate(220%);
   display: flex;
   flex-direction: column;
   overflow: hidden;
